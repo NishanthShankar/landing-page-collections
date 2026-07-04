@@ -51,17 +51,17 @@ Dignity rules (apply to every section):
 | nonprofit-003 | lantern-line | Overnight crisis text line for shift workers | 12-depth-field | B | Night planes dolly softly (T35); slow lantern pulse |
 | nonprofit-004 | bright-crate | School supply kits for rural classrooms | 06-toybox-pop | E | Kit contents collage; supplies drop and settle (T33) |
 | nonprofit-005 | verse-house | Poetry residency foundation | 11-kinetic-editorial | L | Verse stretches and settles on scroll (T17); margin dedications |
-| nonprofit-006 | patchbay | Refurbished instruments for school bands | 10-riso-print | E | Gig-poster collage; overprint shift hovers (T34) |
-| nonprofit-007 | deep-field | Dark-sky preservation society | 05-noir-atelier | C | Full-bleed night gradient; constellation lines draw (T11) |
-| nonprofit-008 | safe-harbour-code | Open source maintenance fund | 03-terminal-phosphor | F | Terminal donate prompt; commit-stream marquee (T16) |
+| nonprofit-006 | patchbay | Refurbished instruments for school bands | 10-riso-print | A | Donated horns left, thank-you notes right; overprint shift hovers (T34) |
+| nonprofit-007 | deep-field | Dark-sky preservation society | 05-noir-atelier | J | Split horizon: town glow below, true night above; constellation lines draw (T11) |
+| nonprofit-008 | safe-harbour-code | Open source maintenance fund | 03-terminal-phosphor | L | Donate prompt in the margin of a scrolling commit log; commit-stream marquee (T16) |
 | nonprofit-009 | granary-commons | Community grain bank and mill | 23-midcentury-annual | G | Harvest report plates; grain-flow chart wipes (T03) |
-| nonprofit-010 | stagehand | Fund for injured theatre technicians | 08-deco-marquee | K | Backstage corridor; work-light entrance |
+| nonprofit-010 | stagehand | Fund for injured theatre technicians | 08-deco-marquee | G | Work light on a brass-framed pedestal; light-chase entrance |
 | nonprofit-011 | census-of-birds | Volunteer bird count network | 24-sketch-margin | B | Hand-tallied monument; marker ticks count up (T05) |
 | nonprofit-012 | long-table | Neighborhood meal program | 21-soft-inflate | C | Inflated plates fill the illustrated table as gifts land (T33) |
 | nonprofit-013 | signal-boost | Community radio rescue campaign | 20-acid-utility | D | Acid schedule sheet; glitch dial steps (T39); frequency marquee (T16) |
 | nonprofit-014 | mend-collective | Repair cafe network | 13-brutalist-poster | B | REPAIR DON'T REPLACE manifesto; sticky-stack fixes (T18) |
 | nonprofit-015 | first-light-fund | Neonatal transport charity | 09-porcelain-air | K | Corridor of soft frames; steady heartbeat progress artifact (T15) |
-| nonprofit-016 | folio-forward | Prison library book drives | 02-editorial-broadsheet | D | Broadsheet appeal masthead; edition counter |
+| nonprofit-016 | folio-forward | Prison library book drives | 02-editorial-broadsheet | I | Donation ledger set like an estate inventory; edition counter |
 | nonprofit-017 | high-water-watch | Flood early-warning volunteer network | 07-industrial-spec | F | River gauge console; level scrubs with scroll (T11) |
 | nonprofit-018 | seed-library | Heirloom seed lending library | 15-archive-index | L | Seed envelope index; cursor-follow previews (T19) |
 | nonprofit-019 | quiet-rooms | Sensory-friendly hours in public museums | 22-terminus-board | A | Gallery wayfinding board; split-flap quiet hours (T36) |
@@ -70,6 +70,6 @@ Dignity rules (apply to every section):
 | nonprofit-022 | letterpress-legacy | Campaign to save a historic print shop | 18-type-specimen | G | Wood-type press on a pedestal; glyph waterfall; sorts counter (T05) |
 | nonprofit-023 | net-positive | Fishing net recycling cooperative | 17-scrolly-atlas | C | Pinned coastline chapters (T12); tonnage counters (T05) |
 | nonprofit-024 | midnight-oil | Scholarships for night-school students | 16-bento-console | J | Evening course panels assemble; lamp-amber counters (T05) |
-| nonprofit-025 | patch-notes | Video game preservation archive | 25-pixel-arcade | I | Sprite savefile ledger; pixel-step reveals (T40) |
+| nonprofit-025 | patch-notes | Video game preservation archive | 25-pixel-arcade | F | Cabinet-frame savefile browser; pixel-step reveals (T40) |
 
 Language counts: each of 01-25 exactly once. No (language, archetype) pair repeats within this type.

@@ -57,7 +57,7 @@ Sticky mobile buy bar spec: appears after the hero buy box exits the viewport (I
 | ecommerce-012 | drift-linen | Stonewashed flax linen bedding | 21-soft-inflate | J | Puffed duvet horizon; pillow squash on hover; cloud-soft reveals |
 | ecommerce-013 | good-boy-biscuits | Single-ingredient dog treats, 4 proteins | 11-kinetic-editorial | B | Headline width wags on scroll (T17); ultramarine on bone |
 | ecommerce-014 | vesper-amaro | Small-batch aperitivo, 24 botanicals | 19-grain-cinema | K | Arch corridor pulls to the bottle; timecode-paced dissolves (T38) |
-| ecommerce-015 | keystrata | Gasket-mount mechanical keyboard kit | 03-terminal-phosphor | F | Console frame hero; typed switch-sound legend (T04) |
+| ecommerce-015 | keystrata | Gasket-mount mechanical keyboard kit | 03-terminal-phosphor | I | Switch spec ledger; typed switch-sound legend (T04); per-key glow micro |
 | ecommerce-016 | rolltop-atelier | Waterproof bike commuter bag, 22L | 22-terminus-board | I | Contents manifest flips in as split-flap rows (T36); platform arrows |
 | ecommerce-017 | second-order | Field watch with COSC-grade movement | 01-swiss-ledger | F | Spec panel as watch dial; tolerance table draws |
 | ecommerce-018 | seville-and-sons | Bitter orange marmalade, four-generation recipe | 02-editorial-broadsheet | L | Marginalia hero: recipe notes in margins |

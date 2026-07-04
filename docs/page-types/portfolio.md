@@ -41,11 +41,11 @@ The self-referential trap, stated plainly: a portfolio page built in language X 
 
 | id | slug | fictional maker | language | hero | mandate |
 |---|---|---|---|---|---|
-| portfolio-001 | atlas-survey-co | Drone surveying and mapping studio | 01-swiss-ledger | I | Plot ledger hero; grid materialize (T30) |
+| portfolio-001 | atlas-survey-co | Drone surveying and mapping studio | 01-swiss-ledger | L | Survey plots annotated in ruled margins; T30 grid materialize |
 | portfolio-002 | commonplace-press | Editorial design studio for magazines | 02-editorial-broadsheet | D | Masthead hero; reading progress rule (T15) |
-| portfolio-003 | null-terminal | Creative coding studio for installations | 03-terminal-phosphor | F | Live console hero running "work.log" (T04) |
-| portfolio-004 | hedgerow-landworks | Landscape architecture practice | 04-terra-workshop | J | Split horizon; planting plan grows on scroll (T11) |
-| portfolio-005 | maison-arpent | High-end residential architecture atelier | 05-noir-atelier | C | Full-bleed section elevation; slow line-mask entrance (T02) |
+| portfolio-003 | null-terminal | Creative coding studio for installations | 03-terminal-phosphor | C | Full-bleed phosphor canvas running work.log (T04) |
+| portfolio-004 | hedgerow-landworks | Landscape architecture practice | 04-terra-workshop | A | 60/40 split; planting plan grows on scroll (T11) |
+| portfolio-005 | maison-arpent | High-end residential architecture atelier | 05-noir-atelier | K | One-point corridor into the residence; slow line-mask entrance (T02) |
 | portfolio-006 | wobble-club | Character animation duo | 06-toybox-pop | E | Character collage; physics drop entrance (T33) |
 | portfolio-007 | forge-and-fixture | Industrial design shop for tooling and fixtures | 07-industrial-spec | G | Milled part on pedestal; exploded view pin (T32) |
 | portfolio-008 | grand-foyer | Set and stage design atelier | 22-terminus-board | F | Backstage call-board console; split-flap scene changes (T36) |

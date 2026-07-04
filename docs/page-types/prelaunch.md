@@ -44,15 +44,15 @@ Because the page is small, the signature move (02-MOTION layer 4) carries more o
 
 | id | slug | fictional product | language | hero | mandate |
 |---|---|---|---|---|---|
-| prelaunch-001 | still-air | Noise-cancelling window insert, first production run | 07-industrial-spec | K | Cross-section diagram scrubs open (T11); dimension-line stats |
+| prelaunch-001 | still-air | Noise-cancelling window insert, first production run | 07-industrial-spec | I | Spec-sheet hero; cross-section diagram scrubs open (T11); dimension-line stats |
 | prelaunch-002 | murmur-diary | Voice-first journaling app in private beta | 09-porcelain-air | B | Blur-in type monument (T01 variant); breath-paced pulse signature |
 | prelaunch-003 | copper-kitchen | Restaurant opening in a former foundry | 05-noir-atelier | C | Full-bleed atmosphere; opening menu line-masks in (T02) |
 | prelaunch-004 | packet-quest | Cooperative network-engineering puzzle game | 03-terminal-phosphor | F | Typed boot sequence (T04); capture form styled as login prompt |
-| prelaunch-005 | seed-round-zine | Print zine about startup failures, issue 01 | 10-riso-print | E | Collaged cover mock; overprint shift hovers (T34) |
-| prelaunch-006 | orchard-fund | Community solar orchard investment fund | 04-terra-workshop | J | Split horizon; sapling grows with scroll (T11) |
+| prelaunch-005 | seed-round-zine | Print zine about startup failures, issue 01 | 10-riso-print | D | Zine masthead cover, issue 01; overprint shift hovers (T34) |
+| prelaunch-006 | orchard-fund | Community solar orchard investment fund | 04-terra-workshop | K | Corridor of orchard rows toward the capture form; sapling grows with scroll (T11) |
 | prelaunch-007 | night-train-hotel | Sleeper-train hotel route relaunch | 22-terminus-board | K | Corridor of carriage frames; split-flap route board (T36) |
 | prelaunch-008 | ledger-watch | Mechanical watch with a ledger-ruled dial, batch 001 | 01-swiss-ledger | I | Spec-sheet hero; serial number counts to yours (T05) |
-| prelaunch-009 | bramble | Foraging map app for families | 06-toybox-pop | E | Sticker collage of finds; badges drop and settle (T33) |
+| prelaunch-009 | bramble | Foraging map app for families | 06-toybox-pop | H | Trail on a diagonal; finds drop as stickers (T33) |
 | prelaunch-010 | broadsheet-daily | Slow-news morning paper, one sheet a day | 02-editorial-broadsheet | D | Masthead hero; edition number ticks; subscribe as subscription slip |
 | prelaunch-011 | glasshouse-audio | Hand-built valve amplifier, run of 60 | 14-chrome-liquid | C | Full-bleed liquid chrome; sweep across the chassis (T37) |
 | prelaunch-012 | fog-signal | Weather radio for small boats | 12-depth-field | C | Fog planes dolly (T35); silent beacon pulse |

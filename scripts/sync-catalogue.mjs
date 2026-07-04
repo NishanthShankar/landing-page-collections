@@ -41,7 +41,11 @@ for (const file of (await readdir(typesDir)).sort()) {
       route: `/${type}/${slug}/`,
       memorable_thing: prev.memorable_thing ?? null,
       mandate,
-      distinctiveness: prev.distinctiveness ?? { hero_archetype: hero, display_face: null, palette_key: null },
+      distinctiveness: {
+        hero_archetype: hero, // always from the roster; the roster is authoritative
+        display_face: prev.distinctiveness?.display_face ?? null,
+        palette_key: prev.distinctiveness?.palette_key ?? null,
+      },
     });
   }
 }

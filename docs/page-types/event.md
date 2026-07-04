@@ -41,19 +41,19 @@ Required, in this order unless a brief says otherwise:
 
 | id | slug | fictional product | language | hero | mandate |
 |---|---|---|---|---|---|
-| event-001 | close-loop-summit | Fintech operations summit, 2 days, Amsterdam | 01-swiss-ledger | I | Agenda-as-ledger hero; T30 grid entrance |
+| event-001 | close-loop-summit | Fintech operations summit, 2 days, Amsterdam | 01-swiss-ledger | F | Agenda in a ruled frame; T30 grid entrance |
 | event-002 | tokens-conf | Design systems conference, 1 day, Berlin | 16-bento-console | F | Design-token panels assemble into the hero grid; amber counters (T05) |
-| event-003 | folio-festival | Independent literary festival, 3 days, Bath | 02-editorial-broadsheet | D | Festival front page masthead; T15 programme rule |
+| event-003 | folio-festival | Independent literary festival, 3 days, Bath | 02-editorial-broadsheet | B | Festival bill type monument; T15 programme rule |
 | event-004 | flicker-season | Essay film screening series, monthly | 19-grain-cinema | C | Letterbox reveal hero (T38); timecode countdown |
 | event-005 | set-in-metal | Letterpress and type fair, weekend, Leipzig | 18-type-specimen | D | Specimen broadside masthead; glyph waterfall lineup |
-| event-006 | shellcode-city | Security CTF conference with live finals | 03-terminal-phosphor | F | Console hero streams the scoreboard (T04); countdown in prompt |
+| event-006 | shellcode-city | Security CTF conference with live finals | 03-terminal-phosphor | I | Scoreboard ledger typed in (T04); countdown in prompt |
 | event-007 | upstream-summit | Open source maintainers summit, invite + apply | 13-brutalist-poster | D | Raw maintainer index; sticky-stack agenda (T18) |
-| event-008 | seed-swap-day | Community seed swap and garden fair, free | 04-terra-workshop | J | Horizon: field/table; hand-drawn wayfinding |
+| event-008 | seed-swap-day | Community seed swap and garden fair, free | 04-terra-workshop | E | Seed-packet collage; hand-drawn wayfinding |
 | event-009 | ridgeline-fest | Trail running festival, 3 distances, Snowdonia | 17-scrolly-atlas | J | Pinned course map evolves per chapter (T12); progress rail (T15) |
 | event-010 | the-glasshouse-gala | Charity gala dinner, botanical conservatory | 05-noir-atelier | C | Full-bleed conservatory dusk; T02 entrance; menu reveal |
 | event-011 | blue-hour-sessions | Jazz supper club residency, 8 nights | 12-depth-field | K | Depth dolly through stage-light planes (T35); set-list rail (T13) |
 | event-012 | the-winding-room | Vintage watch auction weekend, viewing + sale | 14-chrome-liquid | G | Lot on a pedestal; chrome sweep across the case (T37) |
-| event-013 | tinker-town | Family science festival, 40 hands-on stations | 06-toybox-pop | E | Station-map collage; T33 badge drops per section |
+| event-013 | tinker-town | Family science festival, 40 hands-on stations | 06-toybox-pop | J | Split horizon: experiments above, tables below; T33 badge drops per section |
 | event-014 | jam-48 | Community game jam, 48 hours, theme sealed | 25-pixel-arcade | H | Sprite countdown in pixel steps (T40); glitch on theme reveal (T39) |
 | event-015 | porchlight-social | Neighborhood summer block party and makers market | 21-soft-inflate | A | Inflated bunting and balloon counter; soft settle (T33) |
 | event-016 | sparks-and-steel | Robot combat league open, qualifiers + finals | 07-industrial-spec | F | Arena status board hero; hazard-stripe countdown |

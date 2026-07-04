@@ -10,7 +10,7 @@
     "memorable_thing": null,
     "mandate": "Diagonal scoville ladder in acid; T39 glitch on heat flip; barcode batch tags",
     "distinctiveness": {
-      "hero_archetype": "B",
+      "hero_archetype": "H",
       "display_face": null,
       "palette_key": null
     }
@@ -58,7 +58,7 @@
     "memorable_thing": null,
     "mandate": "Recipe index rows; T19 cursor-follow tin-art previews; Klein blue rules",
     "distinctiveness": {
-      "hero_archetype": "E",
+      "hero_archetype": "I",
       "display_face": null,
       "palette_key": null
     }
@@ -170,7 +170,7 @@
     "memorable_thing": null,
     "mandate": "Machined pedestal; T37 chrome sweep along the arm; CCT toggle retints the scene",
     "distinctiveness": {
-      "hero_archetype": "I",
+      "hero_archetype": "G",
       "display_face": null,
       "palette_key": null
     }
@@ -202,7 +202,7 @@
     "memorable_thing": null,
     "mandate": "Headline width wags on scroll (T17); ultramarine on bone",
     "distinctiveness": {
-      "hero_archetype": "J",
+      "hero_archetype": "B",
       "display_face": null,
       "palette_key": null
     }
@@ -232,9 +232,9 @@
     "status": "specced",
     "route": "/ecommerce/keystrata/",
     "memorable_thing": null,
-    "mandate": "Console frame hero; typed switch-sound legend (T04)",
+    "mandate": "Switch spec ledger; typed switch-sound legend (T04); per-key glow micro",
     "distinctiveness": {
-      "hero_archetype": "F",
+      "hero_archetype": "I",
       "display_face": null,
       "palette_key": null
     }
@@ -298,7 +298,7 @@
     "memorable_thing": null,
     "mandate": "Candle pedestal amid flame-lit depth planes (T35); single flicker loop",
     "distinctiveness": {
-      "hero_archetype": "L",
+      "hero_archetype": "G",
       "display_face": null,
       "palette_key": null
     }
@@ -314,7 +314,7 @@
     "memorable_thing": null,
     "mandate": "Pinned highland map evolves fleece to throw (T12); chapter rail (T15)",
     "distinctiveness": {
-      "hero_archetype": "G",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -378,7 +378,7 @@
     "memorable_thing": null,
     "mandate": "Component sprite collage lights up in steps (T40); insert-coin CTA press",
     "distinctiveness": {
-      "hero_archetype": "I",
+      "hero_archetype": "E",
       "display_face": null,
       "palette_key": null
     }
@@ -408,9 +408,9 @@
     "status": "specced",
     "route": "/education/model-city/",
     "memorable_thing": null,
-    "mandate": "Syllabus as ledger sheet; T05 workload counters",
+    "mandate": "Syllabus table beside the pitch; T05 workload counters",
     "distinctiveness": {
-      "hero_archetype": "I",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -456,9 +456,9 @@
     "status": "specced",
     "route": "/education/table-talk/",
     "memorable_thing": null,
-    "mandate": "Menu margins with tasting doodles; marker highlights on notes",
+    "mandate": "Split horizon: table above, notes below; marker highlights on tasting notes",
     "distinctiveness": {
-      "hero_archetype": "D",
+      "hero_archetype": "J",
       "display_face": null,
       "palette_key": null
     }
@@ -488,9 +488,9 @@
     "status": "specced",
     "route": "/education/red-pen-studio/",
     "memorable_thing": null,
-    "mandate": "Glyph monument with live strike-through edits; waterfall of revised lines (T02)",
+    "mandate": "Manuscript ledger with live strike-through edits; waterfall of revised lines",
     "distinctiveness": {
-      "hero_archetype": "B",
+      "hero_archetype": "I",
       "display_face": null,
       "palette_key": null
     }
@@ -504,9 +504,9 @@
     "status": "specced",
     "route": "/education/ring-zero/",
     "memorable_thing": null,
-    "mandate": "T04 typed compiler session; memory-map scrub (T11)",
+    "mandate": "Corridor of nested stack frames; T04 typed compiler session; memory-map scrub (T11)",
     "distinctiveness": {
-      "hero_archetype": "F",
+      "hero_archetype": "K",
       "display_face": null,
       "palette_key": null
     }
@@ -538,7 +538,7 @@
     "memorable_thing": null,
     "mandate": "Routes flip on a departure board (T36); hop-count flaps; amber on black",
     "distinctiveness": {
-      "hero_archetype": "C",
+      "hero_archetype": "F",
       "display_face": null,
       "palette_key": null
     }
@@ -552,9 +552,9 @@
     "status": "specced",
     "route": "/education/swale-and-berm/",
     "memorable_thing": null,
-    "mandate": "Split horizon: canopy/soil; site plan grows on scroll",
+    "mandate": "Field-notebook margins; site plan grows on scroll (T11)",
     "distinctiveness": {
-      "hero_archetype": "J",
+      "hero_archetype": "L",
       "display_face": null,
       "palette_key": null
     }
@@ -570,7 +570,7 @@
     "memorable_thing": null,
     "mandate": "Full-bleed pixel hedgerow; species sprites collected in stepped hops (T40)",
     "distinctiveness": {
-      "hero_archetype": "L",
+      "hero_archetype": "C",
       "display_face": null,
       "palette_key": null
     }
@@ -586,7 +586,7 @@
     "memorable_thing": null,
     "mandate": "Vintage index beside the copy; T19 cursor-follow label previews",
     "distinctiveness": {
-      "hero_archetype": "K",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -616,9 +616,9 @@
     "status": "specced",
     "route": "/education/loop-and-var/",
     "memorable_thing": null,
-    "mandate": "Sticker collage of student games; T33 badge drop",
+    "mandate": "Chunky type monument; T33 badge drop",
     "distinctiveness": {
-      "hero_archetype": "E",
+      "hero_archetype": "B",
       "display_face": null,
       "palette_key": null
     }
@@ -664,7 +664,7 @@
     "status": "specced",
     "route": "/education/chips-and-coolant/",
     "memorable_thing": null,
-    "mandate": "T37 sweep across a machined billet; tolerance readout micro",
+    "mandate": "Tolerance spec sheet; T37 sweep across a machined billet; readout micro",
     "distinctiveness": {
       "hero_archetype": "I",
       "display_face": null,
@@ -746,7 +746,7 @@
     "memorable_thing": null,
     "mandate": "Bebas PLAIN WORDS monument; before/after sentences raw; sticky-stack rewrites (T18)",
     "distinctiveness": {
-      "hero_archetype": "L",
+      "hero_archetype": "B",
       "display_face": null,
       "palette_key": null
     }
@@ -762,7 +762,7 @@
     "memorable_thing": null,
     "mandate": "Letterbox contact-sheet reveal (T38); timecode walk log",
     "distinctiveness": {
-      "hero_archetype": "E",
+      "hero_archetype": "C",
       "display_face": null,
       "palette_key": null
     }
@@ -794,7 +794,7 @@
     "memorable_thing": null,
     "mandate": "Corridor dolly into the studio (T35); stem layers glow-draw",
     "distinctiveness": {
-      "hero_archetype": "D",
+      "hero_archetype": "K",
       "display_face": null,
       "palette_key": null
     }
@@ -808,9 +808,9 @@
     "status": "specced",
     "route": "/event/close-loop-summit/",
     "memorable_thing": null,
-    "mandate": "Agenda-as-ledger hero; T30 grid entrance",
+    "mandate": "Agenda in a ruled frame; T30 grid entrance",
     "distinctiveness": {
-      "hero_archetype": "I",
+      "hero_archetype": "F",
       "display_face": null,
       "palette_key": null
     }
@@ -826,7 +826,7 @@
     "memorable_thing": null,
     "mandate": "Design-token panels assemble into the hero grid; amber counters (T05)",
     "distinctiveness": {
-      "hero_archetype": "B",
+      "hero_archetype": "F",
       "display_face": null,
       "palette_key": null
     }
@@ -840,9 +840,9 @@
     "status": "specced",
     "route": "/event/folio-festival/",
     "memorable_thing": null,
-    "mandate": "Festival front page masthead; T15 programme rule",
+    "mandate": "Festival bill type monument; T15 programme rule",
     "distinctiveness": {
-      "hero_archetype": "D",
+      "hero_archetype": "B",
       "display_face": null,
       "palette_key": null
     }
@@ -858,7 +858,7 @@
     "memorable_thing": null,
     "mandate": "Letterbox reveal hero (T38); timecode countdown",
     "distinctiveness": {
-      "hero_archetype": "L",
+      "hero_archetype": "C",
       "display_face": null,
       "palette_key": null
     }
@@ -874,7 +874,7 @@
     "memorable_thing": null,
     "mandate": "Specimen broadside masthead; glyph waterfall lineup",
     "distinctiveness": {
-      "hero_archetype": "B",
+      "hero_archetype": "D",
       "display_face": null,
       "palette_key": null
     }
@@ -888,9 +888,9 @@
     "status": "specced",
     "route": "/event/shellcode-city/",
     "memorable_thing": null,
-    "mandate": "Console hero streams the scoreboard (T04); countdown in prompt",
+    "mandate": "Scoreboard ledger typed in (T04); countdown in prompt",
     "distinctiveness": {
-      "hero_archetype": "F",
+      "hero_archetype": "I",
       "display_face": null,
       "palette_key": null
     }
@@ -906,7 +906,7 @@
     "memorable_thing": null,
     "mandate": "Raw maintainer index; sticky-stack agenda (T18)",
     "distinctiveness": {
-      "hero_archetype": "I",
+      "hero_archetype": "D",
       "display_face": null,
       "palette_key": null
     }
@@ -920,9 +920,9 @@
     "status": "specced",
     "route": "/event/seed-swap-day/",
     "memorable_thing": null,
-    "mandate": "Horizon: field/table; hand-drawn wayfinding",
+    "mandate": "Seed-packet collage; hand-drawn wayfinding",
     "distinctiveness": {
-      "hero_archetype": "J",
+      "hero_archetype": "E",
       "display_face": null,
       "palette_key": null
     }
@@ -938,7 +938,7 @@
     "memorable_thing": null,
     "mandate": "Pinned course map evolves per chapter (T12); progress rail (T15)",
     "distinctiveness": {
-      "hero_archetype": "A",
+      "hero_archetype": "J",
       "display_face": null,
       "palette_key": null
     }
@@ -1000,9 +1000,9 @@
     "status": "specced",
     "route": "/event/tinker-town/",
     "memorable_thing": null,
-    "mandate": "Station-map collage; T33 badge drops per section",
+    "mandate": "Split horizon: experiments above, tables below; T33 badge drops per section",
     "distinctiveness": {
-      "hero_archetype": "E",
+      "hero_archetype": "J",
       "display_face": null,
       "palette_key": null
     }
@@ -1034,7 +1034,7 @@
     "memorable_thing": null,
     "mandate": "Inflated bunting and balloon counter; soft settle (T33)",
     "distinctiveness": {
-      "hero_archetype": "J",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -1066,7 +1066,7 @@
     "memorable_thing": null,
     "mandate": "Marker-annotated swap-meet map collage; wobbly rules",
     "distinctiveness": {
-      "hero_archetype": "C",
+      "hero_archetype": "E",
       "display_face": null,
       "palette_key": null
     }
@@ -1098,7 +1098,7 @@
     "memorable_thing": null,
     "mandate": "Restoration index; cursor-follow stills (T19)",
     "distinctiveness": {
-      "hero_archetype": "K",
+      "hero_archetype": "I",
       "display_face": null,
       "palette_key": null
     }
@@ -1114,7 +1114,7 @@
     "memorable_thing": null,
     "mandate": "CENTENARY monument; width axis scrubs with scroll (T17)",
     "distinctiveness": {
-      "hero_archetype": "G",
+      "hero_archetype": "B",
       "display_face": null,
       "palette_key": null
     }
@@ -1194,7 +1194,7 @@
     "memorable_thing": null,
     "mandate": "Heat-sheet split-flap board (T36); results ticker",
     "distinctiveness": {
-      "hero_archetype": "D",
+      "hero_archetype": "I",
       "display_face": null,
       "palette_key": null
     }
@@ -1242,7 +1242,7 @@
     "memorable_thing": null,
     "mandate": "Pattern-card marginalia; thread-path scrub (T11)",
     "distinctiveness": {
-      "hero_archetype": "D",
+      "hero_archetype": "L",
       "display_face": null,
       "palette_key": null
     }
@@ -1258,7 +1258,7 @@
     "memorable_thing": null,
     "mandate": "Phosphor type monument typed in (T04); per-key glow micro",
     "distinctiveness": {
-      "hero_archetype": "F",
+      "hero_archetype": "B",
       "display_face": null,
       "palette_key": null
     }
@@ -1304,9 +1304,9 @@
     "status": "specced",
     "route": "/hardware/pika-bot/",
     "memorable_thing": null,
-    "mandate": "T33 parts drop and settle; sensor eye follows cursor",
+    "mandate": "Full-bleed playground scene; T33 parts drop and settle; sensor eye follows cursor",
     "distinctiveness": {
-      "hero_archetype": "E",
+      "hero_archetype": "C",
       "display_face": null,
       "palette_key": null
     }
@@ -1322,7 +1322,7 @@
     "memorable_thing": null,
     "mandate": "Chrome pedestal; T37 sweep along the lever on scroll",
     "distinctiveness": {
-      "hero_archetype": "C",
+      "hero_archetype": "G",
       "display_face": null,
       "palette_key": null
     }
@@ -1370,7 +1370,7 @@
     "memorable_thing": null,
     "mandate": "Ruled-frame corridor to CTA; T30 grid materialize; thermal chart T11",
     "distinctiveness": {
-      "hero_archetype": "I",
+      "hero_archetype": "K",
       "display_face": null,
       "palette_key": null
     }
@@ -1384,9 +1384,9 @@
     "status": "specced",
     "route": "/hardware/echo-brick/",
     "memorable_thing": null,
-    "mandate": "T34 overprint hovers; step-sequencer marquee (T16)",
+    "mandate": "Synth on a tilted axis; T34 overprint hovers; step-sequencer marquee (T16)",
     "distinctiveness": {
-      "hero_archetype": "E",
+      "hero_archetype": "H",
       "display_face": null,
       "palette_key": null
     }
@@ -1402,7 +1402,7 @@
     "memorable_thing": null,
     "mandate": "Status panels assemble around the lock; bolt-slide CTA micro",
     "distinctiveness": {
-      "hero_archetype": "K",
+      "hero_archetype": "F",
       "display_face": null,
       "palette_key": null
     }
@@ -1418,7 +1418,7 @@
     "memorable_thing": null,
     "mandate": "T35 dolly through focal planes; leg geometry as parallax layers",
     "distinctiveness": {
-      "hero_archetype": "A",
+      "hero_archetype": "C",
       "display_face": null,
       "palette_key": null
     }
@@ -1434,7 +1434,7 @@
     "memorable_thing": null,
     "mandate": "Diagonal WOOD / FIRE / 90 SECONDS monument; raw price block",
     "distinctiveness": {
-      "hero_archetype": "C",
+      "hero_archetype": "H",
       "display_face": null,
       "palette_key": null
     }
@@ -1466,7 +1466,7 @@
     "memorable_thing": null,
     "mandate": "Beekeeper's notebook split; hive cutaway with wobbly annotations",
     "distinctiveness": {
-      "hero_archetype": "L",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -1482,7 +1482,7 @@
     "memorable_thing": null,
     "mandate": "Lit-scene split; T38 letterbox entrance; CRI table in timecode mono",
     "distinctiveness": {
-      "hero_archetype": "K",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -1514,7 +1514,7 @@
     "memorable_thing": null,
     "mandate": "Corridor of exit-node gates; T36 flap flips per hop",
     "distinctiveness": {
-      "hero_archetype": "I",
+      "hero_archetype": "K",
       "display_face": null,
       "palette_key": null
     }
@@ -1530,7 +1530,7 @@
     "memorable_thing": null,
     "mandate": "Full-bleed nib macro; glyph waterfall inked by the pen",
     "distinctiveness": {
-      "hero_archetype": "L",
+      "hero_archetype": "C",
       "display_face": null,
       "palette_key": null
     }
@@ -1546,7 +1546,7 @@
     "memorable_thing": null,
     "mandate": "Workshop console; barcode part labels; T39 glitch on load test",
     "distinctiveness": {
-      "hero_archetype": "G",
+      "hero_archetype": "F",
       "display_face": null,
       "palette_key": null
     }
@@ -1562,7 +1562,7 @@
     "memorable_thing": null,
     "mandate": "Headline weight ferments heavier with scroll (T17); cure-time ticker",
     "distinctiveness": {
-      "hero_archetype": "F",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -1640,9 +1640,9 @@
     "status": "specced",
     "route": "/mobile-app/pennyjar/",
     "memorable_thing": null,
-    "mandate": "Coin stickers drop (T33); jar-fill progress signature",
+    "mandate": "Coin jar on a pedestal; coin stickers drop (T33); jar-fill signature",
     "distinctiveness": {
-      "hero_archetype": "E",
+      "hero_archetype": "G",
       "display_face": null,
       "palette_key": null
     }
@@ -1688,9 +1688,9 @@
     "status": "specced",
     "route": "/mobile-app/stanza/",
     "memorable_thing": null,
-    "mandate": "Masthead hero; line-mask verse entrance (T02)",
+    "mandate": "Poem left, dateline right; line-mask verse entrance (T02)",
     "distinctiveness": {
-      "hero_archetype": "D",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -1850,7 +1850,7 @@
     "memorable_thing": null,
     "mandate": "Margin doodles annotate the pages; marker-highlight reveals",
     "distinctiveness": {
-      "hero_archetype": "D",
+      "hero_archetype": "L",
       "display_face": null,
       "palette_key": null
     }
@@ -1880,9 +1880,9 @@
     "status": "specced",
     "route": "/mobile-app/back-rank/",
     "memorable_thing": null,
-    "mandate": "Notation ledger hero; piece-move micro on solve",
+    "mandate": "Notation type monument; piece-move micro on solve",
     "distinctiveness": {
-      "hero_archetype": "I",
+      "hero_archetype": "B",
       "display_face": null,
       "palette_key": null
     }
@@ -1896,9 +1896,9 @@
     "status": "specced",
     "route": "/mobile-app/crumbscale/",
     "memorable_thing": null,
-    "mandate": "Numeral waterfall scales the recipe in the wide column; T17 weight scrub on quantities",
+    "mandate": "Recipe in the margin-noted column; numeral waterfall scales it; T17 weight scrub",
     "distinctiveness": {
-      "hero_archetype": "A",
+      "hero_archetype": "L",
       "display_face": null,
       "palette_key": null
     }
@@ -1914,7 +1914,7 @@
     "memorable_thing": null,
     "mandate": "Geometric plates rotate in on the beat; tempo pulse paces reveals",
     "distinctiveness": {
-      "hero_archetype": "K",
+      "hero_archetype": "H",
       "display_face": null,
       "palette_key": null
     }
@@ -1930,7 +1930,7 @@
     "memorable_thing": null,
     "mandate": "Chrome camera amid film-frame collage; T37 sweep across the lens",
     "distinctiveness": {
-      "hero_archetype": "G",
+      "hero_archetype": "E",
       "display_face": null,
       "palette_key": null
     }
@@ -1962,7 +1962,7 @@
     "memorable_thing": null,
     "mandate": "Letterbox horizon opens (T38); notes appear as subtitles under running timecode",
     "distinctiveness": {
-      "hero_archetype": "L",
+      "hero_archetype": "J",
       "display_face": null,
       "palette_key": null
     }
@@ -1994,7 +1994,7 @@
     "memorable_thing": null,
     "mandate": "Status panels assemble beside the copy; escalation sparkline; T05 counters",
     "distinctiveness": {
-      "hero_archetype": "I",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -2088,9 +2088,9 @@
     "status": "specced",
     "route": "/nonprofit/patchbay/",
     "memorable_thing": null,
-    "mandate": "Gig-poster collage; overprint shift hovers (T34)",
+    "mandate": "Donated horns left, thank-you notes right; overprint shift hovers (T34)",
     "distinctiveness": {
-      "hero_archetype": "E",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -2104,9 +2104,9 @@
     "status": "specced",
     "route": "/nonprofit/deep-field/",
     "memorable_thing": null,
-    "mandate": "Full-bleed night gradient; constellation lines draw (T11)",
+    "mandate": "Split horizon: town glow below, true night above; constellation lines draw (T11)",
     "distinctiveness": {
-      "hero_archetype": "C",
+      "hero_archetype": "J",
       "display_face": null,
       "palette_key": null
     }
@@ -2120,9 +2120,9 @@
     "status": "specced",
     "route": "/nonprofit/safe-harbour-code/",
     "memorable_thing": null,
-    "mandate": "Terminal donate prompt; commit-stream marquee (T16)",
+    "mandate": "Donate prompt in the margin of a scrolling commit log; commit-stream marquee (T16)",
     "distinctiveness": {
-      "hero_archetype": "F",
+      "hero_archetype": "L",
       "display_face": null,
       "palette_key": null
     }
@@ -2152,9 +2152,9 @@
     "status": "specced",
     "route": "/nonprofit/stagehand/",
     "memorable_thing": null,
-    "mandate": "Backstage corridor; work-light entrance",
+    "mandate": "Work light on a brass-framed pedestal; light-chase entrance",
     "distinctiveness": {
-      "hero_archetype": "K",
+      "hero_archetype": "G",
       "display_face": null,
       "palette_key": null
     }
@@ -2202,7 +2202,7 @@
     "memorable_thing": null,
     "mandate": "Acid schedule sheet; glitch dial steps (T39); frequency marquee (T16)",
     "distinctiveness": {
-      "hero_archetype": "B",
+      "hero_archetype": "D",
       "display_face": null,
       "palette_key": null
     }
@@ -2218,7 +2218,7 @@
     "memorable_thing": null,
     "mandate": "REPAIR DON'T REPLACE manifesto; sticky-stack fixes (T18)",
     "distinctiveness": {
-      "hero_archetype": "L",
+      "hero_archetype": "B",
       "display_face": null,
       "palette_key": null
     }
@@ -2248,9 +2248,9 @@
     "status": "specced",
     "route": "/nonprofit/folio-forward/",
     "memorable_thing": null,
-    "mandate": "Broadsheet appeal masthead; edition counter",
+    "mandate": "Donation ledger set like an estate inventory; edition counter",
     "distinctiveness": {
-      "hero_archetype": "D",
+      "hero_archetype": "I",
       "display_face": null,
       "palette_key": null
     }
@@ -2330,7 +2330,7 @@
     "memorable_thing": null,
     "mandate": "Chrome drivetrain collage; sweep on hover (T37)",
     "distinctiveness": {
-      "hero_archetype": "G",
+      "hero_archetype": "E",
       "display_face": null,
       "palette_key": null
     }
@@ -2346,7 +2346,7 @@
     "memorable_thing": null,
     "mandate": "Wood-type press on a pedestal; glyph waterfall; sorts counter (T05)",
     "distinctiveness": {
-      "hero_archetype": "B",
+      "hero_archetype": "G",
       "display_face": null,
       "palette_key": null
     }
@@ -2362,7 +2362,7 @@
     "memorable_thing": null,
     "mandate": "Pinned coastline chapters (T12); tonnage counters (T05)",
     "distinctiveness": {
-      "hero_archetype": "J",
+      "hero_archetype": "C",
       "display_face": null,
       "palette_key": null
     }
@@ -2378,7 +2378,7 @@
     "memorable_thing": null,
     "mandate": "Evening course panels assemble; lamp-amber counters (T05)",
     "distinctiveness": {
-      "hero_archetype": "B",
+      "hero_archetype": "J",
       "display_face": null,
       "palette_key": null
     }
@@ -2392,9 +2392,9 @@
     "status": "specced",
     "route": "/nonprofit/patch-notes/",
     "memorable_thing": null,
-    "mandate": "Sprite savefile ledger; pixel-step reveals (T40)",
+    "mandate": "Cabinet-frame savefile browser; pixel-step reveals (T40)",
     "distinctiveness": {
-      "hero_archetype": "I",
+      "hero_archetype": "F",
       "display_face": null,
       "palette_key": null
     }
@@ -2408,9 +2408,9 @@
     "status": "specced",
     "route": "/portfolio/atlas-survey-co/",
     "memorable_thing": null,
-    "mandate": "Plot ledger hero; grid materialize (T30)",
+    "mandate": "Survey plots annotated in ruled margins; T30 grid materialize",
     "distinctiveness": {
-      "hero_archetype": "I",
+      "hero_archetype": "L",
       "display_face": null,
       "palette_key": null
     }
@@ -2440,9 +2440,9 @@
     "status": "specced",
     "route": "/portfolio/null-terminal/",
     "memorable_thing": null,
-    "mandate": "Live console hero running \"work.log\" (T04)",
+    "mandate": "Full-bleed phosphor canvas running work.log (T04)",
     "distinctiveness": {
-      "hero_archetype": "F",
+      "hero_archetype": "C",
       "display_face": null,
       "palette_key": null
     }
@@ -2456,9 +2456,9 @@
     "status": "specced",
     "route": "/portfolio/hedgerow-landworks/",
     "memorable_thing": null,
-    "mandate": "Split horizon; planting plan grows on scroll (T11)",
+    "mandate": "60/40 split; planting plan grows on scroll (T11)",
     "distinctiveness": {
-      "hero_archetype": "J",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -2472,9 +2472,9 @@
     "status": "specced",
     "route": "/portfolio/maison-arpent/",
     "memorable_thing": null,
-    "mandate": "Full-bleed section elevation; slow line-mask entrance (T02)",
+    "mandate": "One-point corridor into the residence; slow line-mask entrance (T02)",
     "distinctiveness": {
-      "hero_archetype": "C",
+      "hero_archetype": "K",
       "display_face": null,
       "palette_key": null
     }
@@ -2522,7 +2522,7 @@
     "memorable_thing": null,
     "mandate": "Backstage call-board console; split-flap scene changes (T36)",
     "distinctiveness": {
-      "hero_archetype": "K",
+      "hero_archetype": "F",
       "display_face": null,
       "palette_key": null
     }
@@ -2586,7 +2586,7 @@
     "memorable_thing": null,
     "mandate": "Masthead with margin annotations; footnote doodle hover",
     "distinctiveness": {
-      "hero_archetype": "L",
+      "hero_archetype": "D",
       "display_face": null,
       "palette_key": null
     }
@@ -2666,7 +2666,7 @@
     "memorable_thing": null,
     "mandate": "Raw spec-sheet poster; sticky-stack refits (T18)",
     "distinctiveness": {
-      "hero_archetype": "J",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -2730,7 +2730,7 @@
     "memorable_thing": null,
     "mandate": "Annual report plates; ledger figures count (T05)",
     "distinctiveness": {
-      "hero_archetype": "L",
+      "hero_archetype": "I",
       "display_face": null,
       "palette_key": null
     }
@@ -2746,7 +2746,7 @@
     "memorable_thing": null,
     "mandate": "Pinned waveform scrubs per chapter (T12); margin chapter index",
     "distinctiveness": {
-      "hero_archetype": "B",
+      "hero_archetype": "L",
       "display_face": null,
       "palette_key": null
     }
@@ -2762,7 +2762,7 @@
     "memorable_thing": null,
     "mandate": "Corridor of chrome storefront frames; sweep on hover (T37)",
     "distinctiveness": {
-      "hero_archetype": "F",
+      "hero_archetype": "K",
       "display_face": null,
       "palette_key": null
     }
@@ -2778,7 +2778,7 @@
     "memorable_thing": null,
     "mandate": "Letterbox reveal (T38); before/after grade split horizon",
     "distinctiveness": {
-      "hero_archetype": "K",
+      "hero_archetype": "J",
       "display_face": null,
       "palette_key": null
     }
@@ -2794,7 +2794,7 @@
     "memorable_thing": null,
     "mandate": "Rulebook type stretches on the diagonal (T17); card-name marquee (T16)",
     "distinctiveness": {
-      "hero_archetype": "L",
+      "hero_archetype": "H",
       "display_face": null,
       "palette_key": null
     }
@@ -2808,9 +2808,9 @@
     "status": "specced",
     "route": "/prelaunch/still-air/",
     "memorable_thing": null,
-    "mandate": "Cross-section diagram scrubs open (T11); dimension-line stats",
+    "mandate": "Spec-sheet hero; cross-section diagram scrubs open (T11); dimension-line stats",
     "distinctiveness": {
-      "hero_archetype": "K",
+      "hero_archetype": "I",
       "display_face": null,
       "palette_key": null
     }
@@ -2872,9 +2872,9 @@
     "status": "specced",
     "route": "/prelaunch/seed-round-zine/",
     "memorable_thing": null,
-    "mandate": "Collaged cover mock; overprint shift hovers (T34)",
+    "mandate": "Zine masthead cover, issue 01; overprint shift hovers (T34)",
     "distinctiveness": {
-      "hero_archetype": "E",
+      "hero_archetype": "D",
       "display_face": null,
       "palette_key": null
     }
@@ -2888,9 +2888,9 @@
     "status": "specced",
     "route": "/prelaunch/orchard-fund/",
     "memorable_thing": null,
-    "mandate": "Split horizon; sapling grows with scroll (T11)",
+    "mandate": "Corridor of orchard rows toward the capture form; sapling grows with scroll (T11)",
     "distinctiveness": {
-      "hero_archetype": "J",
+      "hero_archetype": "K",
       "display_face": null,
       "palette_key": null
     }
@@ -2936,9 +2936,9 @@
     "status": "specced",
     "route": "/prelaunch/bramble/",
     "memorable_thing": null,
-    "mandate": "Sticker collage of finds; badges drop and settle (T33)",
+    "mandate": "Trail on a diagonal; finds drop as stickers (T33)",
     "distinctiveness": {
-      "hero_archetype": "E",
+      "hero_archetype": "H",
       "display_face": null,
       "palette_key": null
     }
@@ -2970,7 +2970,7 @@
     "memorable_thing": null,
     "mandate": "Full-bleed liquid chrome; sweep across the chassis (T37)",
     "distinctiveness": {
-      "hero_archetype": "G",
+      "hero_archetype": "C",
       "display_face": null,
       "palette_key": null
     }
@@ -2986,7 +2986,7 @@
     "memorable_thing": null,
     "mandate": "Fog planes dolly (T35); silent beacon pulse",
     "distinctiveness": {
-      "hero_archetype": "F",
+      "hero_archetype": "C",
       "display_face": null,
       "palette_key": null
     }
@@ -3002,7 +3002,7 @@
     "memorable_thing": null,
     "mandate": "Inflated paper planets orbit the capture field; soft settle (T33)",
     "distinctiveness": {
-      "hero_archetype": "B",
+      "hero_archetype": "G",
       "display_face": null,
       "palette_key": null
     }
@@ -3018,7 +3018,7 @@
     "memorable_thing": null,
     "mandate": "Harvest report plates; share counter (T05)",
     "distinctiveness": {
-      "hero_archetype": "L",
+      "hero_archetype": "J",
       "display_face": null,
       "palette_key": null
     }
@@ -3034,7 +3034,7 @@
     "memorable_thing": null,
     "mandate": "Acid scoreboard console; WPM marquee (T16); glitch-step start (T39)",
     "distinctiveness": {
-      "hero_archetype": "B",
+      "hero_archetype": "F",
       "display_face": null,
       "palette_key": null
     }
@@ -3066,7 +3066,7 @@
     "memorable_thing": null,
     "mandate": "Headline weight scrubs with scroll (T17); postcode ticker (T16)",
     "distinctiveness": {
-      "hero_archetype": "K",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -3130,7 +3130,7 @@
     "memorable_thing": null,
     "mandate": "Diagonal PUT IT AWAY monument; highlighter launch date",
     "distinctiveness": {
-      "hero_archetype": "G",
+      "hero_archetype": "H",
       "display_face": null,
       "palette_key": null
     }
@@ -3146,7 +3146,7 @@
     "memorable_thing": null,
     "mandate": "Pinned route map draws downstream per chapter (T12)",
     "distinctiveness": {
-      "hero_archetype": "C",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -3162,7 +3162,7 @@
     "memorable_thing": null,
     "mandate": "Kit parts assemble into a bento panel column; solder-temp sparkline (T11)",
     "distinctiveness": {
-      "hero_archetype": "C",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -3178,7 +3178,7 @@
     "memorable_thing": null,
     "mandate": "Sprite postcards hop in pixel steps (T40); coin-slot send button",
     "distinctiveness": {
-      "hero_archetype": "K",
+      "hero_archetype": "E",
       "display_face": null,
       "palette_key": null
     }
@@ -3194,7 +3194,7 @@
     "memorable_thing": null,
     "mandate": "Corridor of frames; letterbox reveal (T38); reel timecode",
     "distinctiveness": {
-      "hero_archetype": "C",
+      "hero_archetype": "K",
       "display_face": null,
       "palette_key": null
     }
@@ -3226,7 +3226,7 @@
     "memorable_thing": null,
     "mandate": "Panel grid assembles beside the pitch; churn sparklines draw (T11)",
     "distinctiveness": {
-      "hero_archetype": "B",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -3258,7 +3258,7 @@
     "memorable_thing": null,
     "mandate": "Departure-board hero of port calls; T36 split-flap status flips",
     "distinctiveness": {
-      "hero_archetype": "J",
+      "hero_archetype": "F",
       "display_face": null,
       "palette_key": null
     }
@@ -3272,9 +3272,9 @@
     "status": "specced",
     "route": "/saas/atelier-books/",
     "memorable_thing": null,
-    "mandate": "Full-bleed atelier atmosphere; T02 entrance; T31 ink spread on CTA",
+    "mandate": "Ivory type monument in the dark; T02 entrance; T31 ink spread on CTA",
     "distinctiveness": {
-      "hero_archetype": "G",
+      "hero_archetype": "B",
       "display_face": null,
       "palette_key": null
     }
@@ -3290,7 +3290,7 @@
     "memorable_thing": null,
     "mandate": "60/40 split; botanical SVG grows on scroll (T11)",
     "distinctiveness": {
-      "hero_archetype": "J",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -3322,7 +3322,7 @@
     "memorable_thing": null,
     "mandate": "Calm queue console; blur-in entrance (T01 variant); queue dots choreography",
     "distinctiveness": {
-      "hero_archetype": "A",
+      "hero_archetype": "F",
       "display_face": null,
       "palette_key": null
     }
@@ -3370,7 +3370,7 @@
     "memorable_thing": null,
     "mandate": "Quote table as annual-report plate; geometric section dividers",
     "distinctiveness": {
-      "hero_archetype": "F",
+      "hero_archetype": "I",
       "display_face": null,
       "palette_key": null
     }
@@ -3402,7 +3402,7 @@
     "memorable_thing": null,
     "mandate": "Title-card masthead; T38 letterbox reveal; timecode ledger rows",
     "distinctiveness": {
-      "hero_archetype": "I",
+      "hero_archetype": "D",
       "display_face": null,
       "palette_key": null
     }
@@ -3450,7 +3450,7 @@
     "memorable_thing": null,
     "mandate": "Machine pedestal with part-number callouts; hazard-stripe dividers",
     "distinctiveness": {
-      "hero_archetype": "F",
+      "hero_archetype": "G",
       "display_face": null,
       "palette_key": null
     }
@@ -3466,7 +3466,7 @@
     "memorable_thing": null,
     "mandate": "Case-file index hero; T19 cursor-follow matter previews",
     "distinctiveness": {
-      "hero_archetype": "K",
+      "hero_archetype": "L",
       "display_face": null,
       "palette_key": null
     }
@@ -3482,7 +3482,7 @@
     "memorable_thing": null,
     "mandate": "Shelf horizon split; price-tag stickers drop (T33)",
     "distinctiveness": {
-      "hero_archetype": "E",
+      "hero_archetype": "J",
       "display_face": null,
       "palette_key": null
     }
@@ -3546,7 +3546,7 @@
     "memorable_thing": null,
     "mandate": "Chrome sensor split; T37 sweep across live temp readouts",
     "distinctiveness": {
-      "hero_archetype": "F",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -3578,7 +3578,7 @@
     "memorable_thing": null,
     "mandate": "Diagonal yard level; fleet sprites move in steps (T40); T05 HUD counters",
     "distinctiveness": {
-      "hero_archetype": "I",
+      "hero_archetype": "H",
       "display_face": null,
       "palette_key": null
     }
@@ -3626,7 +3626,7 @@
     "memorable_thing": null,
     "mandate": "Estate-inventory ledger hero; process as numbered column rules",
     "distinctiveness": {
-      "hero_archetype": "D",
+      "hero_archetype": "I",
       "display_face": null,
       "palette_key": null
     }
@@ -3658,7 +3658,7 @@
     "memorable_thing": null,
     "mandate": "Shot-index hero; T19 cursor-follow frame previews",
     "distinctiveness": {
-      "hero_archetype": "C",
+      "hero_archetype": "I",
       "display_face": null,
       "palette_key": null
     }
@@ -3706,7 +3706,7 @@
     "memorable_thing": null,
     "mandate": "Findings ledger typed in (T04); redacted-report gallery",
     "distinctiveness": {
-      "hero_archetype": "F",
+      "hero_archetype": "I",
       "display_face": null,
       "palette_key": null
     }
@@ -3722,7 +3722,7 @@
     "memorable_thing": null,
     "mandate": "Chalk-mark marginalia on a suit pattern; measurement lines draw (T11)",
     "distinctiveness": {
-      "hero_archetype": "G",
+      "hero_archetype": "L",
       "display_face": null,
       "palette_key": null
     }
@@ -3754,7 +3754,7 @@
     "memorable_thing": null,
     "mandate": "Raw inspection console; SOOT / STONE text-as-texture; highlighter CTA",
     "distinctiveness": {
-      "hero_archetype": "I",
+      "hero_archetype": "F",
       "display_face": null,
       "palette_key": null
     }
@@ -3770,7 +3770,7 @@
     "memorable_thing": null,
     "mandate": "Treatment journey in chapters; pinned cycle diagram (T12); breath-paced timing",
     "distinctiveness": {
-      "hero_archetype": "J",
+      "hero_archetype": "A",
       "display_face": null,
       "palette_key": null
     }
@@ -3786,7 +3786,7 @@
     "memorable_thing": null,
     "mandate": "Type monument audit claim; T30 entrance; red stamp on booking",
     "distinctiveness": {
-      "hero_archetype": "I",
+      "hero_archetype": "B",
       "display_face": null,
       "palette_key": null
     }
@@ -3850,7 +3850,7 @@
     "memorable_thing": null,
     "mandate": "Orchard tree pedestal with wobbly margin notes; before/after wipes (T03)",
     "distinctiveness": {
-      "hero_archetype": "L",
+      "hero_archetype": "G",
       "display_face": null,
       "palette_key": null
     }
@@ -3866,7 +3866,7 @@
     "memorable_thing": null,
     "mandate": "Annual-report masthead; load tables as geometric plates",
     "distinctiveness": {
-      "hero_archetype": "F",
+      "hero_archetype": "D",
       "display_face": null,
       "palette_key": null
     }
@@ -3882,7 +3882,7 @@
     "memorable_thing": null,
     "mandate": "Evening board on a pedestal; T36 seating flips per course",
     "distinctiveness": {
-      "hero_archetype": "K",
+      "hero_archetype": "G",
       "display_face": null,
       "palette_key": null
     }
@@ -3914,7 +3914,7 @@
     "memorable_thing": null,
     "mandate": "Corridor of filing panels; deadline countdown (T05, quiet)",
     "distinctiveness": {
-      "hero_archetype": "F",
+      "hero_archetype": "K",
       "display_face": null,
       "palette_key": null
     }

@@ -52,12 +52,12 @@ Media rule: this repo uses no stock photography. Hardware pages are built on pre
 | hardware-004 | night-owl-deck | Backlit split mechanical keyboard | 03-terminal-phosphor | B | Phosphor type monument typed in (T04); per-key glow micro |
 | hardware-005 | crescent-kiln | Countertop ceramics kiln | 23-midcentury-annual | J | Kiln-glow horizon as print plate; firing schedule as report table |
 | hardware-006 | meridian-chrono | Titanium GPS field watch | 05-noir-atelier | G | Pedestal; T14 depth; caseback engraving reveal signature |
-| hardware-007 | pika-bot | Screen-free coding robot for kids 6-10 | 06-toybox-pop | E | T33 parts drop and settle; sensor eye follows cursor |
+| hardware-007 | pika-bot | Screen-free coding robot for kids 6-10 | 06-toybox-pop | C | Full-bleed playground scene; T33 parts drop and settle; sensor eye follows cursor |
 | hardware-008 | ferro-press | Manual lever espresso machine | 14-chrome-liquid | G | Chrome pedestal; T37 sweep along the lever on scroll |
 | hardware-009 | gale-mast | Rooftop wind sensor for solar installers | 17-scrolly-atlas | J | Roofline chapters; pinned wind-map evolves per chapter (T12) |
 | hardware-010 | quartz-slate | E-ink writing tablet | 09-porcelain-air | B | Type monument with e-ink refresh stagger as the entrance |
 | hardware-011 | boro-flask | Vacuum lab flask for field science teams | 01-swiss-ledger | K | Ruled-frame corridor to CTA; T30 grid materialize; thermal chart T11 |
-| hardware-012 | echo-brick | Pocket sampler synthesizer | 10-riso-print | E | T34 overprint hovers; step-sequencer marquee (T16) |
+| hardware-012 | echo-brick | Pocket sampler synthesizer | 10-riso-print | H | Synth on a tilted axis; T34 overprint hovers; step-sequencer marquee (T16) |
 | hardware-013 | warden-lock | Offline smart lock with mechanical failsafe | 16-bento-console | F | Status panels assemble around the lock; bolt-slide CTA micro |
 | hardware-014 | atlas-legs | Carbon travel tripod | 12-depth-field | C | T35 dolly through focal planes; leg geometry as parallax layers |
 | hardware-015 | ember-arch | Wood-fired outdoor pizza oven | 13-brutalist-poster | H | Diagonal WOOD / FIRE / 90 SECONDS monument; raw price block |

@@ -45,7 +45,7 @@ Copy length: trial-goal pages run lean (visitor can test the claims themselves);
 | saas-002 | churn-radar | Churn prediction for subscription DTC brands | 16-bento-console | A | Panel grid assembles beside the pitch; churn sparklines draw (T11) |
 | saas-003 | oncall-relay | Incident response and paging for platform teams | 03-terminal-phosphor | F | T04 typed incident feed; log-stream marquee (T16) |
 | saas-004 | freight-lane | Container tracking and demurrage alerts for importers | 22-terminus-board | F | Departure-board hero of port calls; T36 split-flap status flips |
-| saas-005 | atelier-books | Client and invoice management for interior design studios | 05-noir-atelier | C | Full-bleed atelier atmosphere; T02 entrance; T31 ink spread on CTA |
+| saas-005 | atelier-books | Client and invoice management for interior design studios | 05-noir-atelier | B | Ivory type monument in the dark; T02 entrance; T31 ink spread on CTA |
 | saas-006 | greenhouse-io-ops | Climate control monitoring SaaS for greenhouse operators | 04-terra-workshop | A | 60/40 split; botanical SVG grows on scroll (T11) |
 | saas-007 | presswire | Newsroom CMS for local publishers | 02-editorial-broadsheet | D | Masthead hero; T15 reading progress rule |
 | saas-008 | queue-theory | Waitlist and capacity management for clinics | 09-porcelain-air | F | Calm queue console; blur-in entrance (T01 variant); queue dots choreography |

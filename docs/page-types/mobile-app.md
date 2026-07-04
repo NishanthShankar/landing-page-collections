@@ -43,10 +43,10 @@ Required, in this order unless a brief says otherwise:
 |---|---|---|---|---|---|
 | mobile-app-001 | hushling | White noise and sleep sounds for newborns | 09-porcelain-air | C | Full-bleed night gradient recipe; volume-wave scrub (T11) |
 | mobile-app-002 | frond | Plant identification and care schedules | 04-terra-workshop | A | 60/40 split; leaf-vein SVG draws around the frame |
-| mobile-app-003 | pennyjar | Shared budgeting for couples | 06-toybox-pop | E | Coin stickers drop (T33); jar-fill progress signature |
+| mobile-app-003 | pennyjar | Shared budgeting for couples | 06-toybox-pop | G | Coin jar on a pedestal; coin stickers drop (T33); jar-fill signature |
 | mobile-app-004 | twelve-rounds | Interval timer for boxing gyms | 07-industrial-spec | B | Type monument round numbers; bell-count entrance |
 | mobile-app-005 | larksong | Birdsong recognition and walk log | 15-archive-index | L | Species index rows in the margins; T19 cursor-follow sonogram previews |
-| mobile-app-006 | stanza | One poem every morning, read slowly | 02-editorial-broadsheet | D | Masthead hero; line-mask verse entrance (T02) |
+| mobile-app-006 | stanza | One poem every morning, read slowly | 02-editorial-broadsheet | A | Poem left, dateline right; line-mask verse entrance (T02) |
 | mobile-app-007 | pocket-tty | SSH client with hardware key support | 03-terminal-phosphor | F | Frame IS the terminal; T04 typed session |
 | mobile-app-008 | cellar-door | Wine cellar inventory with drink windows | 05-noir-atelier | G | Bottle pedestal; label-engraving reveal |
 | mobile-app-009 | wheatpaste | Photo stickers and zine-style collage maker | 10-riso-print | E | Collage hero; T34 misregistration on every hover |
@@ -58,8 +58,8 @@ Required, in this order unless a brief says otherwise:
 | mobile-app-015 | wanderlap | Random running routes at your exact distance | 17-scrolly-atlas | J | Pinned route map redraws per chapter (T12); km progress rail (T15) |
 | mobile-app-016 | zinefold | Journaling app that prints a monthly zine | 24-sketch-margin | L | Margin doodles annotate the pages; marker-highlight reveals |
 | mobile-app-017 | tideline | Tide, swell, and wind for sea swimmers | 11-kinetic-editorial | J | Headline width axis scrubs with the tide curve (T17) |
-| mobile-app-018 | back-rank | One chess puzzle a day, no engine chat | 01-swiss-ledger | I | Notation ledger hero; piece-move micro on solve |
-| mobile-app-019 | crumbscale | Recipe scaling and baker's percentages | 18-type-specimen | A | Numeral waterfall scales the recipe in the wide column; T17 weight scrub on quantities |
+| mobile-app-018 | back-rank | One chess puzzle a day, no engine chat | 01-swiss-ledger | B | Notation type monument; piece-move micro on solve |
+| mobile-app-019 | crumbscale | Recipe scaling and baker's percentages | 18-type-specimen | L | Recipe in the margin-noted column; numeral waterfall scales it; T17 weight scrub |
 | mobile-app-020 | woodshed | Metronome and practice log for musicians | 23-midcentury-annual | H | Geometric plates rotate in on the beat; tempo pulse paces reveals |
 | mobile-app-021 | tintype | Vintage film camera emulator | 14-chrome-liquid | E | Chrome camera amid film-frame collage; T37 sweep across the lens |
 | mobile-app-022 | curtain-call | Focus timer that draws a theatre curtain over apps | 08-deco-marquee | C | Full-bleed curtain; T03 wipe as the signature |
