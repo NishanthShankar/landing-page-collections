@@ -4,12 +4,12 @@ Living state of the repo. Read this first when resuming work. Update it before e
 
 ## Current phase
 
-**Phase 1: Documentation.** Core doctrine done. Design language and page type specs in progress.
+**Phase 3: Page production.** Docs and catalogue complete. Next action: build pages from the rosters per docs/03-BUILD-GUIDE.md.
 
 ## Phase plan
 
 - [x] Phase 0: Research (landing page taxonomy, 2026 motion practice, conversion anatomy)
-- [ ] Phase 1: Documentation
+- [x] Phase 1: Documentation
   - [x] docs/00-MANIFESTO.md
   - [x] docs/01-ARCHITECTURE.md (Astro-native)
   - [x] docs/02-MOTION.md (technique library T01-T34)
@@ -17,30 +17,30 @@ Living state of the repo. Read this first when resuming work. Update it before e
   - [x] docs/04-QA-CHECKLIST.md
   - [x] design-languages/_TEMPLATE.md
   - [x] design-languages/01-swiss-ledger.md (exemplar)
-  - [ ] design-languages/02-editorial-broadsheet.md
-  - [ ] design-languages/03-terminal-phosphor.md
-  - [ ] design-languages/04-terra-workshop.md
-  - [ ] design-languages/05-noir-atelier.md
-  - [ ] design-languages/06-toybox-pop.md
-  - [ ] design-languages/07-industrial-spec.md
-  - [ ] design-languages/08-deco-marquee.md
-  - [ ] design-languages/09-porcelain-air.md
-  - [ ] design-languages/10-riso-print.md
+  - [x] design-languages/02-editorial-broadsheet.md
+  - [x] design-languages/03-terminal-phosphor.md
+  - [x] design-languages/04-terra-workshop.md
+  - [x] design-languages/05-noir-atelier.md
+  - [x] design-languages/06-toybox-pop.md
+  - [x] design-languages/07-industrial-spec.md
+  - [x] design-languages/08-deco-marquee.md
+  - [x] design-languages/09-porcelain-air.md
+  - [x] design-languages/10-riso-print.md
   - [x] page-types/_TEMPLATE.md
   - [x] page-types/saas.md (exemplar, roster of 25)
-  - [ ] page-types/hardware.md
-  - [ ] page-types/service.md
-  - [ ] page-types/mobile-app.md
-  - [ ] page-types/ecommerce.md
-  - [ ] page-types/education.md
-  - [ ] page-types/event.md
-  - [ ] page-types/prelaunch.md
-  - [ ] page-types/portfolio.md
-  - [ ] page-types/nonprofit.md
-- [ ] Phase 2: Catalogue
-  - [ ] Astro project scaffold (astro.config.mjs, package.json, Base.astro, reset.css)
-  - [ ] catalogue/catalogue.json seeded from all rosters (script: scripts/sync-catalogue.mjs)
-  - [ ] src/pages/index.astro catalogue page (browsable, designed, not slop)
+  - [x] page-types/hardware.md
+  - [x] page-types/service.md
+  - [x] page-types/mobile-app.md
+  - [x] page-types/ecommerce.md
+  - [x] page-types/education.md
+  - [x] page-types/event.md
+  - [x] page-types/prelaunch.md
+  - [x] page-types/portfolio.md
+  - [x] page-types/nonprofit.md
+- [x] Phase 2: Catalogue
+  - [x] Astro project scaffold (astro.config.mjs, package.json, Base.astro, reset.css)
+  - [x] catalogue/catalogue.json seeded from all rosters (script: scripts/sync-catalogue.mjs), 250 entries validated
+  - [x] src/pages/index.astro catalogue page (Swiss Ledger, filters verified in browser)
 - [ ] Phase 3: Page production (250 pages, status tracked in catalogue.json)
   - [ ] saas 0/25, hardware 0/25, service 0/25, mobile-app 0/25, ecommerce 0/25,
         education 0/25, event 0/25, prelaunch 0/25, portfolio 0/25, nonprofit 0/25
@@ -62,6 +62,7 @@ Living state of the repo. Read this first when resuming work. Update it before e
 
 ## Session log
 
+- **2026-07-04 (session 1, end).** All 20 spec docs complete (verified: zero dashes, 250 unique roster entries, zero distinctiveness collisions). Astro scaffolded, build green, catalogue page built and browser-verified (entrance, filters, 250 rows). Phase 3 is next: build pages.
 - **2026-07-04 (session 1).** Researched taxonomy and motion practice. Chose Astro (user decision: SEO priority). Wrote core doctrine (00-04), both templates, swiss-ledger exemplar, saas exemplar with 25-brief roster. Spawned parallel writers for remaining 9 languages and 9 type docs. Next: verify their output, scaffold Astro, build catalogue.
 
 ## How to resume

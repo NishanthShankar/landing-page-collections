@@ -1,0 +1,4002 @@
+[
+  {
+    "id": "ecommerce-001",
+    "type": "ecommerce",
+    "slug": "ember-ridge",
+    "title": "Small-batch fermented hot sauce trio",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/ecommerce/ember-ridge/",
+    "memorable_thing": null,
+    "mandate": "Type monument \"HOT.\"; T33 sticker heat-meter drop",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-002",
+    "type": "ecommerce",
+    "slug": "grove-and-stone",
+    "title": "Single-estate olive oil, harvest-dated",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/ecommerce/grove-and-stone/",
+    "memorable_thing": null,
+    "mandate": "Split horizon grove/bottle; T11 pour scrub",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-003",
+    "type": "ecommerce",
+    "slug": "northlight-shell",
+    "title": "Three-layer waterproof field jacket",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/ecommerce/northlight-shell/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed storm atmosphere; dimension-line fabric callouts",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-004",
+    "type": "ecommerce",
+    "slug": "tidesong-tins",
+    "title": "Artisan tinned fish library, 6 coastal recipes",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/ecommerce/tidesong-tins/",
+    "memorable_thing": null,
+    "mandate": "Cutout tin collage; T34 overprint hover on tins",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-005",
+    "type": "ecommerce",
+    "slug": "veilleuse",
+    "title": "Extrait de parfum in a refillable flacon",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/ecommerce/veilleuse/",
+    "memorable_thing": null,
+    "mandate": "Slow atmosphere entrance; T31 ink spread on buy",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-006",
+    "type": "ecommerce",
+    "slug": "copperline",
+    "title": "Heirloom cast iron skillet, machined smooth",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/ecommerce/copperline/",
+    "memorable_thing": null,
+    "mandate": "T32 exploded seasoning layers in pinned section",
+    "distinctiveness": {
+      "hero_archetype": "A",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-007",
+    "type": "ecommerce",
+    "slug": "meridian-spf",
+    "title": "Mineral sunscreen for daily wear, SPF 42",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/ecommerce/meridian-spf/",
+    "memorable_thing": null,
+    "mandate": "Blur-in entrance; transparency table as clinical panel",
+    "distinctiveness": {
+      "hero_archetype": "A",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-008",
+    "type": "ecommerce",
+    "slug": "penny-farthing",
+    "title": "Mismatched-by-design sock club",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/ecommerce/penny-farthing/",
+    "memorable_thing": null,
+    "mandate": "Sock drawer collage; springy variant picker",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-009",
+    "type": "ecommerce",
+    "slug": "quarterbound",
+    "title": "Letterpress notebooks, sewn spines",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/ecommerce/quarterbound/",
+    "memorable_thing": null,
+    "mandate": "Colophon masthead hero; drop-cap product story",
+    "distinctiveness": {
+      "hero_archetype": "D",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-010",
+    "type": "ecommerce",
+    "slug": "saltglaze",
+    "title": "Stoneware dinner set for six",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/ecommerce/saltglaze/",
+    "memorable_thing": null,
+    "mandate": "Pedestal; glaze-variant selector swaps the scene palette",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-011",
+    "type": "ecommerce",
+    "slug": "lumen-task",
+    "title": "Machined aluminum desk lamp, 3 CCT modes",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/ecommerce/lumen-task/",
+    "memorable_thing": null,
+    "mandate": "Ledger-sheet hero of lumen specs; T05 counters",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-012",
+    "type": "ecommerce",
+    "slug": "drift-linen",
+    "title": "Stonewashed flax linen bedding",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/ecommerce/drift-linen/",
+    "memorable_thing": null,
+    "mandate": "Split horizon bed/sky; weightless T14 depth",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-013",
+    "type": "ecommerce",
+    "slug": "good-boy-biscuits",
+    "title": "Single-ingredient dog treats, 4 proteins",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/ecommerce/good-boy-biscuits/",
+    "memorable_thing": null,
+    "mandate": "Horizon: kitchen counter/dog eye-line; tail-wag micro on CTA",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-014",
+    "type": "ecommerce",
+    "slug": "vesper-amaro",
+    "title": "Small-batch aperitivo, 24 botanicals",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/ecommerce/vesper-amaro/",
+    "memorable_thing": null,
+    "mandate": "Corridor of arches to the bottle; botanical count ticks",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-015",
+    "type": "ecommerce",
+    "slug": "keystrata",
+    "title": "Gasket-mount mechanical keyboard kit",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/ecommerce/keystrata/",
+    "memorable_thing": null,
+    "mandate": "Console frame hero; typed switch-sound legend (T04)",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-016",
+    "type": "ecommerce",
+    "slug": "rolltop-atelier",
+    "title": "Waterproof bike commuter bag, 22L",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/ecommerce/rolltop-atelier/",
+    "memorable_thing": null,
+    "mandate": "Manifest hero: contents list with weights; T15 ticker",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-017",
+    "type": "ecommerce",
+    "slug": "second-order",
+    "title": "Field watch with COSC-grade movement",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/ecommerce/second-order/",
+    "memorable_thing": null,
+    "mandate": "Spec panel as watch dial; tolerance table draws",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-018",
+    "type": "ecommerce",
+    "slug": "seville-and-sons",
+    "title": "Bitter orange marmalade, four-generation recipe",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/ecommerce/seville-and-sons/",
+    "memorable_thing": null,
+    "mandate": "Marginalia hero: recipe notes in margins",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-019",
+    "type": "ecommerce",
+    "slug": "hearthwick",
+    "title": "Beeswax candles, hand-dipped pairs",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/ecommerce/hearthwick/",
+    "memorable_thing": null,
+    "mandate": "Apothecary margin notes; flame flicker as only loop",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-020",
+    "type": "ecommerce",
+    "slug": "loch-and-loom",
+    "title": "Cashmere throw, undyed highland tones",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/ecommerce/loch-and-loom/",
+    "memorable_thing": null,
+    "mandate": "Pedestal on near-black; thread-count hairline draw",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-021",
+    "type": "ecommerce",
+    "slug": "palace-and-pip",
+    "title": "Gilt-edged playing cards, deco court faces",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/ecommerce/palace-and-pip/",
+    "memorable_thing": null,
+    "mandate": "Card corridor deals toward CTA; frame-draw entrance",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-022",
+    "type": "ecommerce",
+    "slug": "marquee-glass",
+    "title": "Etched coupe glasses, set of four",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/ecommerce/marquee-glass/",
+    "memorable_thing": null,
+    "mandate": "Diagonal deco shear; glass etch line-draw on scroll",
+    "distinctiveness": {
+      "hero_archetype": "H",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-023",
+    "type": "ecommerce",
+    "slug": "still-water-labs",
+    "title": "Electrolyte powder, no sweeteners",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/ecommerce/still-water-labs/",
+    "memorable_thing": null,
+    "mandate": "Type monument \"SALT. POTASSIUM. NOTHING ELSE.\"",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-024",
+    "type": "ecommerce",
+    "slug": "solder-society",
+    "title": "Beginner electronics kit, 12 build projects",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/ecommerce/solder-society/",
+    "memorable_thing": null,
+    "mandate": "BOM ledger hero; components light up as list reveals",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "ecommerce-025",
+    "type": "ecommerce",
+    "slug": "pressgang-supply",
+    "title": "Screen-printed shop tees, monthly drop",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/ecommerce/pressgang-supply/",
+    "memorable_thing": null,
+    "mandate": "Zine masthead; misregistered drop number stamp",
+    "distinctiveness": {
+      "hero_archetype": "D",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-001",
+    "type": "education",
+    "slug": "model-city",
+    "title": "Financial modeling cohort for operators",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/education/model-city/",
+    "memorable_thing": null,
+    "mandate": "Syllabus as ledger sheet; T05 workload counters",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-002",
+    "type": "education",
+    "slug": "axis-and-ink",
+    "title": "Data visualization course for analysts",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/education/axis-and-ink/",
+    "memorable_thing": null,
+    "mandate": "Type monument \"SHOW THE NUMBER.\"; chart draws behind (T11)",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-003",
+    "type": "education",
+    "slug": "measure-twice",
+    "title": "Analytics engineering bootcamp, dbt-centered",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/education/measure-twice/",
+    "memorable_thing": null,
+    "mandate": "Console frame: a model compiles as the hero",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-004",
+    "type": "education",
+    "slug": "table-talk",
+    "title": "Food writing workshop, 4 weekends",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/education/table-talk/",
+    "memorable_thing": null,
+    "mandate": "Masthead hero as a food section front page",
+    "distinctiveness": {
+      "hero_archetype": "D",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-005",
+    "type": "education",
+    "slug": "the-long-lede",
+    "title": "Long-form journalism fellowship, 12 weeks",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/education/the-long-lede/",
+    "memorable_thing": null,
+    "mandate": "Marginalia hero: editor's notes in the margins",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-006",
+    "type": "education",
+    "slug": "red-pen-studio",
+    "title": "Developmental editing masterclass",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/education/red-pen-studio/",
+    "memorable_thing": null,
+    "mandate": "Monument headline with visible edit marks striking through",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-007",
+    "type": "education",
+    "slug": "ring-zero",
+    "title": "Systems programming course in Rust and C",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/education/ring-zero/",
+    "memorable_thing": null,
+    "mandate": "T04 typed compiler session; memory-map scrub (T11)",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-008",
+    "type": "education",
+    "slug": "unbox-the-binary",
+    "title": "Reverse engineering academy with CTF ladder",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/education/unbox-the-binary/",
+    "memorable_thing": null,
+    "mandate": "Hex-dump syllabus ledger; flags tick as sections pass",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-009",
+    "type": "education",
+    "slug": "packet-school",
+    "title": "Network engineering fundamentals, homelab-first",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/education/packet-school/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed topology map materializes; amber variant",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-010",
+    "type": "education",
+    "slug": "swale-and-berm",
+    "title": "Permaculture design certificate, site-based",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/education/swale-and-berm/",
+    "memorable_thing": null,
+    "mandate": "Split horizon: canopy/soil; site plan grows on scroll",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-011",
+    "type": "education",
+    "slug": "hedgerow-school",
+    "title": "Seasonal foraging field course",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/education/hedgerow-school/",
+    "memorable_thing": null,
+    "mandate": "Field-notebook margins; hand-drawn species annotations",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-012",
+    "type": "education",
+    "slug": "decant",
+    "title": "Sommelier certification prep, blind-tasting method",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/education/decant/",
+    "memorable_thing": null,
+    "mandate": "Cellar corridor to the CTA; T31 wine-dark ink spread",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-013",
+    "type": "education",
+    "slug": "escapement",
+    "title": "Weekend watchmaking atelier, build your own caliber",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/education/escapement/",
+    "memorable_thing": null,
+    "mandate": "Movement on a pedestal; T32 exploded caliber pinned",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-014",
+    "type": "education",
+    "slug": "loop-and-var",
+    "title": "Coding camp for ages 8-12, game-first",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/education/loop-and-var/",
+    "memorable_thing": null,
+    "mandate": "Sticker collage of student games; T33 badge drop",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-015",
+    "type": "education",
+    "slug": "yes-and-work",
+    "title": "Improv for product teams, 5 evening sessions",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/education/yes-and-work/",
+    "memorable_thing": null,
+    "mandate": "Diagonal axis: dialogue bubbles shear across",
+    "distinctiveness": {
+      "hero_archetype": "H",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-016",
+    "type": "education",
+    "slug": "bead-and-torch",
+    "title": "Welding fundamentals, 3-weekend certification",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/education/bead-and-torch/",
+    "memorable_thing": null,
+    "mandate": "Horizon: bench/sparks; PPE checklist manifest",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-017",
+    "type": "education",
+    "slug": "chips-and-coolant",
+    "title": "CNC machining bootcamp, job-shop ready",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/education/chips-and-coolant/",
+    "memorable_thing": null,
+    "mandate": "Tolerance-spec syllabus sheet; dimension lines animate",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-018",
+    "type": "education",
+    "slug": "limelight-lab",
+    "title": "Stage lighting design course with venue practicum",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/education/limelight-lab/",
+    "memorable_thing": null,
+    "mandate": "Corridor of lit prosceniums; follow-spot hover micro",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-019",
+    "type": "education",
+    "slug": "bel-canto-week",
+    "title": "Classical voice intensive, 6 days residential",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/education/bel-canto-week/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed stage atmosphere; program-bill typography",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-020",
+    "type": "education",
+    "slug": "field-notes-ux",
+    "title": "UX research certificate, evidence-first",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/education/field-notes-ux/",
+    "memorable_thing": null,
+    "mandate": "Blur-in; research-artifact gallery with weightless reveals",
+    "distinctiveness": {
+      "hero_archetype": "A",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-021",
+    "type": "education",
+    "slug": "eight-weeks-still",
+    "title": "Mindfulness-based stress reduction, live cohort",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/education/eight-weeks-still/",
+    "memorable_thing": null,
+    "mandate": "Breath-line horizon divides hero; slow ease throughout",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-022",
+    "type": "education",
+    "slug": "plain-words",
+    "title": "Technical writing course for engineers",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/education/plain-words/",
+    "memorable_thing": null,
+    "mandate": "Marginalia: before/after sentence edits in margins",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-023",
+    "type": "education",
+    "slug": "grain-and-frame",
+    "title": "Street photography workshop, city-walk format",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/education/grain-and-frame/",
+    "memorable_thing": null,
+    "mandate": "Contact-sheet collage; T34 misregistered frame hovers",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-024",
+    "type": "education",
+    "slug": "pull-and-cure",
+    "title": "Screen printing weekend, take home your edition",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/education/pull-and-cure/",
+    "memorable_thing": null,
+    "mandate": "Diagonal squeegee axis; ink-layer buildup on scroll",
+    "distinctiveness": {
+      "hero_archetype": "H",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "education-025",
+    "type": "education",
+    "slug": "bedroom-to-master",
+    "title": "Music production course, finish 3 tracks",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/education/bedroom-to-master/",
+    "memorable_thing": null,
+    "mandate": "Gig-poster masthead; waveform marquee (T16)",
+    "distinctiveness": {
+      "hero_archetype": "D",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-001",
+    "type": "event",
+    "slug": "close-loop-summit",
+    "title": "Fintech operations summit, 2 days, Amsterdam",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/event/close-loop-summit/",
+    "memorable_thing": null,
+    "mandate": "Agenda-as-ledger hero; T30 grid entrance",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-002",
+    "type": "event",
+    "slug": "tokens-conf",
+    "title": "Design systems conference, 1 day, Berlin",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/event/tokens-conf/",
+    "memorable_thing": null,
+    "mandate": "Monument \"SYSTEMS.\"; red stamp on register",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-003",
+    "type": "event",
+    "slug": "folio-festival",
+    "title": "Independent literary festival, 3 days, Bath",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/event/folio-festival/",
+    "memorable_thing": null,
+    "mandate": "Festival front page masthead; T15 programme rule",
+    "distinctiveness": {
+      "hero_archetype": "D",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-004",
+    "type": "event",
+    "slug": "flicker-season",
+    "title": "Essay film screening series, monthly",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/event/flicker-season/",
+    "memorable_thing": null,
+    "mandate": "Marginalia hero: programme notes in margins",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-005",
+    "type": "event",
+    "slug": "set-in-metal",
+    "title": "Letterpress and type fair, weekend, Leipzig",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/event/set-in-metal/",
+    "memorable_thing": null,
+    "mandate": "Specimen-sheet monument; ornament dividers draw",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-006",
+    "type": "event",
+    "slug": "shellcode-city",
+    "title": "Security CTF conference with live finals",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/event/shellcode-city/",
+    "memorable_thing": null,
+    "mandate": "Console hero streams the scoreboard (T04); countdown in prompt",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-007",
+    "type": "event",
+    "slug": "upstream-summit",
+    "title": "Open source maintainers summit, invite + apply",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/event/upstream-summit/",
+    "memorable_thing": null,
+    "mandate": "Speaker roster as a commit log ledger",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-008",
+    "type": "event",
+    "slug": "seed-swap-day",
+    "title": "Community seed swap and garden fair, free",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/event/seed-swap-day/",
+    "memorable_thing": null,
+    "mandate": "Horizon: field/table; hand-drawn wayfinding",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-009",
+    "type": "event",
+    "slug": "ridgeline-fest",
+    "title": "Trail running festival, 3 distances, Snowdonia",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/event/ridgeline-fest/",
+    "memorable_thing": null,
+    "mandate": "Elevation profile scrub (T11) beside the atom",
+    "distinctiveness": {
+      "hero_archetype": "A",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-010",
+    "type": "event",
+    "slug": "the-glasshouse-gala",
+    "title": "Charity gala dinner, botanical conservatory",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/event/the-glasshouse-gala/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed conservatory dusk; T02 entrance; menu reveal",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-011",
+    "type": "event",
+    "slug": "blue-hour-sessions",
+    "title": "Jazz supper club residency, 8 nights",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/event/blue-hour-sessions/",
+    "memorable_thing": null,
+    "mandate": "Corridor of stage light pools; set-list rail (T13)",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-012",
+    "type": "event",
+    "slug": "the-winding-room",
+    "title": "Vintage watch auction weekend, viewing + sale",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/event/the-winding-room/",
+    "memorable_thing": null,
+    "mandate": "Lot 1 on a pedestal; lot numbers tick (T05)",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-013",
+    "type": "event",
+    "slug": "tinker-town",
+    "title": "Family science festival, 40 hands-on stations",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/event/tinker-town/",
+    "memorable_thing": null,
+    "mandate": "Station-map collage; T33 badge drops per section",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-014",
+    "type": "event",
+    "slug": "jam-48",
+    "title": "Community game jam, 48 hours, theme sealed",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/event/jam-48/",
+    "memorable_thing": null,
+    "mandate": "Diagonal timer axis; springy team counter",
+    "distinctiveness": {
+      "hero_archetype": "H",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-015",
+    "type": "event",
+    "slug": "porchlight-social",
+    "title": "Neighborhood summer block party and makers market",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/event/porchlight-social/",
+    "memorable_thing": null,
+    "mandate": "Street horizon; bunting draws in (scaleX)",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-016",
+    "type": "event",
+    "slug": "sparks-and-steel",
+    "title": "Robot combat league open, qualifiers + finals",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/event/sparks-and-steel/",
+    "memorable_thing": null,
+    "mandate": "Arena status board hero; hazard-stripe countdown",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-017",
+    "type": "event",
+    "slug": "rust-and-throttle",
+    "title": "Vintage motorcycle rally and swap meet",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/event/rust-and-throttle/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed workshop atmosphere; spec-plate tickets",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-018",
+    "type": "event",
+    "slug": "intermission-ball",
+    "title": "New year masquerade at a restored picture palace",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/event/intermission-ball/",
+    "memorable_thing": null,
+    "mandate": "Deco fan fans open (T03 wipe); theatre-board flip countdown",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-019",
+    "type": "event",
+    "slug": "noir-november",
+    "title": "Film noir festival, 20 restorations, 10 nights",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/event/noir-november/",
+    "memorable_thing": null,
+    "mandate": "One-point corridor of marquee frames; title cards rail",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-020",
+    "type": "event",
+    "slug": "curtain-up-centenary",
+    "title": "Historic theatre reopening gala season launch",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/event/curtain-up-centenary/",
+    "memorable_thing": null,
+    "mandate": "The building as the object on a pedestal; brass line draw",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-021",
+    "type": "event",
+    "slug": "signal-and-noise",
+    "title": "Healthcare AI symposium, clinical audience",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/event/signal-and-noise/",
+    "memorable_thing": null,
+    "mandate": "Weightless reveals; evidence-first premise block",
+    "distinctiveness": {
+      "hero_archetype": "A",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-022",
+    "type": "event",
+    "slug": "still-point-retreat",
+    "title": "Silent wellness retreat, 4 days, coastal",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/event/still-point-retreat/",
+    "memorable_thing": null,
+    "mandate": "Sea-line horizon; the only loop is a slow tide",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-023",
+    "type": "event",
+    "slug": "staple-city",
+    "title": "Zine fest and small press expo, free entry",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/event/staple-city/",
+    "memorable_thing": null,
+    "mandate": "Table-map collage; T34 misregistration on exhibitor names",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-024",
+    "type": "event",
+    "slug": "loud-out-loud",
+    "title": "Battle of the bands, all-ages, 3 stages",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/event/loud-out-loud/",
+    "memorable_thing": null,
+    "mandate": "Gig-poster diagonal; lineup as torn-flyer marquee (T16)",
+    "distinctiveness": {
+      "hero_archetype": "H",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "event-025",
+    "type": "event",
+    "slug": "kickflip-classic",
+    "title": "Street skate competition and video premiere",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/event/kickflip-classic/",
+    "memorable_thing": null,
+    "mandate": "Deck-graphic masthead; results ticker",
+    "distinctiveness": {
+      "hero_archetype": "D",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-001",
+    "type": "hardware",
+    "slug": "strata-meter",
+    "title": "Pocket soil sensor for market gardeners",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/hardware/strata-meter/",
+    "memorable_thing": null,
+    "mandate": "T32 exploded probe layers; seed-packet in-the-box art",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-002",
+    "type": "hardware",
+    "slug": "onyx-cell",
+    "title": "Modular power station for off-grid cabins",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/hardware/onyx-cell/",
+    "memorable_thing": null,
+    "mandate": "Spec-sheet hero; dimension lines draw on scroll (T11)",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-003",
+    "type": "hardware",
+    "slug": "aria-loom",
+    "title": "Desktop Jacquard loom for textile studios",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/hardware/aria-loom/",
+    "memorable_thing": null,
+    "mandate": "Masthead as pattern card; thread-path scrub (T11)",
+    "distinctiveness": {
+      "hero_archetype": "D",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-004",
+    "type": "hardware",
+    "slug": "night-owl-deck",
+    "title": "Backlit split mechanical keyboard",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/hardware/night-owl-deck/",
+    "memorable_thing": null,
+    "mandate": "T04 typed demo inside the hero frame; per-key glow micro",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-005",
+    "type": "hardware",
+    "slug": "crescent-kiln",
+    "title": "Countertop ceramics kiln",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/hardware/crescent-kiln/",
+    "memorable_thing": null,
+    "mandate": "Split horizon with kiln-glow band; firing-temp counter (T05)",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-006",
+    "type": "hardware",
+    "slug": "meridian-chrono",
+    "title": "Titanium GPS field watch",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/hardware/meridian-chrono/",
+    "memorable_thing": null,
+    "mandate": "Pedestal; T14 depth; caseback engraving reveal signature",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-007",
+    "type": "hardware",
+    "slug": "pika-bot",
+    "title": "Screen-free coding robot for kids 6-10",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/hardware/pika-bot/",
+    "memorable_thing": null,
+    "mandate": "T33 parts drop and settle; sensor eye follows cursor",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-008",
+    "type": "hardware",
+    "slug": "ferro-press",
+    "title": "Manual lever espresso machine",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/hardware/ferro-press/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed steam atmosphere; pressure gauge scrub (T11)",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-009",
+    "type": "hardware",
+    "slug": "gale-mast",
+    "title": "Rooftop wind sensor for solar installers",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/hardware/gale-mast/",
+    "memorable_thing": null,
+    "mandate": "Roofline horizon diagram; live wind-speed marquee (T16)",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-010",
+    "type": "hardware",
+    "slug": "quartz-slate",
+    "title": "E-ink writing tablet",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/hardware/quartz-slate/",
+    "memorable_thing": null,
+    "mandate": "Type monument with e-ink refresh stagger as the entrance",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-011",
+    "type": "hardware",
+    "slug": "boro-flask",
+    "title": "Vacuum lab flask for field science teams",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/hardware/boro-flask/",
+    "memorable_thing": null,
+    "mandate": "Ledger hero; T30 grid materialize; thermal chart T11",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-012",
+    "type": "hardware",
+    "slug": "echo-brick",
+    "title": "Pocket sampler synthesizer",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/hardware/echo-brick/",
+    "memorable_thing": null,
+    "mandate": "T34 overprint hovers; step-sequencer marquee (T16)",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-013",
+    "type": "hardware",
+    "slug": "warden-lock",
+    "title": "Offline smart lock with mechanical failsafe",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/hardware/warden-lock/",
+    "memorable_thing": null,
+    "mandate": "Corridor of nested door frames; bolt-slide CTA micro",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-014",
+    "type": "hardware",
+    "slug": "atlas-legs",
+    "title": "Carbon travel tripod",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/hardware/atlas-legs/",
+    "memorable_thing": null,
+    "mandate": "70/30 split; leg-geometry diagram assembles (T11)",
+    "distinctiveness": {
+      "hero_archetype": "A",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-015",
+    "type": "hardware",
+    "slug": "ember-arch",
+    "title": "Wood-fired outdoor pizza oven",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/hardware/ember-arch/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed ember atmosphere; dome cutaway pinned (T12)",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-016",
+    "type": "hardware",
+    "slug": "signal-fin",
+    "title": "Bike radar and brake light",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/hardware/signal-fin/",
+    "memorable_thing": null,
+    "mandate": "Road horizon; approaching-traffic dots choreography",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-017",
+    "type": "hardware",
+    "slug": "verdi-hive",
+    "title": "Sensor-monitored beehive kit",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/hardware/verdi-hive/",
+    "memorable_thing": null,
+    "mandate": "Marginalia hero as a naturalist's log; hive cutaway",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-018",
+    "type": "hardware",
+    "slug": "lumen-brick",
+    "title": "Pocket cinema LED panel for filmmakers",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/hardware/lumen-brick/",
+    "memorable_thing": null,
+    "mandate": "Corridor of light frames; CRI spec table in brass rules",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-019",
+    "type": "hardware",
+    "slug": "tessera-tile",
+    "title": "Modular acoustic wall tiles",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/hardware/tessera-tile/",
+    "memorable_thing": null,
+    "mandate": "Stacked tile collage assembles on scroll; NRC chart",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-020",
+    "type": "hardware",
+    "slug": "rook-router",
+    "title": "Travel router with built-in VPN",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/hardware/rook-router/",
+    "memorable_thing": null,
+    "mandate": "Hex-dump spec hero; packet counters (T05); amber variant",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-021",
+    "type": "hardware",
+    "slug": "pluma-51",
+    "title": "Refillable stylus and fountain pen hybrid",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/hardware/pluma-51/",
+    "memorable_thing": null,
+    "mandate": "Marginalia; ink-line draws the page's rules as signature",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-022",
+    "type": "hardware",
+    "slug": "brace-jack",
+    "title": "Hydraulic bike repair stand",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/hardware/brace-jack/",
+    "memorable_thing": null,
+    "mandate": "Pedestal with load-rating callouts; clamp-action micro",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-023",
+    "type": "hardware",
+    "slug": "frost-larder",
+    "title": "Fermentation and curing fridge",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/hardware/frost-larder/",
+    "memorable_thing": null,
+    "mandate": "Console frame: temperature program panel; Ledger Blue variant",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-024",
+    "type": "hardware",
+    "slug": "tivoli-letters",
+    "title": "LED marquee letter lights for home bars",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/hardware/tivoli-letters/",
+    "memorable_thing": null,
+    "mandate": "Diagonal composition; bulb-by-bulb ignition entrance",
+    "distinctiveness": {
+      "hero_archetype": "H",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "hardware-025",
+    "type": "hardware",
+    "slug": "veil-frame",
+    "title": "Air quality monitor disguised as wall art",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/hardware/veil-frame/",
+    "memorable_thing": null,
+    "mandate": "Type monument; ink density visualizes AQI as signature",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-001",
+    "type": "mobile-app",
+    "slug": "hushling",
+    "title": "White noise and sleep sounds for newborns",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/mobile-app/hushling/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed night gradient recipe; volume-wave scrub (T11)",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-002",
+    "type": "mobile-app",
+    "slug": "frond",
+    "title": "Plant identification and care schedules",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/mobile-app/frond/",
+    "memorable_thing": null,
+    "mandate": "60/40 split; leaf-vein SVG draws around the frame",
+    "distinctiveness": {
+      "hero_archetype": "A",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-003",
+    "type": "mobile-app",
+    "slug": "pennyjar",
+    "title": "Shared budgeting for couples",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/mobile-app/pennyjar/",
+    "memorable_thing": null,
+    "mandate": "Coin stickers drop (T33); jar-fill progress signature",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-004",
+    "type": "mobile-app",
+    "slug": "twelve-rounds",
+    "title": "Interval timer for boxing gyms",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/mobile-app/twelve-rounds/",
+    "memorable_thing": null,
+    "mandate": "Type monument round numbers; bell-count entrance",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-005",
+    "type": "mobile-app",
+    "slug": "larksong",
+    "title": "Birdsong recognition and walk log",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/mobile-app/larksong/",
+    "memorable_thing": null,
+    "mandate": "Field-notes marginalia; sonogram scrub (T11)",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-006",
+    "type": "mobile-app",
+    "slug": "stanza",
+    "title": "One poem every morning, read slowly",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/mobile-app/stanza/",
+    "memorable_thing": null,
+    "mandate": "Masthead hero; line-mask verse entrance (T02)",
+    "distinctiveness": {
+      "hero_archetype": "D",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-007",
+    "type": "mobile-app",
+    "slug": "pocket-tty",
+    "title": "SSH client with hardware key support",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/mobile-app/pocket-tty/",
+    "memorable_thing": null,
+    "mandate": "Frame IS the terminal; T04 typed session",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-008",
+    "type": "mobile-app",
+    "slug": "cellar-door",
+    "title": "Wine cellar inventory with drink windows",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/mobile-app/cellar-door/",
+    "memorable_thing": null,
+    "mandate": "Bottle pedestal; label-engraving reveal",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-009",
+    "type": "mobile-app",
+    "slug": "wheatpaste",
+    "title": "Photo stickers and zine-style collage maker",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/mobile-app/wheatpaste/",
+    "memorable_thing": null,
+    "mandate": "Collage hero; T34 misregistration on every hover",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-010",
+    "type": "mobile-app",
+    "slug": "quiet-carriage",
+    "title": "Meditation timed to your actual commute",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/mobile-app/quiet-carriage/",
+    "memorable_thing": null,
+    "mandate": "Train-corridor depth; breath-paced reveals",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-011",
+    "type": "mobile-app",
+    "slug": "evensplit",
+    "title": "Trip expense splitting without accounts",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/mobile-app/evensplit/",
+    "memorable_thing": null,
+    "mandate": "Diagonal receipt cascade; balance counter (T05)",
+    "distinctiveness": {
+      "hero_archetype": "H",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-012",
+    "type": "mobile-app",
+    "slug": "pixel-warren",
+    "title": "Habit tracker where streaks feed pixel pets",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/mobile-app/pixel-warren/",
+    "memorable_thing": null,
+    "mandate": "Game-console frame; pet-hop micro on checklist tick",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-013",
+    "type": "mobile-app",
+    "slug": "starwheel",
+    "title": "Stargazing guide with light pollution maps",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/mobile-app/starwheel/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed sky; constellation lines draw (T11)",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-014",
+    "type": "mobile-app",
+    "slug": "slangcard",
+    "title": "Language flashcards built from meme formats",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/mobile-app/slangcard/",
+    "memorable_thing": null,
+    "mandate": "Loud type monument; card-flip stack signature",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-015",
+    "type": "mobile-app",
+    "slug": "wanderlap",
+    "title": "Random running routes at your exact distance",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/mobile-app/wanderlap/",
+    "memorable_thing": null,
+    "mandate": "Road horizon; route-line scrub with km ticks (T15)",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-016",
+    "type": "mobile-app",
+    "slug": "zinefold",
+    "title": "Journaling app that prints a monthly zine",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/mobile-app/zinefold/",
+    "memorable_thing": null,
+    "mandate": "Riso masthead; page-fold signature move",
+    "distinctiveness": {
+      "hero_archetype": "D",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-017",
+    "type": "mobile-app",
+    "slug": "tideline",
+    "title": "Tide, swell, and wind for sea swimmers",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/mobile-app/tideline/",
+    "memorable_thing": null,
+    "mandate": "Split horizon at the waterline; tide curve scrub (T11)",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-018",
+    "type": "mobile-app",
+    "slug": "back-rank",
+    "title": "One chess puzzle a day, no engine chat",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/mobile-app/back-rank/",
+    "memorable_thing": null,
+    "mandate": "Notation ledger hero; piece-move micro on solve",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-019",
+    "type": "mobile-app",
+    "slug": "crumbscale",
+    "title": "Recipe scaling and baker's percentages",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/mobile-app/crumbscale/",
+    "memorable_thing": null,
+    "mandate": "70/30 split; ratio table recalculates on scroll (T05)",
+    "distinctiveness": {
+      "hero_archetype": "A",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-020",
+    "type": "mobile-app",
+    "slug": "woodshed",
+    "title": "Metronome and practice log for musicians",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/mobile-app/woodshed/",
+    "memorable_thing": null,
+    "mandate": "Stage-door corridor; tempo-pulse page rhythm",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-021",
+    "type": "mobile-app",
+    "slug": "tintype",
+    "title": "Vintage film camera emulator",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/mobile-app/tintype/",
+    "memorable_thing": null,
+    "mandate": "Camera pedestal in brass rules; shutter-blink entrance",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-022",
+    "type": "mobile-app",
+    "slug": "curtain-call",
+    "title": "Focus timer that draws a theatre curtain over apps",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/mobile-app/curtain-call/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed curtain; T03 wipe as the signature",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-023",
+    "type": "mobile-app",
+    "slug": "earmark",
+    "title": "Timestamped notes on podcast moments",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/mobile-app/earmark/",
+    "memorable_thing": null,
+    "mandate": "Pull-quote margins; waveform annotation micro",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-024",
+    "type": "mobile-app",
+    "slug": "gridsmith",
+    "title": "Crossword construction and clue community",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/mobile-app/gridsmith/",
+    "memorable_thing": null,
+    "mandate": "Grid-as-ledger hero; cells fill on scroll (T12)",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "mobile-app-025",
+    "type": "mobile-app",
+    "slug": "night-bell",
+    "title": "On-call alerts with sleep-safe escalation",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/mobile-app/night-bell/",
+    "memorable_thing": null,
+    "mandate": "Pager-log hero; escalation counter; amber variant",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-001",
+    "type": "nonprofit",
+    "slug": "open-ledger-aid",
+    "title": "Relief fund publishing every transaction publicly",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/nonprofit/open-ledger-aid/",
+    "memorable_thing": null,
+    "mandate": "Live transaction ledger hero; counters (T05)",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-002",
+    "type": "nonprofit",
+    "slug": "riverbank-trust",
+    "title": "Urban river cleanup trust",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/nonprofit/riverbank-trust/",
+    "memorable_thing": null,
+    "mandate": "Waterline horizon; river clears as scroll proceeds (T11)",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-003",
+    "type": "nonprofit",
+    "slug": "lantern-line",
+    "title": "Overnight crisis text line for shift workers",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/nonprofit/lantern-line/",
+    "memorable_thing": null,
+    "mandate": "Quiet type monument; slow light-pulse signature",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-004",
+    "type": "nonprofit",
+    "slug": "bright-crate",
+    "title": "School supply kits for rural classrooms",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/nonprofit/bright-crate/",
+    "memorable_thing": null,
+    "mandate": "Kit contents collage; supplies drop and settle (T33)",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-005",
+    "type": "nonprofit",
+    "slug": "verse-house",
+    "title": "Poetry residency foundation",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/nonprofit/verse-house/",
+    "memorable_thing": null,
+    "mandate": "Marginalia hero; donor names set as footnotes",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-006",
+    "type": "nonprofit",
+    "slug": "patchbay",
+    "title": "Refurbished instruments for school bands",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/nonprofit/patchbay/",
+    "memorable_thing": null,
+    "mandate": "Gig-poster collage; overprint shift hovers (T34)",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-007",
+    "type": "nonprofit",
+    "slug": "deep-field",
+    "title": "Dark-sky preservation society",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/nonprofit/deep-field/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed night gradient; constellation lines draw (T11)",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-008",
+    "type": "nonprofit",
+    "slug": "safe-harbour-code",
+    "title": "Open source maintenance fund",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/nonprofit/safe-harbour-code/",
+    "memorable_thing": null,
+    "mandate": "Terminal donate prompt; commit-stream marquee (T16)",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-009",
+    "type": "nonprofit",
+    "slug": "granary-commons",
+    "title": "Community grain bank and mill",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/nonprofit/granary-commons/",
+    "memorable_thing": null,
+    "mandate": "Millstone pedestal; flour-grain texture recipe",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-010",
+    "type": "nonprofit",
+    "slug": "stagehand",
+    "title": "Fund for injured theatre technicians",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/nonprofit/stagehand/",
+    "memorable_thing": null,
+    "mandate": "Backstage corridor; work-light entrance",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-011",
+    "type": "nonprofit",
+    "slug": "census-of-birds",
+    "title": "Volunteer bird count network",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/nonprofit/census-of-birds/",
+    "memorable_thing": null,
+    "mandate": "Tally-mark type monument; count ticks up (T05)",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-012",
+    "type": "nonprofit",
+    "slug": "long-table",
+    "title": "Neighborhood meal program",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/nonprofit/long-table/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed illustrated table; plates fill as gifts land",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-013",
+    "type": "nonprofit",
+    "slug": "signal-boost",
+    "title": "Community radio rescue campaign",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/nonprofit/signal-boost/",
+    "memorable_thing": null,
+    "mandate": "Riso broadcast monument; frequency-band marquee (T16)",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-014",
+    "type": "nonprofit",
+    "slug": "mend-collective",
+    "title": "Repair cafe network",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/nonprofit/mend-collective/",
+    "memorable_thing": null,
+    "mandate": "Marginalia repair tags; stitched underline micro (T22 variant)",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-015",
+    "type": "nonprofit",
+    "slug": "first-light-fund",
+    "title": "Neonatal transport charity",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/nonprofit/first-light-fund/",
+    "memorable_thing": null,
+    "mandate": "Corridor of soft frames; steady heartbeat progress artifact (T15)",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-016",
+    "type": "nonprofit",
+    "slug": "folio-forward",
+    "title": "Prison library book drives",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/nonprofit/folio-forward/",
+    "memorable_thing": null,
+    "mandate": "Broadsheet appeal masthead; edition counter",
+    "distinctiveness": {
+      "hero_archetype": "D",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-017",
+    "type": "nonprofit",
+    "slug": "high-water-watch",
+    "title": "Flood early-warning volunteer network",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/nonprofit/high-water-watch/",
+    "memorable_thing": null,
+    "mandate": "River gauge console; level scrubs with scroll (T11)",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-018",
+    "type": "nonprofit",
+    "slug": "seed-library",
+    "title": "Heirloom seed lending library",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/nonprofit/seed-library/",
+    "memorable_thing": null,
+    "mandate": "Marginalia seed envelopes; germination doodles draw in",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-019",
+    "type": "nonprofit",
+    "slug": "quiet-rooms",
+    "title": "Sensory-friendly hours in public museums",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/nonprofit/quiet-rooms/",
+    "memorable_thing": null,
+    "mandate": "Asymmetric split; soft layered depth, weightless reveals",
+    "distinctiveness": {
+      "hero_archetype": "A",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-020",
+    "type": "nonprofit",
+    "slug": "old-growth-legal",
+    "title": "Legal defense fund for ancient forests",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/nonprofit/old-growth-legal/",
+    "memorable_thing": null,
+    "mandate": "Evidence ledger in gold hairlines; slow row reveals",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-021",
+    "type": "nonprofit",
+    "slug": "crank-and-chain",
+    "title": "Bike repair training for teens",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/nonprofit/crank-and-chain/",
+    "memorable_thing": null,
+    "mandate": "Drivetrain pedestal; exploded chain pin (T32)",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-022",
+    "type": "nonprofit",
+    "slug": "letterpress-legacy",
+    "title": "Campaign to save a historic print shop",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/nonprofit/letterpress-legacy/",
+    "memorable_thing": null,
+    "mandate": "Wood-type monument; press-bed slide entrance (T03)",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-023",
+    "type": "nonprofit",
+    "slug": "net-positive",
+    "title": "Fishing net recycling cooperative",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/nonprofit/net-positive/",
+    "memorable_thing": null,
+    "mandate": "Catch-weight ledger horizon; tonnage counters (T05)",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-024",
+    "type": "nonprofit",
+    "slug": "midnight-oil",
+    "title": "Scholarships for night-school students",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/nonprofit/midnight-oil/",
+    "memorable_thing": null,
+    "mandate": "Marquee type monument; lamp-glow chase signature",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "nonprofit-025",
+    "type": "nonprofit",
+    "slug": "patch-notes",
+    "title": "Video game preservation archive",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/nonprofit/patch-notes/",
+    "memorable_thing": null,
+    "mandate": "Savefile ledger hero; amber palette variant",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-001",
+    "type": "portfolio",
+    "slug": "atlas-survey-co",
+    "title": "Drone surveying and mapping studio",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/portfolio/atlas-survey-co/",
+    "memorable_thing": null,
+    "mandate": "Plot ledger hero; grid materialize (T30)",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-002",
+    "type": "portfolio",
+    "slug": "commonplace-press",
+    "title": "Editorial design studio for magazines",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/portfolio/commonplace-press/",
+    "memorable_thing": null,
+    "mandate": "Masthead hero; reading progress rule (T15)",
+    "distinctiveness": {
+      "hero_archetype": "D",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-003",
+    "type": "portfolio",
+    "slug": "null-terminal",
+    "title": "Creative coding studio for installations",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/portfolio/null-terminal/",
+    "memorable_thing": null,
+    "mandate": "Live console hero running \"work.log\" (T04)",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-004",
+    "type": "portfolio",
+    "slug": "hedgerow-landworks",
+    "title": "Landscape architecture practice",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/portfolio/hedgerow-landworks/",
+    "memorable_thing": null,
+    "mandate": "Split horizon; planting plan grows on scroll (T11)",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-005",
+    "type": "portfolio",
+    "slug": "maison-arpent",
+    "title": "High-end residential architecture atelier",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/portfolio/maison-arpent/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed section elevation; slow line-mask entrance (T02)",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-006",
+    "type": "portfolio",
+    "slug": "wobble-club",
+    "title": "Character animation duo",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/portfolio/wobble-club/",
+    "memorable_thing": null,
+    "mandate": "Character collage; physics drop entrance (T33)",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-007",
+    "type": "portfolio",
+    "slug": "forge-and-fixture",
+    "title": "Industrial design shop for tooling and fixtures",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/portfolio/forge-and-fixture/",
+    "memorable_thing": null,
+    "mandate": "Milled part on pedestal; exploded view pin (T32)",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-008",
+    "type": "portfolio",
+    "slug": "grand-foyer",
+    "title": "Set and stage design atelier",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/portfolio/grand-foyer/",
+    "memorable_thing": null,
+    "mandate": "Proscenium corridor; frame-draw entrance",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-009",
+    "type": "portfolio",
+    "slug": "clean-room",
+    "title": "UI engineering consultancy",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/portfolio/clean-room/",
+    "memorable_thing": null,
+    "mandate": "Asymmetric split; weightless role-based reveals (T10)",
+    "distinctiveness": {
+      "hero_archetype": "A",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-010",
+    "type": "portfolio",
+    "slug": "paste-up",
+    "title": "Street poster and mural crew",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/portfolio/paste-up/",
+    "memorable_thing": null,
+    "mandate": "Pasted-layers hero; overprint shift hovers (T34)",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-011",
+    "type": "portfolio",
+    "slug": "meridian-audit",
+    "title": "Data visualization freelancer",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/portfolio/meridian-audit/",
+    "memorable_thing": null,
+    "mandate": "Type monument set from figures; counters (T05)",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-012",
+    "type": "portfolio",
+    "slug": "folio-and-verse",
+    "title": "Literary translation studio",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/portfolio/folio-and-verse/",
+    "memorable_thing": null,
+    "mandate": "Marginalia hero; footnote hover micro",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-013",
+    "type": "portfolio",
+    "slug": "packet-ghost",
+    "title": "Security research consultancy",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/portfolio/packet-ghost/",
+    "memorable_thing": null,
+    "mandate": "Hex-dump ledger; amber palette variant",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-014",
+    "type": "portfolio",
+    "slug": "cedar-scale",
+    "title": "Timber furniture maker",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/portfolio/cedar-scale/",
+    "memorable_thing": null,
+    "mandate": "Pedestal on grain texture; joinery assembles in a pin (T12)",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-015",
+    "type": "portfolio",
+    "slug": "velvet-hour",
+    "title": "Film wedding photographer",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/portfolio/velvet-hour/",
+    "memorable_thing": null,
+    "mandate": "Split horizon; darkroom-develop reveal as signature",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-016",
+    "type": "portfolio",
+    "slug": "sugar-rocket",
+    "title": "Kids brand and toy packaging studio",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/portfolio/sugar-rocket/",
+    "memorable_thing": null,
+    "mandate": "Chunky type monument; sticker nav badges",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-017",
+    "type": "portfolio",
+    "slug": "ballast-marine",
+    "title": "Naval architecture and refit yard",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/portfolio/ballast-marine/",
+    "memorable_thing": null,
+    "mandate": "Waterline split hero; dimension-line annotations",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-018",
+    "type": "portfolio",
+    "slug": "limelight-letters",
+    "title": "Sign painting and gilding duo",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/portfolio/limelight-letters/",
+    "memorable_thing": null,
+    "mandate": "Marquee type monument; bulb light-chase signature",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-019",
+    "type": "portfolio",
+    "slug": "white-glove-type",
+    "title": "Type foundry of one",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/portfolio/white-glove-type/",
+    "memorable_thing": null,
+    "mandate": "Marginalia specimen; glyphs swap on hover",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-020",
+    "type": "portfolio",
+    "slug": "gum-wall",
+    "title": "Skate video production crew",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/portfolio/gum-wall/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed grainy frames; custom cursor (T26)",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-021",
+    "type": "portfolio",
+    "slug": "true-north-books",
+    "title": "Independent bookkeeping practice",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/portfolio/true-north-books/",
+    "memorable_thing": null,
+    "mandate": "Marginalia ledger notes; red stamp on submit",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-022",
+    "type": "portfolio",
+    "slug": "field-recordings",
+    "title": "Radio documentary producer",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/portfolio/field-recordings/",
+    "memorable_thing": null,
+    "mandate": "Broadside type monument; waveform rule draws (T11)",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-023",
+    "type": "portfolio",
+    "slug": "mortar-and-pixel",
+    "title": "Retail interior design studio",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/portfolio/mortar-and-pixel/",
+    "memorable_thing": null,
+    "mandate": "Site-board console hero; hazard-stripe section dividers",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-024",
+    "type": "portfolio",
+    "slug": "last-looks",
+    "title": "Freelance film colorist",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/portfolio/last-looks/",
+    "memorable_thing": null,
+    "mandate": "Corridor of graded frames; palette crossfade signature",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "portfolio-025",
+    "type": "portfolio",
+    "slug": "paper-crane-games",
+    "title": "Indie tabletop game studio",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/portfolio/paper-crane-games/",
+    "memorable_thing": null,
+    "mandate": "Marginalia rulebook hero; die-roll micro on CTA",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-001",
+    "type": "prelaunch",
+    "slug": "still-air",
+    "title": "Noise-cancelling window insert, first production run",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/prelaunch/still-air/",
+    "memorable_thing": null,
+    "mandate": "Cross-section diagram scrubs open (T11); dimension-line stats",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-002",
+    "type": "prelaunch",
+    "slug": "murmur-diary",
+    "title": "Voice-first journaling app in private beta",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/prelaunch/murmur-diary/",
+    "memorable_thing": null,
+    "mandate": "Blur-in type monument (T01 variant); breath-paced pulse signature",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-003",
+    "type": "prelaunch",
+    "slug": "copper-kitchen",
+    "title": "Restaurant opening in a former foundry",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/prelaunch/copper-kitchen/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed atmosphere; opening menu line-masks in (T02)",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-004",
+    "type": "prelaunch",
+    "slug": "packet-quest",
+    "title": "Cooperative network-engineering puzzle game",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/prelaunch/packet-quest/",
+    "memorable_thing": null,
+    "mandate": "Typed boot sequence (T04); capture form styled as login prompt",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-005",
+    "type": "prelaunch",
+    "slug": "seed-round-zine",
+    "title": "Print zine about startup failures, issue 01",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/prelaunch/seed-round-zine/",
+    "memorable_thing": null,
+    "mandate": "Collaged cover mock; overprint shift hovers (T34)",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-006",
+    "type": "prelaunch",
+    "slug": "orchard-fund",
+    "title": "Community solar orchard investment fund",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/prelaunch/orchard-fund/",
+    "memorable_thing": null,
+    "mandate": "Split horizon; sapling grows with scroll (T11)",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-007",
+    "type": "prelaunch",
+    "slug": "night-train-hotel",
+    "title": "Sleeper-train hotel route relaunch",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/prelaunch/night-train-hotel/",
+    "memorable_thing": null,
+    "mandate": "Corridor of carriage frames; marquee-light entrance",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-008",
+    "type": "prelaunch",
+    "slug": "ledger-watch",
+    "title": "Mechanical watch with a ledger-ruled dial, batch 001",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/prelaunch/ledger-watch/",
+    "memorable_thing": null,
+    "mandate": "Spec-sheet hero; serial number counts to yours (T05)",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-009",
+    "type": "prelaunch",
+    "slug": "bramble",
+    "title": "Foraging map app for families",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/prelaunch/bramble/",
+    "memorable_thing": null,
+    "mandate": "Sticker collage of finds; badges drop and settle (T33)",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-010",
+    "type": "prelaunch",
+    "slug": "broadsheet-daily",
+    "title": "Slow-news morning paper, one sheet a day",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/prelaunch/broadsheet-daily/",
+    "memorable_thing": null,
+    "mandate": "Masthead hero; edition number ticks; subscribe as subscription slip",
+    "distinctiveness": {
+      "hero_archetype": "D",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-011",
+    "type": "prelaunch",
+    "slug": "glasshouse-audio",
+    "title": "Hand-built valve amplifier, run of 60",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/prelaunch/glasshouse-audio/",
+    "memorable_thing": null,
+    "mandate": "Pedestal; gold hairlines draw around the unit",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-012",
+    "type": "prelaunch",
+    "slug": "fog-signal",
+    "title": "Weather radio for small boats",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/prelaunch/fog-signal/",
+    "memorable_thing": null,
+    "mandate": "Console frame; silent morse blink as signature",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-013",
+    "type": "prelaunch",
+    "slug": "paper-planets",
+    "title": "Papercraft solar system kits",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/prelaunch/paper-planets/",
+    "memorable_thing": null,
+    "mandate": "Chunky type monument; paper planets orbit the capture field",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-014",
+    "type": "prelaunch",
+    "slug": "root-cellar",
+    "title": "CSA winter vegetable share, season one",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/prelaunch/root-cellar/",
+    "memorable_thing": null,
+    "mandate": "Marginalia hero; hand-drawn root annotations in margins",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-015",
+    "type": "prelaunch",
+    "slug": "terminal-velocity",
+    "title": "Type-racing esport league, season zero",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/prelaunch/terminal-velocity/",
+    "memorable_thing": null,
+    "mandate": "Headline types itself (T04); WPM ticker marquee (T16)",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-016",
+    "type": "prelaunch",
+    "slug": "the-annex",
+    "title": "Members reading room opening above a bookshop",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/prelaunch/the-annex/",
+    "memorable_thing": null,
+    "mandate": "Marginalia as manuscript; capture styled as a library card",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-017",
+    "type": "prelaunch",
+    "slug": "porcelain-lab",
+    "title": "Skincare formulated per postcode water hardness",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/prelaunch/porcelain-lab/",
+    "memorable_thing": null,
+    "mandate": "Nested frames narrow to the capture field; weightless reveals",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-018",
+    "type": "prelaunch",
+    "slug": "brasserie-vingt",
+    "title": "Twenty-seat tasting counter, reservations by list",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/prelaunch/brasserie-vingt/",
+    "memorable_thing": null,
+    "mandate": "Deco type monument; frame-draw entrance",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-019",
+    "type": "prelaunch",
+    "slug": "freight-club",
+    "title": "Group-buy sea freight for small importers",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/prelaunch/freight-club/",
+    "memorable_thing": null,
+    "mandate": "Ledger horizon split; red stamp on submit (signature)",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-020",
+    "type": "prelaunch",
+    "slug": "wildtype",
+    "title": "Variable font family, specimen preview",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/prelaunch/wildtype/",
+    "memorable_thing": null,
+    "mandate": "Type specimen monument; weight axis scrubs with scroll (T11)",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-021",
+    "type": "prelaunch",
+    "slug": "quiet-mode",
+    "title": "Phone lockbox with a timed latch",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/prelaunch/quiet-mode/",
+    "memorable_thing": null,
+    "mandate": "Pedestal; latch-click micro on submit",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-022",
+    "type": "prelaunch",
+    "slug": "riverline",
+    "title": "Kayak commuting pilot program",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/prelaunch/riverline/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed river illustration; route draws downstream (T11)",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-023",
+    "type": "prelaunch",
+    "slug": "solder-club",
+    "title": "Monthly electronics kit subscription",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/prelaunch/solder-club/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed PCB traces light up as scroll proceeds",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-024",
+    "type": "prelaunch",
+    "slug": "pogo-post",
+    "title": "Postcard app connecting kids and grandparents",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/prelaunch/pogo-post/",
+    "memorable_thing": null,
+    "mandate": "Corridor of postcard frames; stamp wobbles on hover (T20)",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "prelaunch-025",
+    "type": "prelaunch",
+    "slug": "gilded-reel",
+    "title": "Restored single-screen cinema reopening",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/prelaunch/gilded-reel/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed curtain gradient; program line-masks in (T02)",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-001",
+    "type": "saas",
+    "slug": "ledger-close",
+    "title": "Month-end close automation for accounting teams",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/saas/ledger-close/",
+    "memorable_thing": null,
+    "mandate": "T30 entrance; pinned ledger-fill walkthrough (T12)",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-002",
+    "type": "saas",
+    "slug": "churn-radar",
+    "title": "Churn prediction for subscription DTC brands",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/saas/churn-radar/",
+    "memorable_thing": null,
+    "mandate": "T33 stat stickers; springy pricing toggle",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-003",
+    "type": "saas",
+    "slug": "oncall-relay",
+    "title": "Incident response and paging for platform teams",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/saas/oncall-relay/",
+    "memorable_thing": null,
+    "mandate": "T04 typed incident feed; log-stream marquee (T16)",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-004",
+    "type": "saas",
+    "slug": "freight-lane",
+    "title": "Container tracking and demurrage alerts for importers",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/saas/freight-lane/",
+    "memorable_thing": null,
+    "mandate": "Route diagram scrub (T11); dimension-line stats",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-005",
+    "type": "saas",
+    "slug": "atelier-books",
+    "title": "Client and invoice management for interior design studios",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/saas/atelier-books/",
+    "memorable_thing": null,
+    "mandate": "T02 entrance; T31 ink spread on CTA",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-006",
+    "type": "saas",
+    "slug": "greenhouse-io-ops",
+    "title": "Climate control monitoring SaaS for greenhouse operators",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/saas/greenhouse-io-ops/",
+    "memorable_thing": null,
+    "mandate": "Botanical SVG grows on scroll (T11)",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-007",
+    "type": "saas",
+    "slug": "presswire",
+    "title": "Newsroom CMS for local publishers",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/saas/presswire/",
+    "memorable_thing": null,
+    "mandate": "Masthead hero; T15 reading progress rule",
+    "distinctiveness": {
+      "hero_archetype": "D",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-008",
+    "type": "saas",
+    "slug": "queue-theory",
+    "title": "Waitlist and capacity management for clinics",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/saas/queue-theory/",
+    "memorable_thing": null,
+    "mandate": "Blur-in entrance (T01 variant); queue dots choreography",
+    "distinctiveness": {
+      "hero_archetype": "A",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-009",
+    "type": "saas",
+    "slug": "splitrun",
+    "title": "Feature flagging and experiments for mobile teams",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/saas/splitrun/",
+    "memorable_thing": null,
+    "mandate": "T34 overprint hovers; A/B halves of the hero misregister",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-010",
+    "type": "saas",
+    "slug": "grandstand",
+    "title": "Membership and box office SaaS for theatres",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/saas/grandstand/",
+    "memorable_thing": null,
+    "mandate": "Corridor of proscenium frames; frame-draw entrance",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-011",
+    "type": "saas",
+    "slug": "spec-sheet",
+    "title": "CPQ and quoting for industrial distributors",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/saas/spec-sheet/",
+    "memorable_thing": null,
+    "mandate": "Quote table assembles row by row (T12); Ledger Blue variant",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-012",
+    "type": "saas",
+    "slug": "fieldnotes-crm",
+    "title": "CRM for landscape architecture firms",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/saas/fieldnotes-crm/",
+    "memorable_thing": null,
+    "mandate": "Marginalia hero with hand-drawn annotations",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-013",
+    "type": "saas",
+    "slug": "night-audit",
+    "title": "Revenue reconciliation for boutique hotels",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/saas/night-audit/",
+    "memorable_thing": null,
+    "mandate": "Ledger-as-luxury: gold hairline table draws in",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-014",
+    "type": "saas",
+    "slug": "packet-witness",
+    "title": "Network forensics and replay for security teams",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/saas/packet-witness/",
+    "memorable_thing": null,
+    "mandate": "Hex-dump hero; T05 counters; amber palette variant",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-015",
+    "type": "saas",
+    "slug": "chorus-hq",
+    "title": "Rehearsal scheduling for choirs and orchestras",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/saas/chorus-hq/",
+    "memorable_thing": null,
+    "mandate": "Type monument hero set like a concert bill",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-016",
+    "type": "saas",
+    "slug": "mold-flow",
+    "title": "Injection molding job tracking for job shops",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/saas/mold-flow/",
+    "memorable_thing": null,
+    "mandate": "Machine status board; hazard-stripe section dividers",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-017",
+    "type": "saas",
+    "slug": "first-chair",
+    "title": "Legal intake and conflict checks for small firms",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/saas/first-chair/",
+    "memorable_thing": null,
+    "mandate": "Nested-frame corridor to CTA; weightless reveals",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-018",
+    "type": "saas",
+    "slug": "tuck-shop",
+    "title": "Inventory and margin tracking for independent grocers",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/saas/tuck-shop/",
+    "memorable_thing": null,
+    "mandate": "Shelf collage hero; price-tag stickers drop (T33)",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-019",
+    "type": "saas",
+    "slug": "census-loop",
+    "title": "Resident feedback platform for city governments",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/saas/census-loop/",
+    "memorable_thing": null,
+    "mandate": "Type monument; red stamp signature on submit",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-020",
+    "type": "saas",
+    "slug": "dark-pool",
+    "title": "Booking and lane management for swim schools",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/saas/dark-pool/",
+    "memorable_thing": null,
+    "mandate": "Split horizon: deco \"water line\" divides hero",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-021",
+    "type": "saas",
+    "slug": "verse-metrics",
+    "title": "Royalty accounting for independent record labels",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/saas/verse-metrics/",
+    "memorable_thing": null,
+    "mandate": "Riso masthead; spinning record marquee (T16)",
+    "distinctiveness": {
+      "hero_archetype": "D",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-022",
+    "type": "saas",
+    "slug": "cold-chain-watch",
+    "title": "Temperature compliance for food logistics",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/saas/cold-chain-watch/",
+    "memorable_thing": null,
+    "mandate": "Frost-precise console; temperature line scrub (T11)",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-023",
+    "type": "saas",
+    "slug": "plot-thickens",
+    "title": "Editorial pipeline for book publishers",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/saas/plot-thickens/",
+    "memorable_thing": null,
+    "mandate": "Marginalia hero as manuscript margins with proof quotes",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-024",
+    "type": "saas",
+    "slug": "rig-count",
+    "title": "Maintenance scheduling for equipment rental fleets",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/saas/rig-count/",
+    "memorable_thing": null,
+    "mandate": "Spec-sheet hero; T15 \"unit 04/12\" ticker",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "saas-025",
+    "type": "saas",
+    "slug": "supper-club",
+    "title": "Reservations and prix-fixe management for pop-up restaurants",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/saas/supper-club/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed atmosphere; menu-course pinned sequence (T12)",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-001",
+    "type": "service",
+    "slug": "milk-tooth",
+    "title": "Pediatric dental clinic",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/service/milk-tooth/",
+    "memorable_thing": null,
+    "mandate": "Booking form T25 with tooth-check micro; mascot restraint",
+    "distinctiveness": {
+      "hero_archetype": "A",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-002",
+    "type": "service",
+    "slug": "quill-and-probate",
+    "title": "Estate and probate law firm",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/service/quill-and-probate/",
+    "memorable_thing": null,
+    "mandate": "Masthead hero; process as numbered column rules",
+    "distinctiveness": {
+      "hero_archetype": "D",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-003",
+    "type": "service",
+    "slug": "red-valve",
+    "title": "24/7 emergency HVAC repair",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/service/red-valve/",
+    "memorable_thing": null,
+    "mandate": "Dispatch-board console hero; response counter (T05)",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-004",
+    "type": "service",
+    "slug": "stillwater-frames",
+    "title": "Documentary wedding photography duo",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/service/stillwater-frames/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed duotone scene; T31 ink spread on booking CTA",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-005",
+    "type": "service",
+    "slug": "stride-lab",
+    "title": "Physiotherapy clinic for runners",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/service/stride-lab/",
+    "memorable_thing": null,
+    "mandate": "Gait corridor hero; pinned assessment step-through (T12)",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-006",
+    "type": "service",
+    "slug": "hedgerow-design",
+    "title": "Permaculture landscape design studio",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/service/hedgerow-design/",
+    "memorable_thing": null,
+    "mandate": "Split horizon: plan above, roots below; seasonal scrub (T11)",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-007",
+    "type": "service",
+    "slug": "thornlock-security",
+    "title": "Penetration testing consultancy",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/service/thornlock-security/",
+    "memorable_thing": null,
+    "mandate": "Typed findings feed (T04); redacted-report gallery",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-008",
+    "type": "service",
+    "slug": "half-canvas",
+    "title": "Bespoke tailoring atelier",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/service/half-canvas/",
+    "memorable_thing": null,
+    "mandate": "Suit form pedestal; measurement lines draw (T11)",
+    "distinctiveness": {
+      "hero_archetype": "G",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-009",
+    "type": "service",
+    "slug": "loud-noun",
+    "title": "Brand naming studio",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/service/loud-noun/",
+    "memorable_thing": null,
+    "mandate": "Type monument of rejected names; T34 overprint hovers",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-010",
+    "type": "service",
+    "slug": "soot-and-stone",
+    "title": "Chimney sweep and masonry repair",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/service/soot-and-stone/",
+    "memorable_thing": null,
+    "mandate": "Inspection-point ledger hero; hazard-stripe dividers",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-011",
+    "type": "service",
+    "slug": "lantern-fertility",
+    "title": "Fertility acupuncture clinic",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/service/lantern-fertility/",
+    "memorable_thing": null,
+    "mandate": "Horizon calm; breath-paced reveal timing (slow --dur)",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-012",
+    "type": "service",
+    "slug": "row-major",
+    "title": "Data engineering consultancy",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/service/row-major/",
+    "memorable_thing": null,
+    "mandate": "Ledger hero of pipeline audits; T30 entrance",
+    "distinctiveness": {
+      "hero_archetype": "I",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-013",
+    "type": "service",
+    "slug": "mainspring-bench",
+    "title": "Vintage watch repair workshop",
+    "design_language": "05-noir-atelier",
+    "status": "specced",
+    "route": "/service/mainspring-bench/",
+    "memorable_thing": null,
+    "mandate": "Marginalia with loupe annotations; escapement micro-loop",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-014",
+    "type": "service",
+    "slug": "confetti-cartel",
+    "title": "Children's party entertainment company",
+    "design_language": "06-toybox-pop",
+    "status": "specced",
+    "route": "/service/confetti-cartel/",
+    "memorable_thing": null,
+    "mandate": "T33 prop drop; balloon-string cursor follower (T26)",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-015",
+    "type": "service",
+    "slug": "plain-language-bureau",
+    "title": "Certified legal and medical translation",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/service/plain-language-bureau/",
+    "memorable_thing": null,
+    "mandate": "Manuscript margins; source/target column rules",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-016",
+    "type": "service",
+    "slug": "ladder-and-loam",
+    "title": "Orchard pruning and tree care crews",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/service/ladder-and-loam/",
+    "memorable_thing": null,
+    "mandate": "Field-log marginalia; branch-cut before/after wipes (T03)",
+    "distinctiveness": {
+      "hero_archetype": "L",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-017",
+    "type": "service",
+    "slug": "plumbline-partners",
+    "title": "Structural engineering firm",
+    "design_language": "01-swiss-ledger",
+    "status": "specced",
+    "route": "/service/plumbline-partners/",
+    "memorable_thing": null,
+    "mandate": "Load-calculation console; live moment-diagram scrub (T11)",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-018",
+    "type": "service",
+    "slug": "velvet-hour",
+    "title": "Private events and supper club planning",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/service/velvet-hour/",
+    "memorable_thing": null,
+    "mandate": "Proscenium corridor; frame-draw entrance",
+    "distinctiveness": {
+      "hero_archetype": "K",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-019",
+    "type": "service",
+    "slug": "fadehouse",
+    "title": "Barbershop with four city locations",
+    "design_language": "10-riso-print",
+    "status": "specced",
+    "route": "/service/fadehouse/",
+    "memorable_thing": null,
+    "mandate": "Poster-wall collage; price list as gig flyer",
+    "distinctiveness": {
+      "hero_archetype": "E",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-020",
+    "type": "service",
+    "slug": "far-post-tax",
+    "title": "Tax preparation for expats",
+    "design_language": "09-porcelain-air",
+    "status": "specced",
+    "route": "/service/far-post-tax/",
+    "memorable_thing": null,
+    "mandate": "Calm filing-status console; deadline countdown (T05, quiet)",
+    "distinctiveness": {
+      "hero_archetype": "F",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-021",
+    "type": "service",
+    "slug": "burrow-vet",
+    "title": "Mobile veterinary service",
+    "design_language": "04-terra-workshop",
+    "status": "specced",
+    "route": "/service/burrow-vet/",
+    "memorable_thing": null,
+    "mandate": "60/40 split; visit-radius map as hand-drawn SVG",
+    "distinctiveness": {
+      "hero_archetype": "A",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-022",
+    "type": "service",
+    "slug": "argon-letters",
+    "title": "Neon sign fabrication studio",
+    "design_language": "08-deco-marquee",
+    "status": "specced",
+    "route": "/service/argon-letters/",
+    "memorable_thing": null,
+    "mandate": "Type monument that ignites tube by tube as signature",
+    "distinctiveness": {
+      "hero_archetype": "B",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-023",
+    "type": "service",
+    "slug": "quench-house",
+    "title": "Cold plunge and sauna studio",
+    "design_language": "07-industrial-spec",
+    "status": "specced",
+    "route": "/service/quench-house/",
+    "memorable_thing": null,
+    "mandate": "Temperature horizon bands; session timer micro",
+    "distinctiveness": {
+      "hero_archetype": "J",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-024",
+    "type": "service",
+    "slug": "long-lens-collective",
+    "title": "Documentary film production company",
+    "design_language": "02-editorial-broadsheet",
+    "status": "specced",
+    "route": "/service/long-lens-collective/",
+    "memorable_thing": null,
+    "mandate": "Full-bleed still with caption bar; reel rail (T13)",
+    "distinctiveness": {
+      "hero_archetype": "C",
+      "display_face": null,
+      "palette_key": null
+    }
+  },
+  {
+    "id": "service-025",
+    "type": "service",
+    "slug": "kestrel-roofworks",
+    "title": "Drone roof inspection service",
+    "design_language": "03-terminal-phosphor",
+    "status": "specced",
+    "route": "/service/kestrel-roofworks/",
+    "memorable_thing": null,
+    "mandate": "Diagonal flight-path axis; telemetry marquee (T16)",
+    "distinctiveness": {
+      "hero_archetype": "H",
+      "display_face": null,
+      "palette_key": null
+    }
+  }
+]

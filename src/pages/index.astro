@@ -1,0 +1,365 @@
+---
+// THE CATALOGUE. Renders catalogue/catalogue.json as a browsable ledger.
+// Design language: 01-swiss-ledger (the registry IS a ledger).
+// MEMORABLE: the page is one continuous ruled ledger whose grid draws itself in.
+import Base from '../layouts/Base.astro';
+import catalogue from '../../catalogue/catalogue.json';
+import '@fontsource-variable/archivo';
+import '@fontsource/fragment-mono';
+
+const types = [...new Set(catalogue.map((e) => e.type))].sort();
+const languages = [...new Set(catalogue.map((e) => e.design_language))].sort();
+const built = catalogue.filter((e) => e.status !== 'specced').length;
+
+// One swatch pair per design language, taken from each language doc's bg/accent.
+const swatches: Record<string, [string, string]> = {
+  '01-swiss-ledger': ['#F2EFE9', '#E2311D'],
+  '02-editorial-broadsheet': ['#F8F3E8', '#7A2121'],
+  '03-terminal-phosphor': ['#070B08', '#3BFF6F'],
+  '04-terra-workshop': ['#EDE4D2', '#5C6B3B'],
+  '05-noir-atelier': ['#0D0B08', '#C6A15B'],
+  '06-toybox-pop': ['#FFF4E4', '#2F49D1'],
+  '07-industrial-spec': ['#E9E7E2', '#FF6A13'],
+  '08-deco-marquee': ['#0E2E26', '#C9A961'],
+  '09-porcelain-air': ['#F6F7F9', '#2B59C3'],
+  '10-riso-print': ['#F4EDDE', '#0078BF'],
+};
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'Landing Pages Catalogue',
+  description: 'An index of 250 landing pages across 10 page types and 10 design languages.',
+};
+---
+
+<Base
+  title="Landing Pages Catalogue"
+  description="250 landing pages, 10 page types, 10 design languages. The build ledger."
+  jsonLd={jsonLd}
+>
+  <header class="masthead">
+    <div class="masthead-row">
+      <p class="mono-label">CATALOGUE / BUILD LEDGER</p>
+      <p class="mono-label">10 TYPES x 25 PAGES / 10 LANGUAGES</p>
+    </div>
+    <h1>Landing<br />Pages</h1>
+    <div class="counter" aria-label={`${built} of 250 pages built`}>
+      <span class="counter-built" data-count={built}>{built}</span>
+      <span class="counter-total">/250 built</span>
+    </div>
+  </header>
+
+  <main>
+    <nav class="filters" aria-label="Catalogue filters">
+      <div class="filter-group" data-filter="type">
+        <span class="mono-label">TYPE</span>
+        <button class="chip is-active" data-value="all">all</button>
+        {types.map((t) => <button class="chip" data-value={t}>{t}</button>)}
+      </div>
+      <div class="filter-group" data-filter="language">
+        <span class="mono-label">LANGUAGE</span>
+        <button class="chip is-active" data-value="all">all</button>
+        {languages.map((l) => (
+          <button class="chip" data-value={l}>
+            <i class="swatch" style={`--sw-bg:${swatches[l]?.[0]};--sw-ac:${swatches[l]?.[1]}`}></i>
+            {l.slice(3)}
+          </button>
+        ))}
+      </div>
+    </nav>
+
+    <table class="ledger">
+      <thead>
+        <tr>
+          <th class="mono-label">NO.</th>
+          <th class="mono-label">PRODUCT</th>
+          <th class="mono-label">TYPE</th>
+          <th class="mono-label">LANGUAGE</th>
+          <th class="mono-label">HERO</th>
+          <th class="mono-label">STATUS</th>
+        </tr>
+      </thead>
+      <tbody>
+        {catalogue.map((e, i) => (
+          <tr data-type={e.type} data-language={e.design_language} style={`--reveal-index:${i}`}>
+            <td class="cell-index">{e.id}</td>
+            <td class="cell-title">
+              {e.status !== 'specced' ? <a href={e.route}>{e.title}</a> : e.title}
+              <span class="cell-slug">{e.slug}</span>
+            </td>
+            <td class="cell-type">{e.type}</td>
+            <td class="cell-lang">
+              <i class="swatch" style={`--sw-bg:${swatches[e.design_language]?.[0]};--sw-ac:${swatches[e.design_language]?.[1]}`}></i>
+              {e.design_language.slice(3)}
+            </td>
+            <td class="cell-hero">{e.distinctiveness?.hero_archetype ?? ''}</td>
+            <td class:list={['cell-status', `is-${e.status}`]}>{e.status}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <p class="empty mono-label" hidden>NO ENTRIES MATCH THE FILTER.</p>
+  </main>
+
+  <footer class="colophon">
+    <p class="mono-label">DOCS: /docs/00-MANIFESTO.md FIRST. BUILD ORDER: /docs/03-BUILD-GUIDE.md.</p>
+    <p class="mono-label">REGISTRY: /catalogue/catalogue.json</p>
+  </footer>
+</Base>
+
+<style>
+  :root {
+    --color-bg: #f2efe9;
+    --color-surface: #faf8f4;
+    --color-ink: #14150f;
+    --color-ink-soft: #5c5a50;
+    --color-accent: #e2311d;
+    --color-accent-ink: #f2efe9;
+    --color-line: #c9c4b6;
+    --font-display: 'Archivo Variable', 'Helvetica Neue', sans-serif;
+    --font-mono: 'Fragment Mono', monospace;
+    --ease-signature: cubic-bezier(0.16, 1, 0.3, 1);
+    --dur-fast: 140ms;
+    --dur-base: 320ms;
+    --dur-slow: 700ms;
+  }
+
+  body {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-display);
+  }
+
+  .mono-label {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-ink-soft);
+  }
+
+  /* Masthead */
+  .masthead {
+    padding: 1.5rem 2rem 0;
+    border-bottom: 1px solid var(--color-ink);
+    position: relative;
+  }
+  .masthead-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .masthead h1 {
+    font-size: clamp(3.2rem, 12vw, 10rem);
+    font-weight: 700;
+    line-height: 0.9;
+    letter-spacing: -0.03em;
+    font-variation-settings: 'wdth' 125;
+    text-transform: uppercase;
+    padding: 2rem 0 1.5rem;
+  }
+  /* Grid violation: the counter block breaks the masthead's bottom rule. */
+  .counter {
+    position: absolute;
+    right: 2rem;
+    bottom: -1.4rem;
+    background: var(--color-accent);
+    color: var(--color-accent-ink);
+    padding: 0.5rem 1rem;
+    font-family: var(--font-mono);
+    font-feature-settings: 'tnum' 1;
+  }
+  .counter-built { font-size: 1.5rem; }
+  .counter-total { font-size: 0.75rem; letter-spacing: 0.08em; }
+
+  /* Filters */
+  .filters {
+    display: grid;
+    gap: 0;
+    border-bottom: 1px solid var(--color-ink);
+  }
+  .filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 0.75rem;
+    padding: 0.75rem 2rem;
+  }
+  .filter-group + .filter-group { border-top: 1px solid var(--color-line); }
+  .filter-group .mono-label { margin-right: 0.5rem; min-width: 5.5rem; }
+  .chip {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.2rem 0.55rem;
+    border: 1px solid transparent;
+    color: var(--color-ink-soft);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    transition: color var(--dur-fast) var(--ease-signature), border-color var(--dur-fast) var(--ease-signature);
+  }
+  .chip:hover { color: var(--color-ink); border-color: var(--color-line); }
+  .chip:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  .chip.is-active { color: var(--color-ink); border-color: var(--color-ink); }
+  .swatch {
+    width: 0.7rem;
+    height: 0.7rem;
+    display: inline-block;
+    background: linear-gradient(135deg, var(--sw-bg) 50%, var(--sw-ac) 50%);
+    border: 1px solid var(--color-line);
+  }
+
+  /* Ledger table */
+  .ledger {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+  }
+  .ledger th {
+    text-align: left;
+    padding: 0.6rem 1rem;
+    border-bottom: 1px solid var(--color-ink);
+    background: var(--color-bg);
+    position: sticky;
+    top: 0;
+  }
+  .ledger th:first-child, .ledger td:first-child { padding-left: 2rem; }
+  .ledger th:last-child, .ledger td:last-child { padding-right: 2rem; }
+  .ledger td {
+    padding: 0.65rem 1rem;
+    border-bottom: 1px solid var(--color-line);
+    vertical-align: baseline;
+  }
+  .cell-index {
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: var(--color-ink-soft);
+    font-feature-settings: 'tnum' 1;
+    white-space: nowrap;
+    transition: color var(--dur-fast) var(--ease-signature);
+  }
+  tr:hover .cell-index { color: var(--color-accent); }
+  tr:hover td { background: var(--color-surface); }
+  .cell-title { font-weight: 500; }
+  .cell-title a {
+    text-decoration: none;
+    background-image: linear-gradient(var(--color-ink), var(--color-ink));
+    background-repeat: no-repeat;
+    background-size: 0% 1px;
+    background-position: left 100%;
+    transition: background-size var(--dur-base) var(--ease-signature);
+  }
+  .cell-title a:hover, .cell-title a:focus-visible { background-size: 100% 1px; }
+  .cell-title a:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  .cell-slug {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--color-ink-soft);
+  }
+  .cell-type, .cell-hero {
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: var(--color-ink-soft);
+  }
+  .cell-lang { font-family: var(--font-mono); font-size: 0.8125rem; white-space: nowrap; }
+  .cell-lang .swatch { margin-right: 0.35rem; vertical-align: baseline; }
+  .cell-status {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .cell-status.is-specced { color: var(--color-ink-soft); }
+  .cell-status.is-built { color: var(--color-ink); }
+  .cell-status.is-reviewed { color: var(--color-accent); }
+  tr[hidden] { display: none; }
+  .empty { padding: 2rem; }
+
+  .colophon {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem 2rem;
+    padding: 1.25rem 2rem 2rem;
+    border-top: 1px solid var(--color-ink);
+    margin-top: -1px;
+  }
+
+  /* Entrance: rules draw, rows rise (T30 flavor). Gated on .js so no-JS sees everything. */
+  :global(html.js) .masthead h1,
+  :global(html.js) .counter {
+    animation: rise var(--dur-slow) var(--ease-signature) both;
+  }
+  :global(html.js) .counter { animation-delay: 200ms; }
+  :global(html.js) .masthead,
+  :global(html.js) .filters {
+    animation: draw-line var(--dur-slow) var(--ease-signature) both;
+  }
+  :global(html.js) tbody tr {
+    animation: rise var(--dur-base) var(--ease-signature) both;
+    animation-delay: calc(300ms + min(var(--reveal-index), 20) * 30ms);
+  }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes draw-line {
+    from { border-bottom-color: transparent; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    :global(html.js) .masthead h1,
+    :global(html.js) .counter,
+    :global(html.js) .masthead,
+    :global(html.js) .filters,
+    :global(html.js) tbody tr {
+      animation: none;
+    }
+  }
+
+  @media (max-width: 720px) {
+    .masthead { padding-inline: 1rem; }
+    .filter-group { padding-inline: 1rem; }
+    .ledger th:first-child, .ledger td:first-child { padding-left: 1rem; }
+    .ledger th:last-child, .ledger td:last-child { padding-right: 1rem; }
+    .cell-hero, .ledger th:nth-child(5) { display: none; }
+    .cell-type, .ledger th:nth-child(3) { display: none; }
+    .counter { right: 1rem; }
+    .colophon { padding-inline: 1rem; }
+  }
+</style>
+
+<script>
+  // Filter chips: single-select per group, rows must match every active group.
+  const active: Record<string, string> = { type: 'all', language: 'all' };
+  const rows = Array.from(document.querySelectorAll<HTMLTableRowElement>('tbody tr'));
+  const empty = document.querySelector<HTMLElement>('.empty');
+
+  function apply() {
+    let visible = 0;
+    for (const row of rows) {
+      const show =
+        (active.type === 'all' || row.dataset.type === active.type) &&
+        (active.language === 'all' || row.dataset.language === active.language);
+      row.hidden = !show;
+      if (show) visible++;
+    }
+    if (empty) empty.hidden = visible > 0;
+  }
+
+  for (const group of document.querySelectorAll<HTMLElement>('.filter-group')) {
+    const key = group.dataset.filter!;
+    group.addEventListener('click', (ev) => {
+      const btn = (ev.target as HTMLElement).closest<HTMLButtonElement>('.chip');
+      if (!btn) return;
+      active[key] = btn.dataset.value!;
+      group.querySelectorAll('.chip').forEach((c) => c.classList.toggle('is-active', c === btn));
+      apply();
+    });
+  }
+</script>
