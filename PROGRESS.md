@@ -41,6 +41,7 @@ Living state of the repo. Read this first when resuming work. Update it before e
   - [x] Astro project scaffold (astro.config.mjs, package.json, Base.astro, reset.css)
   - [x] catalogue/catalogue.json seeded from all rosters (script: scripts/sync-catalogue.mjs), 250 entries validated
   - [x] src/pages/index.astro catalogue page (Swiss Ledger, filters verified in browser)
+  - [x] Specimen strip: 10 live-rendered language cards (real tokens + fonts), click-to-copy language id, filter-from-card. Verified in browser.
 - [ ] Phase 3: Page production (250 pages, status tracked in catalogue.json)
   - [ ] saas 0/25, hardware 0/25, service 0/25, mobile-app 0/25, ecommerce 0/25,
         education 0/25, event 0/25, prelaunch 0/25, portfolio 0/25, nonprofit 0/25
@@ -62,6 +63,7 @@ Living state of the repo. Read this first when resuming work. Update it before e
 
 ## Session log
 
+- **2026-07-04 (session 1, addendum).** Built the specimen strip on the catalogue: one card per design language rendered with its actual fonts (fontsource packages + self-hosted Erode in public/fonts) and token values. Each card carries the referable language id (e.g. 10-riso-print) with click-to-copy, and a FILTER action that jumps the ledger to that language. To brief an implementing agent, reference the page id from the ledger (e.g. saas-014) plus the language id from the specimen card.
 - **2026-07-04 (session 1, end).** All 20 spec docs complete (verified: zero dashes, 250 unique roster entries, zero distinctiveness collisions). Astro scaffolded, build green, catalogue page built and browser-verified (entrance, filters, 250 rows). Phase 3 is next: build pages.
 - **2026-07-04 (session 1).** Researched taxonomy and motion practice. Chose Astro (user decision: SEO priority). Wrote core doctrine (00-04), both templates, swiss-ledger exemplar, saas exemplar with 25-brief roster. Spawned parallel writers for remaining 9 languages and 9 type docs. Next: verify their output, scaffold Astro, build catalogue.
 

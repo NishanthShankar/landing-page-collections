@@ -1,17 +1,46 @@
 ---
-// THE CATALOGUE. Renders catalogue/catalogue.json as a browsable ledger.
-// Design language: 01-swiss-ledger (the registry IS a ledger).
-// MEMORABLE: the page is one continuous ruled ledger whose grid draws itself in.
+// THE CATALOGUE. Renders catalogue/catalogue.json as a browsable ledger,
+// preceded by a specimen strip: one live-rendered card per design language,
+// each using its language's real tokens and fonts. The card's id (e.g.
+// "03-terminal-phosphor") is the reference to hand to an implementing agent.
+// Design language of the chrome: 01-swiss-ledger (the registry IS a ledger).
+// MEMORABLE: ten tiny worlds pinned into one ruled ledger.
 import Base from '../layouts/Base.astro';
 import catalogue from '../../catalogue/catalogue.json';
+
+// Chrome fonts (Swiss Ledger)
 import '@fontsource-variable/archivo';
 import '@fontsource/fragment-mono';
+// Specimen fonts, one set per language
+import '@fontsource-variable/fraunces';
+import '@fontsource/newsreader/400.css';
+import '@fontsource/ibm-plex-mono/400.css';
+import '@fontsource/ibm-plex-mono/600.css';
+import '@fontsource/atkinson-hyperlegible/400.css';
+import '@fontsource/courier-prime/400.css';
+import '@fontsource/marcellus/400.css';
+import '@fontsource/cormorant-garamond/300.css';
+import '@fontsource/cormorant-garamond/300-italic.css';
+import '@fontsource/jost/300.css';
+import '@fontsource-variable/bricolage-grotesque';
+import '@fontsource/quicksand/500.css';
+import '@fontsource/saira-condensed/700.css';
+import '@fontsource/barlow/400.css';
+import '@fontsource/red-hat-mono/400.css';
+import '@fontsource/limelight/400.css';
+import '@fontsource/josefin-sans/300.css';
+import '@fontsource-variable/hanken-grotesk';
+import '@fontsource/spline-sans-mono/400.css';
+import '@fontsource/anton/400.css';
+import '@fontsource/space-mono/400.css';
+import '@fontsource/space-mono/400-italic.css';
+import '@fontsource/karla/400.css';
 
 const types = [...new Set(catalogue.map((e) => e.type))].sort();
 const languages = [...new Set(catalogue.map((e) => e.design_language))].sort();
 const built = catalogue.filter((e) => e.status !== 'specced').length;
 
-// One swatch pair per design language, taken from each language doc's bg/accent.
+// One swatch pair per design language: bg + accent from each language doc.
 const swatches: Record<string, [string, string]> = {
   '01-swiss-ledger': ['#F2EFE9', '#E2311D'],
   '02-editorial-broadsheet': ['#F8F3E8', '#7A2121'],
@@ -51,7 +80,208 @@ const jsonLd = {
   </header>
 
   <main>
-    <nav class="filters" aria-label="Catalogue filters">
+    <section class="specimen-section" aria-labelledby="specimen-heading">
+      <div class="specimen-head">
+        <h2 id="specimen-heading" class="mono-label">SPECIMENS / THE 10 DESIGN LANGUAGES</h2>
+        <p class="mono-label specimen-hint">COPY AN ID TO REFERENCE A LANGUAGE IN A BUILD ORDER. SPEC: /docs/design-languages/</p>
+      </div>
+
+      <div class="specimens" role="list">
+
+        <article class="spec" role="listitem" style="--reveal-index:0">
+          <header class="spec-chrome">
+            <span class="spec-no">01</span>
+            <span class="spec-name">Swiss Ledger</span>
+            <span class="spec-meta mono-label">LIGHT / DENSE</span>
+          </header>
+          <div class="stage stage-01">
+            <p class="s01-eyebrow">SECTION 01 / METHOD</p>
+            <p class="s01-headline">Every number. <em>Checked</em> twice.</p>
+            <p class="s01-data">40,182 rows / 1.8 s / 0 errors</p>
+            <button class="s01-btn" tabindex="-1">Start audit</button>
+          </div>
+          <footer class="spec-foot">
+            <button class="spec-copy" data-id="01-swiss-ledger"><code>01-swiss-ledger</code><span class="copy-verb">COPY</span></button>
+            <button class="spec-filter" data-language="01-swiss-ledger">FILTER</button>
+          </footer>
+        </article>
+
+        <article class="spec" role="listitem" style="--reveal-index:1">
+          <header class="spec-chrome">
+            <span class="spec-no">02</span>
+            <span class="spec-name">Editorial Broadsheet</span>
+            <span class="spec-meta mono-label">LIGHT / SPARSE</span>
+          </header>
+          <div class="stage stage-02">
+            <p class="s02-dateline">Vol. XII, No. 4 &middot; Saturday</p>
+            <p class="s02-headline">The morning edition, rebuilt</p>
+            <p class="s02-body">Set in two columns, ruled and datelined, the way news used to arrive before it learned to shout.</p>
+            <button class="s02-btn" tabindex="-1">Read the first issue</button>
+          </div>
+          <footer class="spec-foot">
+            <button class="spec-copy" data-id="02-editorial-broadsheet"><code>02-editorial-broadsheet</code><span class="copy-verb">COPY</span></button>
+            <button class="spec-filter" data-language="02-editorial-broadsheet">FILTER</button>
+          </footer>
+        </article>
+
+        <article class="spec" role="listitem" style="--reveal-index:2">
+          <header class="spec-chrome">
+            <span class="spec-no">03</span>
+            <span class="spec-name">Terminal Phosphor</span>
+            <span class="spec-meta mono-label">DARK / DENSE</span>
+          </header>
+          <div class="stage stage-03">
+            <p class="s03-prompt">$ oncall --deploy<span class="s03-cursor" aria-hidden="true"></span></p>
+            <p class="s03-headline">TAIL THE INCIDENT.</p>
+            <p class="s03-data">uptime 99.98% &middot; page in 312ms</p>
+            <button class="s03-btn" tabindex="-1">[ DEPLOY AGENT ]</button>
+          </div>
+          <footer class="spec-foot">
+            <button class="spec-copy" data-id="03-terminal-phosphor"><code>03-terminal-phosphor</code><span class="copy-verb">COPY</span></button>
+            <button class="spec-filter" data-language="03-terminal-phosphor">FILTER</button>
+          </footer>
+        </article>
+
+        <article class="spec" role="listitem" style="--reveal-index:3">
+          <header class="spec-chrome">
+            <span class="spec-no">04</span>
+            <span class="spec-name">Terra Workshop</span>
+            <span class="spec-meta mono-label">LIGHT / SPARSE</span>
+          </header>
+          <div class="stage stage-04">
+            <p class="s04-label">SPECIMEN NO. 04 &middot; FIELD LOG</p>
+            <p class="s04-headline">Grown slowly, <span class="s04-clay">logged daily</span>.</p>
+            <p class="s04-body">Honest materials, drawn by hand, kept on paper that remembers.</p>
+            <button class="s04-btn" tabindex="-1">Start a field log</button>
+          </div>
+          <footer class="spec-foot">
+            <button class="spec-copy" data-id="04-terra-workshop"><code>04-terra-workshop</code><span class="copy-verb">COPY</span></button>
+            <button class="spec-filter" data-language="04-terra-workshop">FILTER</button>
+          </footer>
+        </article>
+
+        <article class="spec" role="listitem" style="--reveal-index:4">
+          <header class="spec-chrome">
+            <span class="spec-no">05</span>
+            <span class="spec-name">Noir Atelier</span>
+            <span class="spec-meta mono-label">DARK / SPARSE</span>
+          </header>
+          <div class="stage stage-05">
+            <p class="s05-eyebrow">BY APPOINTMENT</p>
+            <p class="s05-headline">AFTER HOURS</p>
+            <p class="s05-deck">An atelier for the patient few.</p>
+            <button class="s05-btn" tabindex="-1">RESERVE A FITTING</button>
+          </div>
+          <footer class="spec-foot">
+            <button class="spec-copy" data-id="05-noir-atelier"><code>05-noir-atelier</code><span class="copy-verb">COPY</span></button>
+            <button class="spec-filter" data-language="05-noir-atelier">FILTER</button>
+          </footer>
+        </article>
+
+        <article class="spec" role="listitem" style="--reveal-index:5">
+          <header class="spec-chrome">
+            <span class="spec-no">06</span>
+            <span class="spec-name">Toybox Pop</span>
+            <span class="spec-meta mono-label">LIGHT / MEDIUM</span>
+          </header>
+          <div class="stage stage-06">
+            <svg class="s06-sun" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#FFC53D" stroke="#2B2440" stroke-width="2.5"/></svg>
+            <svg class="s06-star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2l4.7 12.4L38 15l-10 8.4L31.2 37 20 29.8 8.8 37 12 23.4 2 15l13.3-.6z" fill="#FF5C47" stroke="#2B2440" stroke-width="2.2" stroke-linejoin="round"/></svg>
+            <p class="s06-headline">Big wins, tiny effort.</p>
+            <p class="s06-body">Chunky, springy, and precise underneath the play.</p>
+            <button class="s06-btn" tabindex="-1">Try it free</button>
+          </div>
+          <footer class="spec-foot">
+            <button class="spec-copy" data-id="06-toybox-pop"><code>06-toybox-pop</code><span class="copy-verb">COPY</span></button>
+            <button class="spec-filter" data-language="06-toybox-pop">FILTER</button>
+          </footer>
+        </article>
+
+        <article class="spec" role="listitem" style="--reveal-index:6">
+          <header class="spec-chrome">
+            <span class="spec-no">07</span>
+            <span class="spec-name">Industrial Spec</span>
+            <span class="spec-meta mono-label">MIXED / DENSE</span>
+          </header>
+          <div class="stage stage-07">
+            <p class="s07-ref">REF 07-A &middot; LOAD RATED</p>
+            <p class="s07-headline">RATED FOR 12,000 CYCLES</p>
+            <svg class="s07-dim" viewBox="0 0 200 16" aria-hidden="true">
+              <line x1="4" y1="8" x2="196" y2="8" stroke="#1D2024" stroke-width="1"/>
+              <path d="M4 8l6-4v8zM196 8l-6-4v8z" fill="#1D2024"/>
+              <rect x="76" y="0" width="48" height="16" fill="#E9E7E2"/>
+              <text x="100" y="12" text-anchor="middle" font-family="Red Hat Mono, monospace" font-size="10" fill="#1D2024">84 mm</text>
+            </svg>
+            <button class="s07-btn" tabindex="-1">REQUEST SPEC SHEET</button>
+            <div class="s07-hazard" aria-hidden="true"></div>
+          </div>
+          <footer class="spec-foot">
+            <button class="spec-copy" data-id="07-industrial-spec"><code>07-industrial-spec</code><span class="copy-verb">COPY</span></button>
+            <button class="spec-filter" data-language="07-industrial-spec">FILTER</button>
+          </footer>
+        </article>
+
+        <article class="spec" role="listitem" style="--reveal-index:7">
+          <header class="spec-chrome">
+            <span class="spec-no">08</span>
+            <span class="spec-name">Deco Marquee</span>
+            <span class="spec-meta mono-label">DARK / MEDIUM</span>
+          </header>
+          <div class="stage stage-08">
+            <div class="s08-frame">
+              <p class="s08-eyebrow">THE GRAND ROOM PRESENTS</p>
+              <p class="s08-headline">Tonight at Eight</p>
+              <p class="s08-deck">An evening in three acts</p>
+              <button class="s08-btn" tabindex="-1">BOOK A SEAT</button>
+            </div>
+          </div>
+          <footer class="spec-foot">
+            <button class="spec-copy" data-id="08-deco-marquee"><code>08-deco-marquee</code><span class="copy-verb">COPY</span></button>
+            <button class="spec-filter" data-language="08-deco-marquee">FILTER</button>
+          </footer>
+        </article>
+
+        <article class="spec" role="listitem" style="--reveal-index:8">
+          <header class="spec-chrome">
+            <span class="spec-no">09</span>
+            <span class="spec-name">Porcelain Air</span>
+            <span class="spec-meta mono-label">LIGHT / SPARSE</span>
+          </header>
+          <div class="stage stage-09">
+            <div class="s09-card">
+              <p class="s09-numeral">98.4<span class="s09-unit">% accuracy</span></p>
+            </div>
+            <p class="s09-headline">Precision you can feel.</p>
+            <button class="s09-btn" tabindex="-1">Begin intake</button>
+          </div>
+          <footer class="spec-foot">
+            <button class="spec-copy" data-id="09-porcelain-air"><code>09-porcelain-air</code><span class="copy-verb">COPY</span></button>
+            <button class="spec-filter" data-language="09-porcelain-air">FILTER</button>
+          </footer>
+        </article>
+
+        <article class="spec" role="listitem" style="--reveal-index:9">
+          <header class="spec-chrome">
+            <span class="spec-no">10</span>
+            <span class="spec-name">Riso Print</span>
+            <span class="spec-meta mono-label">LIGHT / DENSE</span>
+          </header>
+          <div class="stage stage-10">
+            <p class="s10-headline">PRINT LOUD</p>
+            <p class="s10-note">2 inks. no apologies.</p>
+            <span class="s10-stamp" aria-hidden="true">APPROVED</span>
+            <button class="s10-btn" tabindex="-1">GET THE ZINE</button>
+          </div>
+          <footer class="spec-foot">
+            <button class="spec-copy" data-id="10-riso-print"><code>10-riso-print</code><span class="copy-verb">COPY</span></button>
+            <button class="spec-filter" data-language="10-riso-print">FILTER</button>
+          </footer>
+        </article>
+
+      </div>
+    </section>
+
+    <nav class="filters" id="filters" aria-label="Catalogue filters">
       <div class="filter-group" data-filter="type">
         <span class="mono-label">TYPE</span>
         <button class="chip is-active" data-value="all">all</button>
@@ -109,6 +339,15 @@ const jsonLd = {
 </Base>
 
 <style>
+  /* Erode (Fontshare) is self-hosted; not available on fontsource. */
+  @font-face {
+    font-family: 'Erode';
+    src: url('/fonts/erode/erode-600.woff2') format('woff2');
+    font-weight: 600;
+    font-display: swap;
+    font-style: normal;
+  }
+
   :root {
     --color-bg: #f2efe9;
     --color-surface: #faf8f4;
@@ -139,7 +378,7 @@ const jsonLd = {
     color: var(--color-ink-soft);
   }
 
-  /* Masthead */
+  /* ============ Masthead ============ */
   .masthead {
     padding: 1.5rem 2rem 0;
     border-bottom: 1px solid var(--color-ink);
@@ -171,11 +410,472 @@ const jsonLd = {
     padding: 0.5rem 1rem;
     font-family: var(--font-mono);
     font-feature-settings: 'tnum' 1;
+    z-index: 2;
   }
   .counter-built { font-size: 1.5rem; }
   .counter-total { font-size: 0.75rem; letter-spacing: 0.08em; }
 
-  /* Filters */
+  /* ============ Specimen strip ============ */
+  .specimen-section { border-bottom: 1px solid var(--color-ink); }
+  .specimen-head {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem 2rem;
+    padding: 1.25rem 2rem 1rem;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .specimen-head h2 { color: var(--color-ink); }
+  .specimens {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: min(88vw, 370px);
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-ink) var(--color-bg);
+  }
+  .spec {
+    scroll-snap-align: start;
+    border-right: 1px solid var(--color-line);
+    display: flex;
+    flex-direction: column;
+    background: var(--color-bg);
+  }
+  .spec-chrome {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    padding: 0.75rem 1.25rem;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .spec-no {
+    font-family: var(--font-mono);
+    font-size: 1.25rem;
+    color: var(--color-accent);
+    font-feature-settings: 'tnum' 1;
+  }
+  .spec-name { font-weight: 500; font-size: 0.9375rem; }
+  .spec-meta { margin-left: auto; font-size: 0.6875rem; }
+  .stage {
+    height: 300px;
+    padding: 1.5rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0.75rem;
+    overflow: hidden;
+    position: relative;
+  }
+  .stage button { cursor: default; }
+  .spec-foot {
+    display: flex;
+    border-top: 1px solid var(--color-line);
+    margin-top: auto;
+  }
+  .spec-copy,
+  .spec-filter {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.6rem 1rem;
+    color: var(--color-ink-soft);
+    transition: color var(--dur-fast) var(--ease-signature), background var(--dur-fast) var(--ease-signature);
+  }
+  .spec-copy {
+    flex: 1;
+    text-align: left;
+    display: flex;
+    gap: 0.6rem;
+    align-items: baseline;
+    border-right: 1px solid var(--color-line);
+  }
+  .spec-copy code { color: var(--color-ink); text-transform: none; }
+  .spec-copy .copy-verb { margin-left: auto; }
+  .spec-copy:hover, .spec-filter:hover { background: var(--color-surface); color: var(--color-ink); }
+  .spec-copy:focus-visible, .spec-filter:focus-visible { outline: 2px solid var(--color-accent); outline-offset: -2px; }
+  .spec-copy.is-copied .copy-verb { color: var(--color-accent); }
+
+  /* --- 01 Swiss Ledger --- */
+  .stage-01 {
+    background:
+      linear-gradient(var(--color-line) 1px, transparent 1px) 0 0 / 100% 48px,
+      linear-gradient(90deg, var(--color-line) 1px, transparent 1px) 0 0 / 48px 100%,
+      #f2efe9;
+  }
+  .s01-eyebrow { font-family: 'Fragment Mono', monospace; font-size: 0.6875rem; letter-spacing: 0.08em; color: #5c5a50; }
+  .s01-headline {
+    font-family: 'Archivo Variable', sans-serif;
+    font-weight: 700;
+    font-size: 1.9rem;
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    color: #14150f;
+  }
+  .s01-headline em { font-style: normal; color: #e2311d; }
+  .s01-data { font-family: 'Fragment Mono', monospace; font-size: 0.8125rem; color: #5c5a50; font-feature-settings: 'tnum' 1; }
+  .s01-btn {
+    font-family: 'Fragment Mono', monospace;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    background: #e2311d;
+    color: #f2efe9;
+    padding: 0.65rem 1.2rem;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+  }
+  .s01-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: #14150f;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform var(--dur-base) var(--ease-signature);
+    z-index: -1;
+  }
+  .s01-btn:hover::before { transform: scaleX(1); }
+
+  /* --- 02 Editorial Broadsheet --- */
+  .stage-02 { background: #f8f3e8; border-top: 3px double #191510; align-items: flex-start; }
+  .s02-dateline { font-family: 'Newsreader', serif; font-variant-caps: small-caps; letter-spacing: 0.1em; font-size: 0.8125rem; color: #6b6154; }
+  .s02-headline {
+    font-family: 'Fraunces Variable', serif;
+    font-variation-settings: 'SOFT' 60, 'WONK' 1, 'opsz' 60;
+    font-weight: 620;
+    font-size: 2rem;
+    line-height: 1.02;
+    color: #191510;
+  }
+  .s02-body {
+    font-family: 'Newsreader', serif;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: #191510;
+    max-width: 30ch;
+    padding-left: 0.75rem;
+    border-left: 1px solid #d8cfbb;
+  }
+  .s02-body::first-letter {
+    font-family: 'Fraunces Variable', serif;
+    font-size: 2.2em;
+    float: left;
+    line-height: 0.8;
+    padding-right: 0.08em;
+    color: #7a2121;
+  }
+  .s02-btn {
+    font-family: 'Newsreader', serif;
+    font-variant-caps: small-caps;
+    letter-spacing: 0.12em;
+    font-size: 0.875rem;
+    color: #191510;
+    border: 1px solid #191510;
+    padding: 0.5rem 1.1rem;
+    transition: background var(--dur-base) var(--ease-signature), color var(--dur-base) var(--ease-signature);
+  }
+  .s02-btn:hover { background: #7a2121; border-color: #7a2121; color: #f8f3e8; }
+
+  /* --- 03 Terminal Phosphor --- */
+  .stage-03 { background: #070b08; position: relative; }
+  .stage-03::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.28) 0 1px, transparent 1px 3px);
+    pointer-events: none;
+  }
+  .s03-prompt { font-family: 'IBM Plex Mono', monospace; font-size: 0.8125rem; color: #7ba98a; }
+  .s03-cursor {
+    display: inline-block;
+    width: 0.55em;
+    height: 1em;
+    margin-left: 2px;
+    vertical-align: text-bottom;
+    background: #3bff6f;
+    animation: s03blink 1.1s steps(1) infinite;
+  }
+  @keyframes s03blink { 50% { opacity: 0; } }
+  .s03-headline {
+    font-family: 'IBM Plex Mono', monospace;
+    font-weight: 600;
+    font-size: 1.8rem;
+    letter-spacing: -0.02em;
+    color: #3bff6f;
+    text-shadow: 0 0 8px rgba(59, 255, 111, 0.45), 0 0 24px rgba(59, 255, 111, 0.18);
+  }
+  .s03-data { font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; color: #c7e8cf; }
+  .s03-btn {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.8125rem;
+    color: #3bff6f;
+    border: 1px solid #1e3327;
+    padding: 0.55rem 1rem;
+    background: #0d1410;
+    transition: background var(--dur-fast) steps(2, end), color var(--dur-fast) steps(2, end);
+    position: relative;
+    z-index: 1;
+  }
+  .s03-btn:hover { background: #3bff6f; color: #070b08; }
+
+  /* --- 04 Terra Workshop --- */
+  .stage-04 { background: #ede4d2; }
+  .stage-04::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    opacity: 0.5;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0.2 0 0 0 0 0.16 0 0 0 0 0.1 0 0 0 0.08 0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+  .s04-label { font-family: 'Courier Prime', monospace; font-size: 0.6875rem; letter-spacing: 0.06em; color: #7a6b52; }
+  .s04-headline { font-family: 'Erode', serif; font-weight: 600; font-size: 1.9rem; line-height: 1.05; color: #33291a; }
+  .s04-clay {
+    color: #b0532b;
+    background-image: linear-gradient(#b0532b, #b0532b);
+    background-repeat: no-repeat;
+    background-size: 100% 2px;
+    background-position: 0 96%;
+  }
+  .s04-body { font-family: 'Atkinson Hyperlegible', sans-serif; font-size: 0.875rem; color: #33291a; max-width: 28ch; }
+  .s04-btn {
+    font-family: 'Atkinson Hyperlegible', sans-serif;
+    font-size: 0.875rem;
+    background: #5c6b3b;
+    color: #f6f0e3;
+    padding: 0.6rem 1.2rem;
+    border-radius: 14px 5px 14px 5px;
+    transition: border-radius var(--dur-base) cubic-bezier(0.34, 1.2, 0.64, 1), background var(--dur-base) ease-out;
+    position: relative;
+    z-index: 1;
+  }
+  .s04-btn:hover { border-radius: 5px 14px 5px 14px; background: #4c5a30; }
+
+  /* --- 05 Noir Atelier --- */
+  .stage-05 {
+    background: radial-gradient(ellipse 90% 70% at 50% 20%, #16130e 0%, #0d0b08 70%);
+    align-items: center;
+    text-align: center;
+    border-top: 1px solid #c6a15b;
+  }
+  .s05-eyebrow { font-family: 'Jost', sans-serif; font-weight: 300; font-size: 0.6875rem; letter-spacing: 0.42em; color: #c6a15b; }
+  .s05-headline { font-family: 'Marcellus', serif; font-size: 2.1rem; letter-spacing: 0.18em; color: #eae2d0; }
+  .s05-deck { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 300; font-size: 1.05rem; color: #8f887a; }
+  .s05-btn {
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    font-size: 0.6875rem;
+    letter-spacing: 0.3em;
+    color: #c6a15b;
+    border: 1px solid #c6a15b;
+    padding: 0.7rem 1.6rem;
+    transition: background 900ms var(--ease-signature), color 900ms var(--ease-signature);
+  }
+  .s05-btn:hover { background: #c6a15b; color: #0d0b08; }
+
+  /* --- 06 Toybox Pop --- */
+  .stage-06 { background: #fff4e4; }
+  .s06-sun { position: absolute; width: 48px; top: 1.25rem; right: 1.25rem; }
+  .s06-star { position: absolute; width: 40px; bottom: 1.5rem; right: 2.5rem; transform: rotate(-14deg); }
+  .s06-headline {
+    font-family: 'Bricolage Grotesque Variable', sans-serif;
+    font-weight: 800;
+    font-size: 2rem;
+    line-height: 1;
+    color: #2b2440;
+    max-width: 9ch;
+  }
+  .s06-body { font-family: 'Quicksand', sans-serif; font-weight: 500; font-size: 0.875rem; color: #6e6683; max-width: 24ch; }
+  .s06-btn {
+    font-family: 'Bricolage Grotesque Variable', sans-serif;
+    font-weight: 700;
+    font-size: 0.9375rem;
+    background: #2f49d1;
+    color: #fff4e4;
+    border: 2px solid #2b2440;
+    border-radius: 14px;
+    padding: 0.6rem 1.4rem;
+    box-shadow: 4px 4px 0 #2b2440;
+    transition: transform var(--dur-fast) cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow var(--dur-fast) cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .s06-btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 #2b2440; }
+  .s06-btn:active { transform: translate(2px, 2px) scale(0.96); box-shadow: 1px 1px 0 #2b2440; }
+
+  /* --- 07 Industrial Spec --- */
+  .stage-07 {
+    background:
+      linear-gradient(rgba(185, 182, 174, 0.35) 1px, transparent 1px) 0 0 / 20px 20px,
+      linear-gradient(90deg, rgba(185, 182, 174, 0.35) 1px, transparent 1px) 0 0 / 20px 20px,
+      #e9e7e2;
+  }
+  .s07-ref { font-family: 'Red Hat Mono', monospace; font-size: 0.6875rem; letter-spacing: 0.06em; color: #5b6066; }
+  .s07-headline {
+    font-family: 'Saira Condensed', sans-serif;
+    font-weight: 700;
+    font-size: 2.1rem;
+    line-height: 0.95;
+    text-transform: uppercase;
+    color: #1d2024;
+    max-width: 12ch;
+  }
+  .s07-dim { width: 200px; height: 16px; }
+  .s07-btn {
+    font-family: 'Saira Condensed', sans-serif;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    background: #ff6a13;
+    color: #1d2024;
+    padding: 0.55rem 1.2rem;
+    transition: background var(--dur-fast) steps(2, end);
+  }
+  .s07-btn:hover { background: #1d2024; color: #e9e7e2; }
+  .s07-hazard {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 6px;
+    background: repeating-linear-gradient(45deg, #f5c518 0 10px, #1d2024 10px 20px);
+  }
+
+  /* --- 08 Deco Marquee --- */
+  .stage-08 {
+    background:
+      repeating-conic-gradient(from -40deg at 50% -20%, rgba(201, 169, 97, 0.07) 0deg 4deg, transparent 4deg 12deg),
+      #0e2e26;
+    align-items: stretch;
+    padding: 1.1rem;
+  }
+  .s08-frame {
+    border: 1px solid #c9a961;
+    outline: 1px solid #c9a961;
+    outline-offset: 3px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 0.6rem;
+    padding: 1rem;
+  }
+  .s08-eyebrow { font-family: 'Josefin Sans', sans-serif; font-weight: 300; font-size: 0.625rem; letter-spacing: 0.38em; color: #a8b5a0; }
+  .s08-headline { font-family: 'Limelight', serif; font-size: 1.9rem; color: #f1e9d7; }
+  .s08-deck { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 300; font-size: 1rem; color: #c9a961; }
+  .s08-btn {
+    font-family: 'Josefin Sans', sans-serif;
+    font-weight: 300;
+    font-size: 0.6875rem;
+    letter-spacing: 0.28em;
+    color: #0e2e26;
+    background: #c9a961;
+    padding: 0.65rem 1.5rem;
+    transition: background var(--dur-base) var(--ease-signature), color var(--dur-base) var(--ease-signature), box-shadow var(--dur-base) var(--ease-signature);
+  }
+  .s08-btn:hover { box-shadow: 0 0 0 1px #c9a961, 0 0 18px rgba(201, 169, 97, 0.35); }
+
+  /* --- 09 Porcelain Air --- */
+  .stage-09 {
+    background: radial-gradient(ellipse 80% 60% at 70% 10%, #eff3fa 0%, #f6f7f9 65%);
+  }
+  .s09-card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 1rem 1.4rem;
+    box-shadow: 0 1px 2px rgba(35, 42, 51, 0.04), 0 8px 24px rgba(35, 42, 51, 0.06), 0 24px 64px rgba(35, 42, 51, 0.07);
+  }
+  .s09-numeral {
+    font-family: 'Hanken Grotesk Variable', sans-serif;
+    font-weight: 250;
+    font-size: 2.6rem;
+    line-height: 1;
+    color: #232a33;
+    font-feature-settings: 'tnum' 1;
+  }
+  .s09-unit { font-family: 'Spline Sans Mono', monospace; font-size: 0.6875rem; font-weight: 400; color: #6b7683; margin-left: 0.5rem; }
+  .s09-headline { font-family: 'Hanken Grotesk Variable', sans-serif; font-weight: 300; font-size: 1.6rem; letter-spacing: -0.025em; color: #232a33; }
+  .s09-btn {
+    font-family: 'Hanken Grotesk Variable', sans-serif;
+    font-weight: 500;
+    font-size: 0.875rem;
+    background: #2b59c3;
+    color: #f6f7f9;
+    border-radius: 10px;
+    padding: 0.6rem 1.3rem;
+    transition: box-shadow var(--dur-fast) ease-out, background var(--dur-fast) ease-out, transform var(--dur-fast) ease-out;
+  }
+  .s09-btn:hover { background: #3767d6; transform: translateY(-1px); box-shadow: 0 8px 24px rgba(43, 89, 195, 0.25); }
+
+  /* --- 10 Riso Print --- */
+  .stage-10 { background: #f4edde; }
+  .stage-10::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    opacity: 0.55;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.1 0 0 0 0 0.1 0 0 0 0.09 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23g)'/%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+  .stage-10::after {
+    content: '';
+    position: absolute;
+    right: -20px;
+    top: -20px;
+    width: 130px;
+    height: 130px;
+    background: radial-gradient(circle, #0078bf 1.6px, transparent 1.6px) 0 0 / 9px 9px;
+    opacity: 0.5;
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  .s10-headline {
+    font-family: 'Anton', sans-serif;
+    font-size: 2.7rem;
+    line-height: 0.95;
+    color: #1a1a1a;
+    text-shadow: 3px 3px 0 #ff48b0;
+    transition: text-shadow var(--dur-fast) steps(2, end);
+  }
+  .stage-10:hover .s10-headline { text-shadow: -3px 3px 0 #ff48b0; }
+  .s10-note { font-family: 'Space Mono', monospace; font-style: italic; font-size: 0.8125rem; color: #0078bf; }
+  .s10-stamp {
+    position: absolute;
+    bottom: 4rem;
+    right: 1.4rem;
+    font-family: 'Space Mono', monospace;
+    font-size: 0.625rem;
+    letter-spacing: 0.15em;
+    color: #0078bf;
+    border: 2px solid #0078bf;
+    border-radius: 50%;
+    width: 64px;
+    height: 64px;
+    display: grid;
+    place-items: center;
+    transform: rotate(12deg);
+    mix-blend-mode: multiply;
+  }
+  .s10-btn {
+    font-family: 'Anton', sans-serif;
+    font-size: 0.9375rem;
+    letter-spacing: 0.04em;
+    background: #1a1a1a;
+    color: #f4edde;
+    padding: 0.6rem 1.3rem;
+    box-shadow: 3px 3px 0 #ff48b0;
+    position: relative;
+    z-index: 1;
+    transition: box-shadow var(--dur-fast) steps(2, end), transform var(--dur-fast) steps(2, end);
+  }
+  .s10-btn:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 #ff48b0; }
+
+  /* ============ Filters ============ */
   .filters {
     display: grid;
     gap: 0;
@@ -214,7 +914,7 @@ const jsonLd = {
     border: 1px solid var(--color-line);
   }
 
-  /* Ledger table */
+  /* ============ Ledger table ============ */
   .ledger {
     width: 100%;
     border-collapse: collapse;
@@ -291,7 +991,7 @@ const jsonLd = {
     margin-top: -1px;
   }
 
-  /* Entrance: rules draw, rows rise (T30 flavor). Gated on .js so no-JS sees everything. */
+  /* ============ Entrance (T30 flavor), gated on .js ============ */
   :global(html.js) .masthead h1,
   :global(html.js) .counter {
     animation: rise var(--dur-slow) var(--ease-signature) both;
@@ -300,6 +1000,10 @@ const jsonLd = {
   :global(html.js) .masthead,
   :global(html.js) .filters {
     animation: draw-line var(--dur-slow) var(--ease-signature) both;
+  }
+  :global(html.js) .spec {
+    animation: rise var(--dur-base) var(--ease-signature) both;
+    animation-delay: calc(250ms + var(--reveal-index) * 60ms);
   }
   :global(html.js) tbody tr {
     animation: rise var(--dur-base) var(--ease-signature) both;
@@ -317,13 +1021,16 @@ const jsonLd = {
     :global(html.js) .counter,
     :global(html.js) .masthead,
     :global(html.js) .filters,
+    :global(html.js) .spec,
     :global(html.js) tbody tr {
       animation: none;
     }
+    .s03-cursor { animation: none; }
   }
 
   @media (max-width: 720px) {
     .masthead { padding-inline: 1rem; }
+    .specimen-head { padding-inline: 1rem; }
     .filter-group { padding-inline: 1rem; }
     .ledger th:first-child, .ledger td:first-child { padding-left: 1rem; }
     .ledger th:last-child, .ledger td:last-child { padding-right: 1rem; }
@@ -352,14 +1059,47 @@ const jsonLd = {
     if (empty) empty.hidden = visible > 0;
   }
 
-  for (const group of document.querySelectorAll<HTMLElement>('.filter-group')) {
+  function activate(group: HTMLElement, btn: HTMLButtonElement) {
     const key = group.dataset.filter!;
+    active[key] = btn.dataset.value!;
+    group.querySelectorAll('.chip').forEach((c) => c.classList.toggle('is-active', c === btn));
+    apply();
+  }
+
+  for (const group of document.querySelectorAll<HTMLElement>('.filter-group')) {
     group.addEventListener('click', (ev) => {
       const btn = (ev.target as HTMLElement).closest<HTMLButtonElement>('.chip');
-      if (!btn) return;
-      active[key] = btn.dataset.value!;
-      group.querySelectorAll('.chip').forEach((c) => c.classList.toggle('is-active', c === btn));
-      apply();
+      if (btn) activate(group, btn);
+    });
+  }
+
+  // Specimen strip: copy the language id, or jump the ledger to that language.
+  for (const copyBtn of document.querySelectorAll<HTMLButtonElement>('.spec-copy')) {
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(copyBtn.dataset.id!);
+        copyBtn.classList.add('is-copied');
+        const verb = copyBtn.querySelector('.copy-verb');
+        if (verb) verb.textContent = 'COPIED';
+        setTimeout(() => {
+          copyBtn.classList.remove('is-copied');
+          if (verb) verb.textContent = 'COPY';
+        }, 1600);
+      } catch {
+        /* clipboard unavailable; the id is visible as text anyway */
+      }
+    });
+  }
+
+  for (const filterBtn of document.querySelectorAll<HTMLButtonElement>('.spec-filter')) {
+    filterBtn.addEventListener('click', () => {
+      const lang = filterBtn.dataset.language!;
+      const group = document.querySelector<HTMLElement>('.filter-group[data-filter="language"]');
+      const chip = group?.querySelector<HTMLButtonElement>(`.chip[data-value="${lang}"]`);
+      if (group && chip) {
+        activate(group, chip);
+        document.getElementById('filters')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
     });
   }
 </script>
