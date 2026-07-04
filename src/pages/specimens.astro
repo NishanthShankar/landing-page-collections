@@ -1,0 +1,379 @@
+---
+// FIELD GUIDE. Explains the specimen strip, the 10 design languages, and how
+// to commission a page build using catalogue ids. Chrome: 01-swiss-ledger.
+import Base from '../layouts/Base.astro';
+import '@fontsource-variable/archivo';
+import '@fontsource/fragment-mono';
+
+const languages = [
+  {
+    id: '01-swiss-ledger',
+    name: 'Swiss Ledger',
+    register: 'LIGHT / DENSE',
+    fonts: 'Archivo + Fragment Mono',
+    identity:
+      'The international typographic style filtered through a ruled accounting ledger. The grid is drawn on the page as visible hairlines, type does all the work, and one signal red is the only color. Nothing is rounded, nothing is shadowed, numbers are the adjectives.',
+    bestFor: 'Precision, data, reliability: saas, service, portfolio, instruments.',
+    motion: 'Grid lines draw themselves in, content rises inside cells, mono counters tick. Nothing ever bounces.',
+  },
+  {
+    id: '02-editorial-broadsheet',
+    name: 'Editorial Broadsheet',
+    register: 'LIGHT / SPARSE',
+    fonts: 'Fraunces + Newsreader',
+    identity:
+      'A print newspaper turned digital without losing its manners. Column rules, double-rule dividers, drop caps, datelines, and pull quotes on warm cream with an oxblood accent. Reads as typeset, not laid out.',
+    bestFor: 'Cultural, editorial, trust-by-authority: education, publishing, nonprofit, saas for media.',
+    motion: 'Restrained. Headlines compose like typesetting, rules draw, a reading-progress hairline tracks the scroll.',
+  },
+  {
+    id: '03-terminal-phosphor',
+    name: 'Terminal Phosphor',
+    register: 'DARK / DENSE',
+    fonts: 'IBM Plex Mono (everything)',
+    identity:
+      'A CRT phosphor terminal that grew a marketing budget. Everything is mono, scanlines overlay the dark, headlines glow green (amber variant available), frames are drawn in box characters, and prompts blink.',
+    bestFor: 'Developer tools, infrastructure, security, hackathons, technical prelaunches.',
+    motion: 'Typed reveals with a blinking block cursor, stepped timing instead of smooth easing, log-stream marquees, counters.',
+  },
+  {
+    id: '04-terra-workshop',
+    name: 'Terra Workshop',
+    register: 'LIGHT / SPARSE',
+    fonts: 'Erode + Atkinson Hyperlegible + Courier Prime labels',
+    identity:
+      'A field naturalist’s workbook: unbleached paper with real grain, hand-drawn irregular hairlines, botanical line illustrations, specimen labels in typewriter mono. Two earthy accents, moss and clay.',
+    bestFor: 'Natural, craft, honest-materials products: food, agriculture, wellness, community services.',
+    motion: 'Unhurried and organic. SVG strokes draw themselves on scroll, sections turn like pages.',
+  },
+  {
+    id: '05-noir-atelier',
+    name: 'Noir Atelier',
+    register: 'DARK / SPARSE',
+    fonts: 'Marcellus + Cormorant + Jost',
+    identity:
+      'A couture atelier after hours: near-black rooms lit by a vignette, ivory type with wide-tracked engraved capitals, one champagne-gold element per view. Enormous negative space. The slowest language in the repo.',
+    bestFor: 'Luxury and high-end service: spirits, jewelry, hospitality, premium saas, galas.',
+    motion: 'Line-mask entrances up to 1200ms, subtle atmospheric parallax, magnetic buttons. Absolutely no overshoot.',
+  },
+  {
+    id: '06-toybox-pop',
+    name: 'Toybox Pop',
+    register: 'LIGHT / MEDIUM',
+    fonts: 'Bricolage Grotesque + Quicksand',
+    identity:
+      'A well-made wooden toybox: chunky ink outlines, hard sticker shadows, big radii, saturated cobalt with sunshine and tomato support shapes on cream. Playful on the surface, precisely aligned underneath.',
+    bestFor: 'Consumer apps, kids and creator education, fun DTC, festivals.',
+    motion: 'The only language allowed springs: physics drop-ins, squash-and-stretch presses, tilt cards, magnetic pulls.',
+  },
+  {
+    id: '07-industrial-spec',
+    name: 'Industrial Spec',
+    register: 'MIXED / DENSE',
+    fonts: 'Saira Condensed + Barlow + Red Hat Mono',
+    identity:
+      'An engineering datasheet with a safety-orange highlighter. Dimension lines with arrowheads, part-number labels, grid-paper diagram zones, graphite panels, one strip of hazard tape per page maximum.',
+    bestFor: 'Hardware, logistics, manufacturing, trades, expo events.',
+    motion: 'Mechanical and stepped. Pinned exploded diagrams, section tickers (03/07), spec marquees, counters with units.',
+  },
+  {
+    id: '08-deco-marquee',
+    name: 'Deco Marquee',
+    register: 'DARK / MEDIUM',
+    fonts: 'Limelight + Cormorant Garamond + Josefin Sans',
+    identity:
+      'A 1928 theatre marquee restored by a perfectionist. Deep emerald, brass double frames with corner medallions, sunburst motifs, letter-spaced small caps. The one language where centered symmetry is the law.',
+    bestFor: 'Events, spirits and jewelry ecommerce, hospitality, heritage brands, arts education.',
+    motion: 'Frames draw themselves, theatrical curtain wipes, one subtle marquee-bulb chase per page.',
+  },
+  {
+    id: '09-porcelain-air',
+    name: 'Porcelain Air',
+    register: 'LIGHT / SPARSE',
+    fonts: 'Hanken Grotesk + Spline Sans Mono',
+    identity:
+      'A porcelain object in north light. Surfaces separate by layered ambient shadow instead of borders, display type is hair-thin at huge sizes, one glacial blue accent, one barely-there atmospheric gradient per page.',
+    bestFor: 'Health, legal, finance, medical hardware, wellness apps, calm-premium prelaunches.',
+    motion: 'Weightless: blur-in entrances, soft easing, scrubbed line-draws for data. Has the best forms in the repo.',
+  },
+  {
+    id: '10-riso-print',
+    name: 'Riso Print',
+    register: 'LIGHT / DENSE',
+    fonts: 'Anton + Space Mono + Karla',
+    identity:
+      'A risograph studio’s overprint proofs: two inks plus paper and black, misregistered duplicates, grain everywhere, halftone dots, cut-paper collage, rotated stamps. Chaos that secretly snaps to a grid.',
+    bestFor: 'Creative portfolios, zines and streetwear, activism, festivals, social apps.',
+    motion: 'Print has no tweens: stepped flips, overprint shifts on hover, drop-ins with rotation scatter, an ink-dot cursor.',
+  },
+];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Specimens Field Guide',
+  description: 'What the specimen cards are, what each design language means, and how to commission a page build.',
+};
+---
+
+<Base
+  title="Specimens Field Guide | Landing Pages"
+  description="The 10 design languages explained, and how to order a page build with two ids."
+  jsonLd={jsonLd}
+>
+  <header class="masthead">
+    <div class="masthead-row">
+      <p class="mono-label"><a class="crumb" href="/">CATALOGUE</a> / FIELD GUIDE</p>
+      <p class="mono-label">SPECIMENS / HOW TO ORDER A BUILD</p>
+    </div>
+    <h1>Field<br />Guide</h1>
+  </header>
+
+  <main>
+    <section class="band">
+      <p class="mono-label band-index">01 / WHAT A SPECIMEN IS</p>
+      <div class="band-body">
+        <p>
+          Every landing page in this repo executes exactly one <strong>design language</strong>: a fully
+          specified aesthetic with pinned fonts, exact hex values, spacing, component treatments, texture
+          recipes, and a motion signature. The specs live in <code>docs/design-languages/</code>, one file
+          per language.
+        </p>
+        <p>
+          The <strong>specimen cards</strong> on the catalogue are live renders of those specs, not images.
+          Each card is built from its language's real tokens and self-hosted fonts, so what you see is what
+          an implementing agent is contractually required to produce. If a card and its doc ever disagree,
+          the doc wins.
+        </p>
+      </div>
+    </section>
+
+    <section class="band">
+      <p class="mono-label band-index">02 / HOW TO ORDER A BUILD</p>
+      <div class="band-body">
+        <p>A complete build order is <strong>two ids</strong>:</p>
+        <ol>
+          <li>
+            A <strong>page id</strong> from the ledger, e.g. <code>education-001</code>. It resolves through
+            <code>catalogue/catalogue.json</code> to a brief in the matching roster
+            (<code>docs/page-types/education.md</code>): the fictional product, the assigned language, the
+            hero archetype, and any mandated techniques.
+          </li>
+          <li>
+            The <strong>language id</strong> from the specimen card, e.g. <code>01-swiss-ledger</code>
+            (the COPY button copies it). It resolves to the spec in <code>docs/design-languages/</code>.
+          </li>
+        </ol>
+        <p>Example instruction to an implementing agent:</p>
+        <pre>Build education-001 (language 01-swiss-ledger).
+Follow docs/03-BUILD-GUIDE.md exactly. Gate through docs/04-QA-CHECKLIST.md.
+Then update catalogue/catalogue.json and PROGRESS.md.</pre>
+        <p>
+          The language id is already assigned in each brief, so repeating it is redundancy on purpose: it
+          prevents an agent from drifting to a different language. The agent must read, in order: the
+          manifesto, the architecture doc, the motion doc, the one language doc, the one page-type doc, the
+          build guide.
+        </p>
+      </div>
+    </section>
+
+    <section class="band">
+      <p class="mono-label band-index">03 / READING THE LEDGER</p>
+      <div class="band-body">
+        <p>
+          <strong>NO.</strong> is the page id. <strong>HERO</strong> is the hero archetype letter (A to L,
+          defined in <code>docs/03-BUILD-GUIDE.md</code> section 2). <strong>STATUS</strong> means:
+        </p>
+        <ul>
+          <li><code>SPECCED</code>: only the brief exists. The page cannot be viewed yet.</li>
+          <li><code>BUILT</code>: the page exists and passed the QA checklist. Its title becomes a link.</li>
+          <li><code>REVIEWED</code>: a second pass re-verified the starred QA items.</li>
+        </ul>
+        <p>
+          The FILTER action on a specimen card filters the ledger to that language. The distinctiveness law
+          guarantees no two pages share the same hero archetype, headline face, and palette combination.
+        </p>
+      </div>
+    </section>
+
+    <section class="band band-langs">
+      <p class="mono-label band-index">04 / THE TEN LANGUAGES</p>
+      <div class="band-body">
+        {languages.map((l) => (
+          <article class="lang">
+            <header class="lang-head">
+              <span class="lang-no">{l.id.slice(0, 2)}</span>
+              <h2>{l.name}</h2>
+              <span class="mono-label">{l.register}</span>
+            </header>
+            <p class="lang-id mono-label">
+              ID: <code>{l.id}</code> &middot; SPEC: <code>docs/design-languages/{l.id}.md</code> &middot; {l.fonts}
+            </p>
+            <p class="lang-identity">{l.identity}</p>
+            <p class="lang-facts"><strong>Best for:</strong> {l.bestFor}</p>
+            <p class="lang-facts"><strong>Motion:</strong> {l.motion}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <p class="mono-label"><a class="crumb" href="/">BACK TO THE CATALOGUE</a></p>
+    <p class="mono-label">LAW: /docs/00-MANIFESTO.md &middot; REGISTRY: /catalogue/catalogue.json</p>
+  </footer>
+</Base>
+
+<style>
+  :root {
+    --color-bg: #f2efe9;
+    --color-surface: #faf8f4;
+    --color-ink: #14150f;
+    --color-ink-soft: #5c5a50;
+    --color-accent: #e2311d;
+    --color-accent-ink: #f2efe9;
+    --color-line: #c9c4b6;
+    --font-display: 'Archivo Variable', 'Helvetica Neue', sans-serif;
+    --font-mono: 'Fragment Mono', monospace;
+    --ease-signature: cubic-bezier(0.16, 1, 0.3, 1);
+    --dur-fast: 140ms;
+    --dur-base: 320ms;
+    --dur-slow: 700ms;
+  }
+
+  body {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-display);
+  }
+
+  .mono-label {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-ink-soft);
+  }
+  .crumb {
+    text-decoration: none;
+    background-image: linear-gradient(var(--color-accent), var(--color-accent));
+    background-repeat: no-repeat;
+    background-size: 0% 1px;
+    background-position: left 100%;
+    transition: background-size var(--dur-base) var(--ease-signature), color var(--dur-fast) var(--ease-signature);
+  }
+  .crumb:hover, .crumb:focus-visible { color: var(--color-ink); background-size: 100% 1px; }
+  .crumb:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
+  .masthead {
+    padding: 1.5rem 2rem 0;
+    border-bottom: 1px solid var(--color-ink);
+  }
+  .masthead-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .masthead h1 {
+    font-size: clamp(3rem, 10vw, 8rem);
+    font-weight: 700;
+    line-height: 0.9;
+    letter-spacing: -0.03em;
+    font-variation-settings: 'wdth' 125;
+    text-transform: uppercase;
+    padding: 2rem 0 1.5rem;
+  }
+
+  .band {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 2rem;
+    padding: 2.5rem 2rem;
+    border-bottom: 1px solid var(--color-line);
+    max-width: 1440px;
+  }
+  .band-index { padding-top: 0.35rem; }
+  .band-body { max-width: 68ch; }
+  .band-body p, .band-body ol, .band-body ul { margin-bottom: 1rem; line-height: 1.55; font-size: 1.0625rem; }
+  .band-body ol, .band-body ul { padding-left: 1.4rem; }
+  .band-body li { margin-bottom: 0.5rem; }
+  .band-body code {
+    font-family: var(--font-mono);
+    font-size: 0.85em;
+    background: var(--color-surface);
+    border: 1px solid var(--color-line);
+    padding: 0.05em 0.35em;
+  }
+  .band-body pre {
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    line-height: 1.6;
+    background: var(--color-ink);
+    color: var(--color-bg);
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1rem;
+    overflow-x: auto;
+    border-left: 3px solid var(--color-accent);
+  }
+
+  .band-langs .band-body { max-width: none; }
+  .lang {
+    padding: 1.5rem 0;
+    border-bottom: 1px solid var(--color-line);
+    max-width: 72ch;
+  }
+  .lang:last-child { border-bottom: none; }
+  .lang-head {
+    display: flex;
+    align-items: baseline;
+    gap: 0.9rem;
+    margin-bottom: 0.4rem;
+  }
+  .lang-no {
+    font-family: var(--font-mono);
+    font-size: 1.4rem;
+    color: var(--color-accent);
+    font-feature-settings: 'tnum' 1;
+  }
+  .lang-head h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .lang-head .mono-label { margin-left: auto; }
+  .lang-id { margin-bottom: 0.9rem; }
+  .lang-id code { background: var(--color-surface); border: 1px solid var(--color-line); padding: 0.05em 0.35em; text-transform: none; }
+  .lang-identity { line-height: 1.55; margin-bottom: 0.6rem; font-size: 1.0625rem; }
+  .lang-facts { font-size: 0.9375rem; color: var(--color-ink-soft); line-height: 1.5; margin-bottom: 0.25rem; }
+  .lang-facts strong { color: var(--color-ink); font-weight: 500; }
+
+  .colophon {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem 2rem;
+    padding: 1.25rem 2rem 2rem;
+  }
+
+  :global(html.js) .masthead h1 { animation: rise var(--dur-slow) var(--ease-signature) both; }
+  :global(html.js) .band { animation: rise var(--dur-base) var(--ease-signature) both; }
+  :global(html.js) .band:nth-of-type(2) { animation-delay: 90ms; }
+  :global(html.js) .band:nth-of-type(3) { animation-delay: 180ms; }
+  :global(html.js) .band:nth-of-type(4) { animation-delay: 270ms; }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    :global(html.js) .masthead h1, :global(html.js) .band { animation: none; }
+  }
+
+  @media (max-width: 720px) {
+    .masthead, .band, .colophon { padding-inline: 1rem; }
+    .band { grid-template-columns: 1fr; gap: 0.75rem; padding-block: 1.75rem; }
+    .lang-head { flex-wrap: wrap; }
+    .lang-head .mono-label { margin-left: 0; width: 100%; }
+  }
+</style>
