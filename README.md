@@ -1,6 +1,6 @@
 # Landing Pages
 
-A build system for 250 distinctive landing pages: 10 page types x 25 pages, each executing one of 10 fully-specified design languages. The repo is an Astro project (static output, SEO-first). The docs are written so that any capable model or human can implement pages to a uniform quality bar without design skill of their own: every aesthetic decision is already made and recorded.
+A build system for 250 distinctive landing pages: 10 page types x 25 pages, each executing one of 25 fully-specified design languages (each type uses every language exactly once). The repo is an Astro project (static output, SEO-first). The docs are written so that any capable model or human can implement pages to a uniform quality bar without design skill of their own: every aesthetic decision is already made and recorded.
 
 ## The idea
 

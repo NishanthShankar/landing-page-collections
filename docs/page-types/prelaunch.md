@@ -50,24 +50,24 @@ Because the page is small, the signature move (02-MOTION layer 4) carries more o
 | prelaunch-004 | packet-quest | Cooperative network-engineering puzzle game | 03-terminal-phosphor | F | Typed boot sequence (T04); capture form styled as login prompt |
 | prelaunch-005 | seed-round-zine | Print zine about startup failures, issue 01 | 10-riso-print | E | Collaged cover mock; overprint shift hovers (T34) |
 | prelaunch-006 | orchard-fund | Community solar orchard investment fund | 04-terra-workshop | J | Split horizon; sapling grows with scroll (T11) |
-| prelaunch-007 | night-train-hotel | Sleeper-train hotel route relaunch | 08-deco-marquee | K | Corridor of carriage frames; marquee-light entrance |
+| prelaunch-007 | night-train-hotel | Sleeper-train hotel route relaunch | 22-terminus-board | K | Corridor of carriage frames; split-flap route board (T36) |
 | prelaunch-008 | ledger-watch | Mechanical watch with a ledger-ruled dial, batch 001 | 01-swiss-ledger | I | Spec-sheet hero; serial number counts to yours (T05) |
 | prelaunch-009 | bramble | Foraging map app for families | 06-toybox-pop | E | Sticker collage of finds; badges drop and settle (T33) |
 | prelaunch-010 | broadsheet-daily | Slow-news morning paper, one sheet a day | 02-editorial-broadsheet | D | Masthead hero; edition number ticks; subscribe as subscription slip |
-| prelaunch-011 | glasshouse-audio | Hand-built valve amplifier, run of 60 | 05-noir-atelier | G | Pedestal; gold hairlines draw around the unit |
-| prelaunch-012 | fog-signal | Weather radio for small boats | 07-industrial-spec | F | Console frame; silent morse blink as signature |
-| prelaunch-013 | paper-planets | Papercraft solar system kits | 06-toybox-pop | B | Chunky type monument; paper planets orbit the capture field |
-| prelaunch-014 | root-cellar | CSA winter vegetable share, season one | 04-terra-workshop | L | Marginalia hero; hand-drawn root annotations in margins |
-| prelaunch-015 | terminal-velocity | Type-racing esport league, season zero | 03-terminal-phosphor | B | Headline types itself (T04); WPM ticker marquee (T16) |
-| prelaunch-016 | the-annex | Members reading room opening above a bookshop | 02-editorial-broadsheet | L | Marginalia as manuscript; capture styled as a library card |
-| prelaunch-017 | porcelain-lab | Skincare formulated per postcode water hardness | 09-porcelain-air | K | Nested frames narrow to the capture field; weightless reveals |
+| prelaunch-011 | glasshouse-audio | Hand-built valve amplifier, run of 60 | 14-chrome-liquid | C | Full-bleed liquid chrome; sweep across the chassis (T37) |
+| prelaunch-012 | fog-signal | Weather radio for small boats | 12-depth-field | C | Fog planes dolly (T35); silent beacon pulse |
+| prelaunch-013 | paper-planets | Papercraft solar system kits | 21-soft-inflate | G | Inflated paper planets orbit the capture field; soft settle (T33) |
+| prelaunch-014 | root-cellar | CSA winter vegetable share, season one | 23-midcentury-annual | J | Harvest report plates; share counter (T05) |
+| prelaunch-015 | terminal-velocity | Type-racing esport league, season zero | 20-acid-utility | F | Acid scoreboard console; WPM marquee (T16); glitch-step start (T39) |
+| prelaunch-016 | the-annex | Members reading room opening above a bookshop | 24-sketch-margin | L | Margin-annotated floor plan; capture styled as a library card |
+| prelaunch-017 | porcelain-lab | Skincare formulated per postcode water hardness | 11-kinetic-editorial | A | Headline weight scrubs with scroll (T17); postcode ticker (T16) |
 | prelaunch-018 | brasserie-vingt | Twenty-seat tasting counter, reservations by list | 08-deco-marquee | B | Deco type monument; frame-draw entrance |
-| prelaunch-019 | freight-club | Group-buy sea freight for small importers | 01-swiss-ledger | J | Ledger horizon split; red stamp on submit (signature) |
-| prelaunch-020 | wildtype | Variable font family, specimen preview | 10-riso-print | B | Type specimen monument; weight axis scrubs with scroll (T11) |
-| prelaunch-021 | quiet-mode | Phone lockbox with a timed latch | 09-porcelain-air | G | Pedestal; latch-click micro on submit |
-| prelaunch-022 | riverline | Kayak commuting pilot program | 04-terra-workshop | C | Full-bleed river illustration; route draws downstream (T11) |
-| prelaunch-023 | solder-club | Monthly electronics kit subscription | 03-terminal-phosphor | C | Full-bleed PCB traces light up as scroll proceeds |
-| prelaunch-024 | pogo-post | Postcard app connecting kids and grandparents | 06-toybox-pop | K | Corridor of postcard frames; stamp wobbles on hover (T20) |
-| prelaunch-025 | gilded-reel | Restored single-screen cinema reopening | 08-deco-marquee | C | Full-bleed curtain gradient; program line-masks in (T02) |
+| prelaunch-019 | freight-club | Group-buy sea freight for small importers | 15-archive-index | J | Freight manifest index over a waterline; cursor-follow route previews (T19) |
+| prelaunch-020 | wildtype | Variable font family, specimen preview | 18-type-specimen | B | Waterfall specimen monument; weight axis scrubs (T17) |
+| prelaunch-021 | quiet-mode | Phone lockbox with a timed latch | 13-brutalist-poster | H | Diagonal PUT IT AWAY monument; highlighter launch date |
+| prelaunch-022 | riverline | Kayak commuting pilot program | 17-scrolly-atlas | A | Pinned route map draws downstream per chapter (T12) |
+| prelaunch-023 | solder-club | Monthly electronics kit subscription | 16-bento-console | A | Kit parts assemble into a bento panel column; solder-temp sparkline (T11) |
+| prelaunch-024 | pogo-post | Postcard app connecting kids and grandparents | 25-pixel-arcade | E | Sprite postcards hop in pixel steps (T40); coin-slot send button |
+| prelaunch-025 | gilded-reel | Restored single-screen cinema reopening | 19-grain-cinema | K | Corridor of frames; letterbox reveal (T38); reel timecode |
 
-Language counts: 01 x2, 02 x2, 03 x3, 04 x3, 05 x2, 06 x3, 07 x2, 08 x3, 09 x3, 10 x2. No (language, archetype) pair repeats.
+Language counts: each of 01-25 exactly once. No (language, archetype) pair repeats within this type.

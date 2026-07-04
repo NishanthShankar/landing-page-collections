@@ -1,5 +1,5 @@
 ---
-// FIELD GUIDE. Explains the specimen strip, the 10 design languages, and how
+// FIELD GUIDE. Explains the specimen strip, the 25 design languages, and how
 // to commission a page build using catalogue ids. Chrome: 01-swiss-ledger.
 import Base from '../layouts/Base.astro';
 import '@fontsource-variable/archivo';
@@ -106,19 +106,169 @@ const languages = [
     bestFor: 'Creative portfolios, zines and streetwear, activism, festivals, social apps.',
     motion: 'Print has no tweens: stepped flips, overprint shifts on hover, drop-ins with rotation scatter, an ink-dot cursor.',
   },
+  {
+    id: '11-kinetic-editorial',
+    name: 'Kinetic Editorial',
+    register: 'LIGHT / MOTION-FIRST',
+    fonts: 'Anybody (variable) + Public Sans',
+    identity:
+      'Type is the interface and it moves. Headlines at poster scale stretch their width axis as you scroll, marquees divide sections, and oversized punctuation stands in for imagery. Underneath the kinetics sits a strict grid; the motion is the decoration.',
+    bestFor: 'Products with a strong verbal pitch: saas, portfolios, events, prelaunches.',
+    motion: 'The variable axis scrub (T17) is the law. Never smooth-scrolls, never preloads, never animates body text.',
+  },
+  {
+    id: '12-depth-field',
+    name: 'Depth Field',
+    register: 'DARK / IMMERSIVE',
+    fonts: 'Clash Display + Switzer (self-hosted)',
+    identity:
+      'An immersive dive into water-dark space: layered planes, one glowing cyan horizon, floating interface fragments with luminous edges. Scroll reads as a camera pushing deeper. No purple, no particles, no WebGL: all depth is CSS.',
+    bestFor: 'Developer tools, ambitious prelaunches, smart hardware, immersive apps.',
+    motion: 'The depth dolly (T35): layers move at different rates while the scene scales gently. Blur-in entrances read as surfacing.',
+  },
+  {
+    id: '13-brutalist-poster',
+    name: 'Brutalist Poster',
+    register: 'LIGHT / BLUNT',
+    fonts: 'Bebas Neue + Libre Franklin',
+    identity:
+      'Web brutalism with intent: black on white, 2px rules, link-blue underlines like 1994, headlines filling entire viewports, highlighter yellow marks. Everything looks default and nothing is: line-heights, measures, and spacing are precisely engineered.',
+    bestFor: 'Portfolios, events, activism, education, anything that wants to shout honestly.',
+    motion: 'Blunt: states snap with no transitions, content appears in single steps, one slow marquee allowed. Sticky poster-panel stacks (T18).',
+  },
+  {
+    id: '14-chrome-liquid',
+    name: 'Chrome Liquid',
+    register: 'LIGHT / METALLIC',
+    fonts: 'Unbounded + Chivo',
+    identity:
+      'Y2K liquid metal revived with taste: mercury-gradient type, capsule shapes, embossed hairlines, liquid blob dividers, and exactly one hot crimson signal. Chrome is opaque and specular, never translucent blur.',
+    bestFor: 'Audio gear, wearables, beauty tech, streetwear drops, hype prelaunches.',
+    motion: 'The chrome sweep (T37): a specular highlight crosses the metal on entrance and hover. Scrubbed ring rotations, tilt with moving highlights.',
+  },
+  {
+    id: '15-archive-index',
+    name: 'Archive Index',
+    register: 'LIGHT / INDEXED',
+    fonts: 'Bodoni Moda + Martian Mono + Albert Sans',
+    identity:
+      'The gallery database: every section is a numbered index you browse. High-contrast didone headlines collide with compressed mono metadata, and images exist only on hover as previews that trail the cursor. Klein blue is the single act of color.',
+    bestFor: 'Portfolios, fashion ecommerce, cultural institutions, curated catalogues.',
+    motion: 'The cursor-follow preview (T19) is the signature. Index rows cascade in 30ms steps; an INDEX 004 / 025 ticker tracks position.',
+  },
+  {
+    id: '16-bento-console',
+    name: 'Bento Console',
+    register: 'DARK / MODULAR',
+    fonts: 'Familjen Grotesk + Fira Code',
+    identity:
+      'The product console as the marketing: graphite panels assembling into a live dashboard, amber data, realistic logs and sparklines. Every panel holds a different content type; the bento trend executed with data realism instead of decoration.',
+    bestFor: 'Product-led saas, devtool prelaunches, smart devices, mobile apps.',
+    motion: 'Panels assemble in reading order, counters spin up, sparklines draw on scrub, one panel live-updates on a loop.',
+  },
+  {
+    id: '17-scrolly-atlas',
+    name: 'Scrolly Atlas',
+    register: 'LIGHT / GUIDED',
+    fonts: 'Source Serif 4 + IBM Plex Sans + Sometype Mono',
+    identity:
+      'Data-journalism scrollytelling: the page is an expedition through numbered chapters with a persistent progress rail. A pinned map or diagram evolves as prose scrolls past it; routes draw themselves; contour lines texture the paper. Prose never animates.',
+    bestFor: 'Nonprofits, education, data products, any story that earns a guided read.',
+    motion: 'The pinned evolving scene (T12) is the heart, with route draws (T11) and chapter dots (T15). Native scroll always.',
+  },
+  {
+    id: '18-type-specimen',
+    name: 'Type Specimen',
+    register: 'LIGHT / FOUNDRY',
+    fonts: 'Instrument Serif + Schibsted Grotesk',
+    identity:
+      'A foundry specimen site: single glyphs as monuments at 30vw, waterfall settings of the same sentence, baseline grids drawn faintly, hanging punctuation. Text set to be looked at, then read. Forest green is ink, never background.',
+    bestFor: 'Creative portfolios, design education, cultural events, design-goods shops.',
+    motion: 'Glyph waterfalls rise in steps; one interactive moment lets the pointer drive a headline\'s weight (T17). Giant glyphs rotate 4deg over a full scroll.',
+  },
+  {
+    id: '19-grain-cinema',
+    name: 'Grain Cinema',
+    register: 'DARK / WIDESCREEN',
+    fonts: 'Cinzel + Epilogue + Azeret Mono',
+    identity:
+      'Title-sequence design: the page lives in a letterboxed widescreen band with film grain, slate labels (SCENE 04 / TAKE 01), engraved silver titles, and an amber timecode. Print-title craft, not streaming chrome.',
+    bestFor: 'Premieres and film events, studio portfolios, game prelaunches, spirits.',
+    motion: 'The letterbox reveal (T38) opens the page; sections dissolve into each other; a timecode advances with scroll progress.',
+  },
+  {
+    id: '20-acid-utility',
+    name: 'Acid Utility',
+    register: 'DARK / RAVE',
+    fonts: 'Archivo Black + DM Mono',
+    identity:
+      'Rave flyer meets technical utility wear: acid chartreuse on soot, barcodes and care labels as ornament, coordinates as decoration, oversized arrows. Fashion energy with garment-tag discipline; if it reads as hacking, it failed.',
+    bestFor: 'Festivals, streetwear, music and nightlife apps, fashion prelaunches.',
+    motion: 'Glitch steps (T39) on hover, double marquees running opposite directions, flyers slapping into a sticky stack. Nothing strobes.',
+  },
+  {
+    id: '21-soft-inflate',
+    name: 'Soft Inflate',
+    register: 'LIGHT / PUFFY',
+    fonts: 'Baloo 2 (one family, two weights)',
+    identity:
+      'Inflatable softness: every surface looks gently pumped with air via a dual inset-shadow recipe, pills everywhere, dotted seams as dividers, giant rounded numerals. Committed bubblegum, sky, and butter, never washed-out pastel.',
+    bestFor: 'Wellness and social apps, kids education, comfort goods, consumer saas.',
+    motion: 'Squash-and-stretch presses that re-inflate with a single soft overshoot; elements float up on reveal; the hero object idles on a gentle drift.',
+  },
+  {
+    id: '22-terminus-board',
+    name: 'Terminus Board',
+    register: 'DARK / TRANSIT',
+    fonts: 'Overpass + B612 Mono',
+    identity:
+      'A great railway departure hall: split-flap boards, wayfinding chevrons, platform circles, dot-matrix displays, amber information on board black. Every decorative element is a real information pattern: times, gates, platforms.',
+    bestFor: 'Conferences, logistics and scheduling saas, travel services, mobility hardware.',
+    motion: 'The split-flap (T36) is the signature: cells flip in stepped halves, staggered left to right, and the board re-flaps to new content as you scroll.',
+  },
+  {
+    id: '23-midcentury-annual',
+    name: 'Midcentury Annual',
+    register: 'LIGHT / PRINTED',
+    fonts: 'League Spartan + Alegreya Sans',
+    identity:
+      'A 1958 corporate annual report: optimistic geometric plates, a mustard-teal-brick print trio (one dominant per page), duotone offset textures, numbered figures, charts as art. Dignity with warmth.',
+    bestFor: 'Nonprofits, consultancies, heritage fintech, education, civic events.',
+    motion: 'Charts draw themselves on scrub (bars grow, donuts sweep); counters tally like annual figures; a geometric plate rotates slowly over a section.',
+  },
+  {
+    id: '24-sketch-margin',
+    name: 'Sketch Margin',
+    register: 'LIGHT / ANNOTATED',
+    fonts: 'Shantell Sans (variable) + Mulish',
+    identity:
+      'A designer\'s working notebook: printed body text annotated by a second, handwritten voice in a reserved margin rail. Marker highlights, wobbly rules, tape artifacts, one crossed-out correction per page. Two voices, strictly separated.',
+    bestFor: 'Education, indie makers, productivity tools, community nonprofits.',
+    motion: 'The marker highlight draws itself on scroll; margin notes write in left to right; focus states draw wobbly pen borders.',
+  },
+  {
+    id: '25-pixel-arcade',
+    name: 'Pixel Arcade',
+    register: 'DARK / 8-BIT',
+    fonts: 'Silkscreen + IBM Plex Sans',
+    identity:
+      'An 8-bit cabinet in a dark arcade: box-shadow sprite art, HUD apparatus (SCORE, WORLD 2-1), dithered gradients, health bars, a four-color sprite palette on navy. Pixel type for headlines and HUD only; modern sans for reading.',
+    bestFor: 'Game prelaunches, hackathons, collectibles, playful studio portfolios.',
+    motion: 'The pixel step (T40) is the law: everything moves on a snapped grid with stepped timing. Score counters tally; one konami easter egg allowed.',
+  },
 ];
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
   name: 'Specimens Field Guide',
-  description: 'What the specimen cards are, what each design language means, and how to commission a page build.',
+  description: 'What the specimen cards are, what each of the 25 design languages means, and how to commission a page build.',
 };
 ---
 
 <Base
   title="Specimens Field Guide | Landing Pages"
-  description="The 10 design languages explained, and how to order a page build with two ids."
+  description="The 25 design languages explained, and how to order a page build with two ids."
   jsonLd={jsonLd}
 >
   <header class="masthead">
@@ -197,7 +347,7 @@ Then update catalogue/catalogue.json and PROGRESS.md.</pre>
     </section>
 
     <section class="band band-langs">
-      <p class="mono-label band-index">04 / THE TEN LANGUAGES</p>
+      <p class="mono-label band-index">04 / THE TWENTY-FIVE LANGUAGES</p>
       <div class="band-body">
         {languages.map((l) => (
           <article class="lang">

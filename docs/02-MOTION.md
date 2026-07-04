@@ -49,6 +49,9 @@ Reference these by name in language docs and page briefs. Implementation notes a
 - **T14 Parallax depth.** Background layer moves at 0.85-0.95x of scroll (subtle). Only for languages that spec atmosphere (noir, organic). Never on text.
 - **T15 Progress artifacts.** A reading progress hairline, a scroll-linked table of contents, a "section 03 / 07" ticker. Editorial and industrial languages.
 - **T16 Marquee.** Infinite horizontal loop (logos, keywords, ticker tape). CSS keyframe on a duplicated track, `linear`, 20-40s, pause on hover. Collage, industrial, terminal languages.
+- **T17 Variable axis scrub.** A variable font's axis (wdth, wght, opsz) bound to scroll progress or pointer position, so headlines physically stretch or gain weight as the user moves. Headlines only, never body: animating `font-variation-settings` reflows, so keep the element short, isolated in its own layer, and rAF-throttled (or on `animation-timeline` where supported). The signature of kinetic type languages.
+- **T18 Sticky stack.** Cards or panels stack as the user scrolls: each `position: sticky` panel pins while the next slides over it, the covered one scaling to ~0.95 and dimming slightly. Native sticky composition, no scroll-jacking. Strong for sequential capability sections.
+- **T19 Cursor-follow preview.** Hovering an index row or link floats a preview element that trails the cursor (translate3d, lerped at ~0.12 per frame). Pointer devices only; the preview is `aria-hidden` and the row must work without it. Archive and portfolio languages.
 
 ### Micro-interactions
 - **T20 Magnetic pull.** Button content translates 2-4px toward the cursor within the button's bounds. Pointer devices only. Playful and luxury languages.
@@ -65,6 +68,12 @@ Reference these by name in language docs and page briefs. Implementation notes a
 - **T32 Exploded product.** Hardware: product illustration separates into labeled layers as the user scrolls a pinned section (T12 + SVG layers).
 - **T33 Physics drop.** Playful: badge/sticker elements drop in with bounce and settle with slight rotation scatter on first section visibility.
 - **T34 Overprint shift.** Collage: on hover, a duplicated element in a second ink color offsets 2-3px, simulating risograph misregistration.
+- **T35 Depth dolly.** Immersive languages: layered planes at different scroll rates plus a subtle scale on the whole scene, reading as a camera push. 2-4 layers maximum, transforms only, disabled under reduced motion.
+- **T36 Split-flap.** Characters flip like a departure board: 3D rotateX in stepped halves, staggered per character, with the flap's shading baked into gradients. Used for stats, times, and section labels in transit-flavored languages.
+- **T37 Chrome sweep.** A specular highlight sweeps across metallic text or a surface (animated background-position on a hard-stop gradient clipped to text). Once on entrance, again on hover, never looping unattended.
+- **T38 Letterbox reveal.** Cinema languages: black bars open from the horizontal center to reveal a scene; a mono timecode ticks during the reveal. Section-level entrance, one per page.
+- **T39 Glitch step.** A 2-3 frame RGB-split or position glitch on hover or state change, steps() timing only, total under 200ms. Acid and arcade languages. Never on body text, never looping.
+- **T40 Pixel step.** Sprite-style movement: transforms snapped to a 2-4px grid with steps() timing, so motion reads as frames, not tweens. Arcade language's law: nothing in it may move smoothly.
 
 ## 4. Accessibility and restraint
 

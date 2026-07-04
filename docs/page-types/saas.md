@@ -42,29 +42,29 @@ Copy length: trial-goal pages run lean (visitor can test the claims themselves);
 | id | slug | fictional product | language | hero | mandate |
 |---|---|---|---|---|---|
 | saas-001 | ledger-close | Month-end close automation for accounting teams | 01-swiss-ledger | I | T30 entrance; pinned ledger-fill walkthrough (T12) |
-| saas-002 | churn-radar | Churn prediction for subscription DTC brands | 06-toybox-pop | B | T33 stat stickers; springy pricing toggle |
+| saas-002 | churn-radar | Churn prediction for subscription DTC brands | 16-bento-console | A | Panel grid assembles beside the pitch; churn sparklines draw (T11) |
 | saas-003 | oncall-relay | Incident response and paging for platform teams | 03-terminal-phosphor | F | T04 typed incident feed; log-stream marquee (T16) |
-| saas-004 | freight-lane | Container tracking and demurrage alerts for importers | 07-industrial-spec | J | Route diagram scrub (T11); dimension-line stats |
-| saas-005 | atelier-books | Client and invoice management for interior design studios | 05-noir-atelier | G | T02 entrance; T31 ink spread on CTA |
-| saas-006 | greenhouse-io-ops | Climate control monitoring SaaS for greenhouse operators | 04-terra-workshop | J | Botanical SVG grows on scroll (T11) |
+| saas-004 | freight-lane | Container tracking and demurrage alerts for importers | 22-terminus-board | F | Departure-board hero of port calls; T36 split-flap status flips |
+| saas-005 | atelier-books | Client and invoice management for interior design studios | 05-noir-atelier | C | Full-bleed atelier atmosphere; T02 entrance; T31 ink spread on CTA |
+| saas-006 | greenhouse-io-ops | Climate control monitoring SaaS for greenhouse operators | 04-terra-workshop | A | 60/40 split; botanical SVG grows on scroll (T11) |
 | saas-007 | presswire | Newsroom CMS for local publishers | 02-editorial-broadsheet | D | Masthead hero; T15 reading progress rule |
-| saas-008 | queue-theory | Waitlist and capacity management for clinics | 09-porcelain-air | A | Blur-in entrance (T01 variant); queue dots choreography |
-| saas-009 | splitrun | Feature flagging and experiments for mobile teams | 10-riso-print | E | T34 overprint hovers; A/B halves of the hero misregister |
+| saas-008 | queue-theory | Waitlist and capacity management for clinics | 09-porcelain-air | F | Calm queue console; blur-in entrance (T01 variant); queue dots choreography |
+| saas-009 | splitrun | Feature flagging and experiments for mobile teams | 11-kinetic-editorial | E | Variant halves scrub apart on scroll (T17); hypothesis marquee (T16) |
 | saas-010 | grandstand | Membership and box office SaaS for theatres | 08-deco-marquee | K | Corridor of proscenium frames; frame-draw entrance |
-| saas-011 | spec-sheet | CPQ and quoting for industrial distributors | 01-swiss-ledger | F | Quote table assembles row by row (T12); Ledger Blue variant |
-| saas-012 | fieldnotes-crm | CRM for landscape architecture firms | 04-terra-workshop | L | Marginalia hero with hand-drawn annotations |
-| saas-013 | night-audit | Revenue reconciliation for boutique hotels | 05-noir-atelier | I | Ledger-as-luxury: gold hairline table draws in |
-| saas-014 | packet-witness | Network forensics and replay for security teams | 03-terminal-phosphor | I | Hex-dump hero; T05 counters; amber palette variant |
-| saas-015 | chorus-hq | Rehearsal scheduling for choirs and orchestras | 02-editorial-broadsheet | B | Type monument hero set like a concert bill |
-| saas-016 | mold-flow | Injection molding job tracking for job shops | 07-industrial-spec | F | Machine status board; hazard-stripe section dividers |
-| saas-017 | first-chair | Legal intake and conflict checks for small firms | 09-porcelain-air | K | Nested-frame corridor to CTA; weightless reveals |
-| saas-018 | tuck-shop | Inventory and margin tracking for independent grocers | 06-toybox-pop | E | Shelf collage hero; price-tag stickers drop (T33) |
-| saas-019 | census-loop | Resident feedback platform for city governments | 01-swiss-ledger | B | Type monument; red stamp signature on submit |
-| saas-020 | dark-pool | Booking and lane management for swim schools | 08-deco-marquee | J | Split horizon: deco "water line" divides hero |
+| saas-011 | spec-sheet | CPQ and quoting for industrial distributors | 23-midcentury-annual | I | Quote table as annual-report plate; geometric section dividers |
+| saas-012 | fieldnotes-crm | CRM for landscape architecture firms | 24-sketch-margin | L | Marginalia hero; marker highlights draw across won deals |
+| saas-013 | night-audit | Revenue reconciliation for boutique hotels | 19-grain-cinema | D | Title-card masthead; T38 letterbox reveal; timecode ledger rows |
+| saas-014 | packet-witness | Network forensics and replay for security teams | 20-acid-utility | I | Hex-dump spec hero; barcode section labels; T39 glitch on verdicts |
+| saas-015 | chorus-hq | Rehearsal scheduling for choirs and orchestras | 18-type-specimen | B | Type monument set like a concert bill; voice-part glyph waterfall |
+| saas-016 | mold-flow | Injection molding job tracking for job shops | 07-industrial-spec | G | Machine pedestal with part-number callouts; hazard-stripe dividers |
+| saas-017 | first-chair | Legal intake and conflict checks for small firms | 15-archive-index | L | Case-file index hero; T19 cursor-follow matter previews |
+| saas-018 | tuck-shop | Inventory and margin tracking for independent grocers | 06-toybox-pop | J | Shelf horizon split; price-tag stickers drop (T33) |
+| saas-019 | census-loop | Resident feedback platform for city governments | 13-brutalist-poster | B | Ballot-type monument; highlighter-yellow CTA; text-as-texture rolls |
+| saas-020 | dark-pool | Booking and lane management for swim schools | 12-depth-field | J | Water-line horizon; T35 depth dolly through lanes; glow cyan wake |
 | saas-021 | verse-metrics | Royalty accounting for independent record labels | 10-riso-print | D | Riso masthead; spinning record marquee (T16) |
-| saas-022 | cold-chain-watch | Temperature compliance for food logistics | 09-porcelain-air | F | Frost-precise console; temperature line scrub (T11) |
-| saas-023 | plot-thickens | Editorial pipeline for book publishers | 02-editorial-broadsheet | L | Marginalia hero as manuscript margins with proof quotes |
-| saas-024 | rig-count | Maintenance scheduling for equipment rental fleets | 07-industrial-spec | I | Spec-sheet hero; T15 "unit 04/12" ticker |
-| saas-025 | supper-club | Reservations and prix-fixe management for pop-up restaurants | 05-noir-atelier | C | Full-bleed atmosphere; menu-course pinned sequence (T12) |
+| saas-022 | cold-chain-watch | Temperature compliance for food logistics | 14-chrome-liquid | A | Chrome sensor split; T37 sweep across live temp readouts |
+| saas-023 | plot-thickens | Editorial pipeline for book publishers | 17-scrolly-atlas | L | Manuscript-margin chapters; pinned pipeline diagram evolves (T12) |
+| saas-024 | rig-count | Maintenance scheduling for equipment rental fleets | 25-pixel-arcade | H | Diagonal yard level; fleet sprites move in steps (T40); T05 HUD counters |
+| saas-025 | supper-club | Reservations and prix-fixe management for pop-up restaurants | 21-soft-inflate | C | Full-bleed soft set; course cards inflate in sequence (T12) |
 
-Language counts: 01 x3, 02 x3, 03 x2, 04 x2, 05 x3, 06 x2, 07 x3, 08 x2, 09 x3, 10 x2. No (language, archetype) pair repeats.
+Language counts: each of 01-25 exactly once. No (language, archetype) pair repeats within this type.

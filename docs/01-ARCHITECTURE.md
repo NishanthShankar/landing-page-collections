@@ -1,6 +1,6 @@
 # 01. Architecture: Astro, Swappable Content, Swappable Skin
 
-This repo is a matrix: **10 page types x 25 pages each = 250 landing pages**, each page executing exactly one of **10 design languages**. The whole repo is a single **Astro** project that builds to fully static HTML, because landing pages live or die on SEO and load speed. Every page is product-generic: the demo product is fictional, and all product-specific material lives in exactly two swap points (content and tokens) so a real product can be dropped in without touching layout or motion code.
+This repo is a matrix: **10 page types x 25 pages each = 250 landing pages**, each page executing exactly one of **25 design languages** (each type uses each language exactly once). The whole repo is a single **Astro** project that builds to fully static HTML, because landing pages live or die on SEO and load speed. Every page is product-generic: the demo product is fictional, and all product-specific material lives in exactly two swap points (content and tokens) so a real product can be dropped in without touching layout or motion code.
 
 ## 1. Why Astro, and the rules that follow
 
@@ -165,7 +165,7 @@ The distinctiveness law (MANIFESTO 3) is checked against this file. `src/pages/i
 
 ## 7. Design language assignment
 
-Each page-type roster (in `docs/page-types/*.md`) assigns a design language to each of its 25 briefs. The distribution per type is roughly 2-3 pages per language, and each (type, language) pair must differ in hero archetype so that even two SaaS pages in the same language are not siblings. The roster is authoritative; do not reassign languages ad hoc.
+Each page-type roster (in `docs/page-types/*.md`) assigns a design language to each of its 25 briefs. Each of the 25 languages appears exactly once per type, so no two pages of the same type ever share a look. Where the same (language, hero archetype) pair recurs across different types, the pages must use different palette variants (the build guide's distinctiveness test enforces this). The roster is authoritative; do not reassign languages ad hoc.
 
 ## 8. Naming
 

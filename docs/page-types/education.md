@@ -41,29 +41,29 @@ Required, in this order unless a brief says otherwise:
 | id | slug | fictional product | language | hero | mandate |
 |---|---|---|---|---|---|
 | education-001 | model-city | Financial modeling cohort for operators | 01-swiss-ledger | I | Syllabus as ledger sheet; T05 workload counters |
-| education-002 | axis-and-ink | Data visualization course for analysts | 01-swiss-ledger | B | Type monument "SHOW THE NUMBER."; chart draws behind (T11) |
-| education-003 | measure-twice | Analytics engineering bootcamp, dbt-centered | 01-swiss-ledger | F | Console frame: a model compiles as the hero |
-| education-004 | table-talk | Food writing workshop, 4 weekends | 02-editorial-broadsheet | D | Masthead hero as a food section front page |
+| education-002 | axis-and-ink | Data visualization course for analysts | 17-scrolly-atlas | B | Monument headline, then a pinned chart evolves through chapters (T12); progress rail (T15) |
+| education-003 | measure-twice | Analytics engineering bootcamp, dbt-centered | 16-bento-console | F | DAG panels assemble; tests pass as amber sparklines (T05) |
+| education-004 | table-talk | Food writing workshop, 4 weekends | 24-sketch-margin | L | Menu margins with tasting doodles; marker highlights on notes |
 | education-005 | the-long-lede | Long-form journalism fellowship, 12 weeks | 02-editorial-broadsheet | L | Marginalia hero: editor's notes in the margins |
-| education-006 | red-pen-studio | Developmental editing masterclass | 02-editorial-broadsheet | B | Monument headline with visible edit marks striking through |
+| education-006 | red-pen-studio | Developmental editing masterclass | 18-type-specimen | B | Glyph monument with live strike-through edits; waterfall of revised lines (T02) |
 | education-007 | ring-zero | Systems programming course in Rust and C | 03-terminal-phosphor | F | T04 typed compiler session; memory-map scrub (T11) |
-| education-008 | unbox-the-binary | Reverse engineering academy with CTF ladder | 03-terminal-phosphor | I | Hex-dump syllabus ledger; flags tick as sections pass |
-| education-009 | packet-school | Network engineering fundamentals, homelab-first | 03-terminal-phosphor | C | Full-bleed topology map materializes; amber variant |
+| education-008 | unbox-the-binary | Reverse engineering academy with CTF ladder | 20-acid-utility | I | Acid hex ladder; T39 glitch on flag capture; barcode challenge tags |
+| education-009 | packet-school | Network engineering fundamentals, homelab-first | 22-terminus-board | F | Routes flip on a departure board (T36); hop-count flaps; amber on black |
 | education-010 | swale-and-berm | Permaculture design certificate, site-based | 04-terra-workshop | J | Split horizon: canopy/soil; site plan grows on scroll |
-| education-011 | hedgerow-school | Seasonal foraging field course | 04-terra-workshop | L | Field-notebook margins; hand-drawn species annotations |
-| education-012 | decant | Sommelier certification prep, blind-tasting method | 05-noir-atelier | K | Cellar corridor to the CTA; T31 wine-dark ink spread |
+| education-011 | hedgerow-school | Seasonal foraging field course | 25-pixel-arcade | C | Full-bleed pixel hedgerow; species sprites collected in stepped hops (T40) |
+| education-012 | decant | Sommelier certification prep, blind-tasting method | 15-archive-index | A | Vintage index beside the copy; T19 cursor-follow label previews |
 | education-013 | escapement | Weekend watchmaking atelier, build your own caliber | 05-noir-atelier | G | Movement on a pedestal; T32 exploded caliber pinned |
 | education-014 | loop-and-var | Coding camp for ages 8-12, game-first | 06-toybox-pop | E | Sticker collage of student games; T33 badge drop |
-| education-015 | yes-and-work | Improv for product teams, 5 evening sessions | 06-toybox-pop | H | Diagonal axis: dialogue bubbles shear across |
+| education-015 | yes-and-work | Improv for product teams, 5 evening sessions | 11-kinetic-editorial | H | Headline axes riff on scroll (T17); dialogue marquee (T16) |
 | education-016 | bead-and-torch | Welding fundamentals, 3-weekend certification | 07-industrial-spec | J | Horizon: bench/sparks; PPE checklist manifest |
-| education-017 | chips-and-coolant | CNC machining bootcamp, job-shop ready | 07-industrial-spec | I | Tolerance-spec syllabus sheet; dimension lines animate |
+| education-017 | chips-and-coolant | CNC machining bootcamp, job-shop ready | 14-chrome-liquid | G | T37 sweep across a machined billet; tolerance readout micro |
 | education-018 | limelight-lab | Stage lighting design course with venue practicum | 08-deco-marquee | K | Corridor of lit prosceniums; follow-spot hover micro |
-| education-019 | bel-canto-week | Classical voice intensive, 6 days residential | 08-deco-marquee | C | Full-bleed stage atmosphere; program-bill typography |
-| education-020 | field-notes-ux | UX research certificate, evidence-first | 09-porcelain-air | A | Blur-in; research-artifact gallery with weightless reveals |
+| education-019 | bel-canto-week | Classical voice intensive, 6 days residential | 21-soft-inflate | C | Inflated stage-cloud hero; breath-paced squash reveals |
+| education-020 | field-notes-ux | UX research certificate, evidence-first | 23-midcentury-annual | A | Evidence plates as geometric figures; print-trio charts |
 | education-021 | eight-weeks-still | Mindfulness-based stress reduction, live cohort | 09-porcelain-air | J | Breath-line horizon divides hero; slow ease throughout |
-| education-022 | plain-words | Technical writing course for engineers | 09-porcelain-air | L | Marginalia: before/after sentence edits in margins |
-| education-023 | grain-and-frame | Street photography workshop, city-walk format | 10-riso-print | E | Contact-sheet collage; T34 misregistered frame hovers |
+| education-022 | plain-words | Technical writing course for engineers | 13-brutalist-poster | B | Bebas PLAIN WORDS monument; before/after sentences raw; sticky-stack rewrites (T18) |
+| education-023 | grain-and-frame | Street photography workshop, city-walk format | 19-grain-cinema | C | Letterbox contact-sheet reveal (T38); timecode walk log |
 | education-024 | pull-and-cure | Screen printing weekend, take home your edition | 10-riso-print | H | Diagonal squeegee axis; ink-layer buildup on scroll |
-| education-025 | bedroom-to-master | Music production course, finish 3 tracks | 10-riso-print | D | Gig-poster masthead; waveform marquee (T16) |
+| education-025 | bedroom-to-master | Music production course, finish 3 tracks | 12-depth-field | K | Corridor dolly into the studio (T35); stem layers glow-draw |
 
-Language counts: 01 x3, 02 x3, 03 x3, 04 x2, 05 x2, 06 x2, 07 x2, 08 x2, 09 x3, 10 x3. No (language, archetype) pair repeats.
+Language counts: each of 01-25 exactly once. No (language, archetype) pair repeats within this type.

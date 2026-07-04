@@ -48,28 +48,28 @@ Media rule: this repo uses no stock photography. Hardware pages are built on pre
 |---|---|---|---|---|---|
 | hardware-001 | strata-meter | Pocket soil sensor for market gardeners | 04-terra-workshop | G | T32 exploded probe layers; seed-packet in-the-box art |
 | hardware-002 | onyx-cell | Modular power station for off-grid cabins | 07-industrial-spec | I | Spec-sheet hero; dimension lines draw on scroll (T11) |
-| hardware-003 | aria-loom | Desktop Jacquard loom for textile studios | 02-editorial-broadsheet | D | Masthead as pattern card; thread-path scrub (T11) |
-| hardware-004 | night-owl-deck | Backlit split mechanical keyboard | 03-terminal-phosphor | F | T04 typed demo inside the hero frame; per-key glow micro |
-| hardware-005 | crescent-kiln | Countertop ceramics kiln | 04-terra-workshop | J | Split horizon with kiln-glow band; firing-temp counter (T05) |
+| hardware-003 | aria-loom | Desktop Jacquard loom for textile studios | 02-editorial-broadsheet | L | Pattern-card marginalia; thread-path scrub (T11) |
+| hardware-004 | night-owl-deck | Backlit split mechanical keyboard | 03-terminal-phosphor | B | Phosphor type monument typed in (T04); per-key glow micro |
+| hardware-005 | crescent-kiln | Countertop ceramics kiln | 23-midcentury-annual | J | Kiln-glow horizon as print plate; firing schedule as report table |
 | hardware-006 | meridian-chrono | Titanium GPS field watch | 05-noir-atelier | G | Pedestal; T14 depth; caseback engraving reveal signature |
 | hardware-007 | pika-bot | Screen-free coding robot for kids 6-10 | 06-toybox-pop | E | T33 parts drop and settle; sensor eye follows cursor |
-| hardware-008 | ferro-press | Manual lever espresso machine | 05-noir-atelier | C | Full-bleed steam atmosphere; pressure gauge scrub (T11) |
-| hardware-009 | gale-mast | Rooftop wind sensor for solar installers | 07-industrial-spec | J | Roofline horizon diagram; live wind-speed marquee (T16) |
+| hardware-008 | ferro-press | Manual lever espresso machine | 14-chrome-liquid | G | Chrome pedestal; T37 sweep along the lever on scroll |
+| hardware-009 | gale-mast | Rooftop wind sensor for solar installers | 17-scrolly-atlas | J | Roofline chapters; pinned wind-map evolves per chapter (T12) |
 | hardware-010 | quartz-slate | E-ink writing tablet | 09-porcelain-air | B | Type monument with e-ink refresh stagger as the entrance |
-| hardware-011 | boro-flask | Vacuum lab flask for field science teams | 01-swiss-ledger | I | Ledger hero; T30 grid materialize; thermal chart T11 |
+| hardware-011 | boro-flask | Vacuum lab flask for field science teams | 01-swiss-ledger | K | Ruled-frame corridor to CTA; T30 grid materialize; thermal chart T11 |
 | hardware-012 | echo-brick | Pocket sampler synthesizer | 10-riso-print | E | T34 overprint hovers; step-sequencer marquee (T16) |
-| hardware-013 | warden-lock | Offline smart lock with mechanical failsafe | 09-porcelain-air | K | Corridor of nested door frames; bolt-slide CTA micro |
-| hardware-014 | atlas-legs | Carbon travel tripod | 01-swiss-ledger | A | 70/30 split; leg-geometry diagram assembles (T11) |
-| hardware-015 | ember-arch | Wood-fired outdoor pizza oven | 04-terra-workshop | C | Full-bleed ember atmosphere; dome cutaway pinned (T12) |
-| hardware-016 | signal-fin | Bike radar and brake light | 06-toybox-pop | J | Road horizon; approaching-traffic dots choreography |
-| hardware-017 | verdi-hive | Sensor-monitored beehive kit | 02-editorial-broadsheet | L | Marginalia hero as a naturalist's log; hive cutaway |
-| hardware-018 | lumen-brick | Pocket cinema LED panel for filmmakers | 08-deco-marquee | K | Corridor of light frames; CRI spec table in brass rules |
-| hardware-019 | tessera-tile | Modular acoustic wall tiles | 09-porcelain-air | E | Stacked tile collage assembles on scroll; NRC chart |
-| hardware-020 | rook-router | Travel router with built-in VPN | 03-terminal-phosphor | I | Hex-dump spec hero; packet counters (T05); amber variant |
-| hardware-021 | pluma-51 | Refillable stylus and fountain pen hybrid | 05-noir-atelier | L | Marginalia; ink-line draws the page's rules as signature |
-| hardware-022 | brace-jack | Hydraulic bike repair stand | 07-industrial-spec | G | Pedestal with load-rating callouts; clamp-action micro |
-| hardware-023 | frost-larder | Fermentation and curing fridge | 01-swiss-ledger | F | Console frame: temperature program panel; Ledger Blue variant |
+| hardware-013 | warden-lock | Offline smart lock with mechanical failsafe | 16-bento-console | F | Status panels assemble around the lock; bolt-slide CTA micro |
+| hardware-014 | atlas-legs | Carbon travel tripod | 12-depth-field | C | T35 dolly through focal planes; leg geometry as parallax layers |
+| hardware-015 | ember-arch | Wood-fired outdoor pizza oven | 13-brutalist-poster | H | Diagonal WOOD / FIRE / 90 SECONDS monument; raw price block |
+| hardware-016 | signal-fin | Bike radar and brake light | 25-pixel-arcade | J | Road horizon as game level; approaching traffic in T40 pixel steps |
+| hardware-017 | verdi-hive | Sensor-monitored beehive kit | 24-sketch-margin | A | Beekeeper's notebook split; hive cutaway with wobbly annotations |
+| hardware-018 | lumen-brick | Pocket cinema LED panel for filmmakers | 19-grain-cinema | A | Lit-scene split; T38 letterbox entrance; CRI table in timecode mono |
+| hardware-019 | tessera-tile | Modular acoustic wall tiles | 21-soft-inflate | E | Puffy tile collage assembles; NRC chart drawn soft (T11) |
+| hardware-020 | rook-router | Travel router with built-in VPN | 22-terminus-board | K | Corridor of exit-node gates; T36 flap flips per hop |
+| hardware-021 | pluma-51 | Refillable stylus and fountain pen hybrid | 18-type-specimen | C | Full-bleed nib macro; glyph waterfall inked by the pen |
+| hardware-022 | brace-jack | Hydraulic bike repair stand | 20-acid-utility | F | Workshop console; barcode part labels; T39 glitch on load test |
+| hardware-023 | frost-larder | Fermentation and curing fridge | 11-kinetic-editorial | A | Headline weight ferments heavier with scroll (T17); cure-time ticker |
 | hardware-024 | tivoli-letters | LED marquee letter lights for home bars | 08-deco-marquee | H | Diagonal composition; bulb-by-bulb ignition entrance |
-| hardware-025 | veil-frame | Air quality monitor disguised as wall art | 10-riso-print | B | Type monument; ink density visualizes AQI as signature |
+| hardware-025 | veil-frame | Air quality monitor disguised as wall art | 15-archive-index | B | Gallery-index monument; T19 cursor-follow AQI previews |
 
-Language counts: 01 x3, 02 x2, 03 x2, 04 x3, 05 x3, 06 x2, 07 x3, 08 x2, 09 x3, 10 x2. No (language, archetype) pair repeats.
+Language counts: each of 01-25 exactly once. No (language, archetype) pair repeats within this type.

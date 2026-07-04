@@ -48,23 +48,23 @@ The self-referential trap, stated plainly: a portfolio page built in language X 
 | portfolio-005 | maison-arpent | High-end residential architecture atelier | 05-noir-atelier | C | Full-bleed section elevation; slow line-mask entrance (T02) |
 | portfolio-006 | wobble-club | Character animation duo | 06-toybox-pop | E | Character collage; physics drop entrance (T33) |
 | portfolio-007 | forge-and-fixture | Industrial design shop for tooling and fixtures | 07-industrial-spec | G | Milled part on pedestal; exploded view pin (T32) |
-| portfolio-008 | grand-foyer | Set and stage design atelier | 08-deco-marquee | K | Proscenium corridor; frame-draw entrance |
+| portfolio-008 | grand-foyer | Set and stage design atelier | 22-terminus-board | F | Backstage call-board console; split-flap scene changes (T36) |
 | portfolio-009 | clean-room | UI engineering consultancy | 09-porcelain-air | A | Asymmetric split; weightless role-based reveals (T10) |
 | portfolio-010 | paste-up | Street poster and mural crew | 10-riso-print | E | Pasted-layers hero; overprint shift hovers (T34) |
-| portfolio-011 | meridian-audit | Data visualization freelancer | 01-swiss-ledger | B | Type monument set from figures; counters (T05) |
-| portfolio-012 | folio-and-verse | Literary translation studio | 02-editorial-broadsheet | L | Marginalia hero; footnote hover micro |
-| portfolio-013 | packet-ghost | Security research consultancy | 03-terminal-phosphor | I | Hex-dump ledger; amber palette variant |
-| portfolio-014 | cedar-scale | Timber furniture maker | 04-terra-workshop | G | Pedestal on grain texture; joinery assembles in a pin (T12) |
-| portfolio-015 | velvet-hour | Film wedding photographer | 05-noir-atelier | J | Split horizon; darkroom-develop reveal as signature |
-| portfolio-016 | sugar-rocket | Kids brand and toy packaging studio | 06-toybox-pop | B | Chunky type monument; sticker nav badges |
-| portfolio-017 | ballast-marine | Naval architecture and refit yard | 07-industrial-spec | J | Waterline split hero; dimension-line annotations |
+| portfolio-011 | meridian-audit | Data visualization freelancer | 16-bento-console | B | Chart tiles assemble around a figure monument; sparklines draw (T11) |
+| portfolio-012 | folio-and-verse | Literary translation studio | 24-sketch-margin | D | Masthead with margin annotations; footnote doodle hover |
+| portfolio-013 | packet-ghost | Security research consultancy | 20-acid-utility | I | Barcode findings ledger; glitch-step reveals (T39) |
+| portfolio-014 | cedar-scale | Timber furniture maker | 15-archive-index | G | Piece index with cursor-follow previews (T19); pedestal hero |
+| portfolio-015 | velvet-hour | Film wedding photographer | 12-depth-field | J | Depth dolly through veiled light planes (T35) |
+| portfolio-016 | sugar-rocket | Kids brand and toy packaging studio | 21-soft-inflate | B | Inflated wordmark monument; puff press micro |
+| portfolio-017 | ballast-marine | Naval architecture and refit yard | 13-brutalist-poster | A | Raw spec-sheet poster; sticky-stack refits (T18) |
 | portfolio-018 | limelight-letters | Sign painting and gilding duo | 08-deco-marquee | B | Marquee type monument; bulb light-chase signature |
-| portfolio-019 | white-glove-type | Type foundry of one | 09-porcelain-air | L | Marginalia specimen; glyphs swap on hover |
-| portfolio-020 | gum-wall | Skate video production crew | 10-riso-print | C | Full-bleed grainy frames; custom cursor (T26) |
-| portfolio-021 | true-north-books | Independent bookkeeping practice | 01-swiss-ledger | L | Marginalia ledger notes; red stamp on submit |
-| portfolio-022 | field-recordings | Radio documentary producer | 02-editorial-broadsheet | B | Broadside type monument; waveform rule draws (T11) |
-| portfolio-023 | mortar-and-pixel | Retail interior design studio | 07-industrial-spec | F | Site-board console hero; hazard-stripe section dividers |
-| portfolio-024 | last-looks | Freelance film colorist | 05-noir-atelier | K | Corridor of graded frames; palette crossfade signature |
-| portfolio-025 | paper-crane-games | Indie tabletop game studio | 10-riso-print | L | Marginalia rulebook hero; die-roll micro on CTA |
+| portfolio-019 | white-glove-type | Type foundry of one | 18-type-specimen | L | Glyph marginalia specimen; waterfall text; axis scrub on hover (T17) |
+| portfolio-020 | gum-wall | Skate video production crew | 25-pixel-arcade | C | Pixel-step reel frames (T40); glitch titles (T39) |
+| portfolio-021 | true-north-books | Independent bookkeeping practice | 23-midcentury-annual | I | Annual report plates; ledger figures count (T05) |
+| portfolio-022 | field-recordings | Radio documentary producer | 17-scrolly-atlas | L | Pinned waveform scrubs per chapter (T12); margin chapter index |
+| portfolio-023 | mortar-and-pixel | Retail interior design studio | 14-chrome-liquid | K | Corridor of chrome storefront frames; sweep on hover (T37) |
+| portfolio-024 | last-looks | Freelance film colorist | 19-grain-cinema | J | Letterbox reveal (T38); before/after grade split horizon |
+| portfolio-025 | paper-crane-games | Indie tabletop game studio | 11-kinetic-editorial | H | Rulebook type stretches on the diagonal (T17); card-name marquee (T16) |
 
-Language counts: 01 x3, 02 x3, 03 x2, 04 x2, 05 x3, 06 x2, 07 x3, 08 x2, 09 x2, 10 x3. No (language, archetype) pair repeats.
+Language counts: each of 01-25 exactly once. No (language, archetype) pair repeats within this type.

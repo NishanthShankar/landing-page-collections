@@ -43,30 +43,30 @@ Sticky mobile buy bar spec: appears after the hero buy box exits the viewport (I
 
 | id | slug | fictional product | language | hero | mandate |
 |---|---|---|---|---|---|
-| ecommerce-001 | ember-ridge | Small-batch fermented hot sauce trio | 06-toybox-pop | B | Type monument "HOT."; T33 sticker heat-meter drop |
+| ecommerce-001 | ember-ridge | Small-batch fermented hot sauce trio | 20-acid-utility | H | Diagonal scoville ladder in acid; T39 glitch on heat flip; barcode batch tags |
 | ecommerce-002 | grove-and-stone | Single-estate olive oil, harvest-dated | 04-terra-workshop | J | Split horizon grove/bottle; T11 pour scrub |
 | ecommerce-003 | northlight-shell | Three-layer waterproof field jacket | 07-industrial-spec | C | Full-bleed storm atmosphere; dimension-line fabric callouts |
-| ecommerce-004 | tidesong-tins | Artisan tinned fish library, 6 coastal recipes | 10-riso-print | E | Cutout tin collage; T34 overprint hover on tins |
+| ecommerce-004 | tidesong-tins | Artisan tinned fish library, 6 coastal recipes | 15-archive-index | I | Recipe index rows; T19 cursor-follow tin-art previews; Klein blue rules |
 | ecommerce-005 | veilleuse | Extrait de parfum in a refillable flacon | 05-noir-atelier | C | Slow atmosphere entrance; T31 ink spread on buy |
-| ecommerce-006 | copperline | Heirloom cast iron skillet, machined smooth | 07-industrial-spec | A | T32 exploded seasoning layers in pinned section |
+| ecommerce-006 | copperline | Heirloom cast iron skillet, machined smooth | 13-brutalist-poster | A | Bebas IRON monument; raw spec list; sticky-stack seasoning steps (T18) |
 | ecommerce-007 | meridian-spf | Mineral sunscreen for daily wear, SPF 42 | 09-porcelain-air | A | Blur-in entrance; transparency table as clinical panel |
 | ecommerce-008 | penny-farthing | Mismatched-by-design sock club | 06-toybox-pop | E | Sock drawer collage; springy variant picker |
-| ecommerce-009 | quarterbound | Letterpress notebooks, sewn spines | 02-editorial-broadsheet | D | Colophon masthead hero; drop-cap product story |
-| ecommerce-010 | saltglaze | Stoneware dinner set for six | 04-terra-workshop | G | Pedestal; glaze-variant selector swaps the scene palette |
-| ecommerce-011 | lumen-task | Machined aluminum desk lamp, 3 CCT modes | 01-swiss-ledger | I | Ledger-sheet hero of lumen specs; T05 counters |
-| ecommerce-012 | drift-linen | Stonewashed flax linen bedding | 09-porcelain-air | J | Split horizon bed/sky; weightless T14 depth |
-| ecommerce-013 | good-boy-biscuits | Single-ingredient dog treats, 4 proteins | 06-toybox-pop | J | Horizon: kitchen counter/dog eye-line; tail-wag micro on CTA |
-| ecommerce-014 | vesper-amaro | Small-batch aperitivo, 24 botanicals | 05-noir-atelier | K | Corridor of arches to the bottle; botanical count ticks |
+| ecommerce-009 | quarterbound | Letterpress notebooks, sewn spines | 24-sketch-margin | D | Notebook masthead with margin doodles; marker swatch tests; wobbly rules |
+| ecommerce-010 | saltglaze | Stoneware dinner set for six | 23-midcentury-annual | G | Literal geometric plate compositions; print-trio glaze variants |
+| ecommerce-011 | lumen-task | Machined aluminum desk lamp, 3 CCT modes | 14-chrome-liquid | G | Machined pedestal; T37 chrome sweep along the arm; CCT toggle retints the scene |
+| ecommerce-012 | drift-linen | Stonewashed flax linen bedding | 21-soft-inflate | J | Puffed duvet horizon; pillow squash on hover; cloud-soft reveals |
+| ecommerce-013 | good-boy-biscuits | Single-ingredient dog treats, 4 proteins | 11-kinetic-editorial | B | Headline width wags on scroll (T17); ultramarine on bone |
+| ecommerce-014 | vesper-amaro | Small-batch aperitivo, 24 botanicals | 19-grain-cinema | K | Arch corridor pulls to the bottle; timecode-paced dissolves (T38) |
 | ecommerce-015 | keystrata | Gasket-mount mechanical keyboard kit | 03-terminal-phosphor | F | Console frame hero; typed switch-sound legend (T04) |
-| ecommerce-016 | rolltop-atelier | Waterproof bike commuter bag, 22L | 07-industrial-spec | I | Manifest hero: contents list with weights; T15 ticker |
+| ecommerce-016 | rolltop-atelier | Waterproof bike commuter bag, 22L | 22-terminus-board | I | Contents manifest flips in as split-flap rows (T36); platform arrows |
 | ecommerce-017 | second-order | Field watch with COSC-grade movement | 01-swiss-ledger | F | Spec panel as watch dial; tolerance table draws |
 | ecommerce-018 | seville-and-sons | Bitter orange marmalade, four-generation recipe | 02-editorial-broadsheet | L | Marginalia hero: recipe notes in margins |
-| ecommerce-019 | hearthwick | Beeswax candles, hand-dipped pairs | 04-terra-workshop | L | Apothecary margin notes; flame flicker as only loop |
-| ecommerce-020 | loch-and-loom | Cashmere throw, undyed highland tones | 05-noir-atelier | G | Pedestal on near-black; thread-count hairline draw |
+| ecommerce-019 | hearthwick | Beeswax candles, hand-dipped pairs | 12-depth-field | G | Candle pedestal amid flame-lit depth planes (T35); single flicker loop |
+| ecommerce-020 | loch-and-loom | Cashmere throw, undyed highland tones | 17-scrolly-atlas | A | Pinned highland map evolves fleece to throw (T12); chapter rail (T15) |
 | ecommerce-021 | palace-and-pip | Gilt-edged playing cards, deco court faces | 08-deco-marquee | K | Card corridor deals toward CTA; frame-draw entrance |
-| ecommerce-022 | marquee-glass | Etched coupe glasses, set of four | 08-deco-marquee | H | Diagonal deco shear; glass etch line-draw on scroll |
-| ecommerce-023 | still-water-labs | Electrolyte powder, no sweeteners | 09-porcelain-air | B | Type monument "SALT. POTASSIUM. NOTHING ELSE." |
-| ecommerce-024 | solder-society | Beginner electronics kit, 12 build projects | 03-terminal-phosphor | I | BOM ledger hero; components light up as list reveals |
+| ecommerce-022 | marquee-glass | Etched coupe glasses, set of four | 16-bento-console | H | Panel grid assembles the set of four; etch lines draw in amber |
+| ecommerce-023 | still-water-labs | Electrolyte powder, no sweeteners | 18-type-specimen | B | Element glyph monument; waterfall of mineral ratios; forest ink |
+| ecommerce-024 | solder-society | Beginner electronics kit, 12 build projects | 25-pixel-arcade | E | Component sprite collage lights up in steps (T40); insert-coin CTA press |
 | ecommerce-025 | pressgang-supply | Screen-printed shop tees, monthly drop | 10-riso-print | D | Zine masthead; misregistered drop number stamp |
 
-Language counts: 01 x2, 02 x2, 03 x2, 04 x3, 05 x3, 06 x3, 07 x3, 08 x2, 09 x3, 10 x2. No (language, archetype) pair repeats.
+Language counts: each of 01-25 exactly once. No (language, archetype) pair repeats within this type.

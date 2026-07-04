@@ -46,7 +46,7 @@ Living state of the repo. Read this first when resuming work. Update it before e
   - [ ] saas 0/25, hardware 0/25, service 0/25, mobile-app 0/25, ecommerce 0/25,
         education 0/25, event 0/25, prelaunch 0/25, portfolio 0/25, nonprofit 0/25
 
-## The 10 design languages (fixed identities, do not drift)
+## The 25 design languages (fixed identities, do not drift)
 
 | id | name | register | one-line identity |
 |---|---|---|---|
@@ -60,6 +60,21 @@ Living state of the repo. Read this first when resuming work. Update it before e
 | 08 | deco-marquee | dark | Art deco theatre: Limelight display, emerald + brass, symmetric frames, fan motifs |
 | 09 | porcelain-air | light | Weightless precision: pale porcelain, thin grotesk, soft layered depth, glacial accents |
 | 10 | riso-print | light | Risograph collage: Anton headlines, 2-ink overprint, misregistration, grain, cutouts |
+| 11 | kinetic-editorial | light | Motion-first type: Anybody variable axes scrub with scroll, ultramarine on bone, marquee headlines |
+| 12 | depth-field | dark | Immersive layered depth: Clash Display, abyss teal, glow cyan planes, parallax dolly camera |
+| 13 | brutalist-poster | light | Web brutalism: Bebas Neue monuments, raw link-blue and highlighter yellow, text as texture |
+| 14 | chrome-liquid | light | Y2K liquid metal: Unbounded, silver gradients, chrome sweeps, one crimson signal |
+| 15 | archive-index | light | Gallery database: Bodoni Moda + Martian Mono, Klein blue, cursor-follow previews, everything an index |
+| 16 | bento-console | dark | Modular product console: Familjen Grotesk + Fira Code, graphite panels, amber data, assembling grid |
+| 17 | scrolly-atlas | light | Scrollytelling long-read: Source Serif 4, cartographic red and blue, pinned evolving diagrams |
+| 18 | type-specimen | light | Foundry aesthetic: Instrument Serif glyph monuments, waterfall text, forest green ink accents |
+| 19 | grain-cinema | dark | Film titles: Cinzel, letterbox bars, timecode mono, silver on black, slow dissolves |
+| 20 | acid-utility | dark | Rave utilitarian: Archivo Black + DM Mono, acid chartreuse on soot, barcodes, glitch steps |
+| 21 | soft-inflate | light | Inflatable 3D softness: Baloo 2, puffy gradient surfaces, bubblegum and butter accents |
+| 22 | terminus-board | dark | Departure hall: Overpass + B612 Mono, split-flap flips, amber on board black, wayfinding arrows |
+| 23 | midcentury-annual | light | Mid-century annual report: League Spartan, mustard-teal-brick print trio, geometric plates |
+| 24 | sketch-margin | light | Designer's notebook: Shantell Sans annotations, marker highlights, wobbly rules, pen-blue links |
+| 25 | pixel-arcade | dark | 8-bit cabinet: Silkscreen display type, sprite palette, stepped motion only, insert-coin energy |
 
 ## Session log
 

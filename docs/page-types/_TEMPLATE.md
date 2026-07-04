@@ -20,4 +20,4 @@ JSON-LD type(s), title/description patterns, and any type-specific schema fields
 
 ## Roster: 25 pages
 
-A table of 25 briefs. Columns: id, slug, fictional product (one line), design language, hero archetype (A-L from 03-BUILD-GUIDE), one mandated motion or layout note. Distribution: each design language appears 2-3 times; no (language, archetype) pair repeats within this type. Briefs must be genuinely different businesses, not renames.
+A table of 25 briefs. Columns: id, slug, fictional product (one line), design language, hero archetype (A-L from 03-BUILD-GUIDE), one mandated motion or layout note. Distribution: each of the 25 design languages appears exactly once; no (language, archetype) pair repeats within this type, and across all ten types a (language, archetype) pair may appear at most 3 times (each recurrence must use a different palette variant per the distinctiveness law). Briefs must be genuinely different businesses, not renames.

@@ -48,28 +48,28 @@ Dignity rules (apply to every section):
 |---|---|---|---|---|---|
 | nonprofit-001 | open-ledger-aid | Relief fund publishing every transaction publicly | 01-swiss-ledger | I | Live transaction ledger hero; counters (T05) |
 | nonprofit-002 | riverbank-trust | Urban river cleanup trust | 04-terra-workshop | J | Waterline horizon; river clears as scroll proceeds (T11) |
-| nonprofit-003 | lantern-line | Overnight crisis text line for shift workers | 09-porcelain-air | B | Quiet type monument; slow light-pulse signature |
+| nonprofit-003 | lantern-line | Overnight crisis text line for shift workers | 12-depth-field | B | Night planes dolly softly (T35); slow lantern pulse |
 | nonprofit-004 | bright-crate | School supply kits for rural classrooms | 06-toybox-pop | E | Kit contents collage; supplies drop and settle (T33) |
-| nonprofit-005 | verse-house | Poetry residency foundation | 02-editorial-broadsheet | L | Marginalia hero; donor names set as footnotes |
+| nonprofit-005 | verse-house | Poetry residency foundation | 11-kinetic-editorial | L | Verse stretches and settles on scroll (T17); margin dedications |
 | nonprofit-006 | patchbay | Refurbished instruments for school bands | 10-riso-print | E | Gig-poster collage; overprint shift hovers (T34) |
 | nonprofit-007 | deep-field | Dark-sky preservation society | 05-noir-atelier | C | Full-bleed night gradient; constellation lines draw (T11) |
 | nonprofit-008 | safe-harbour-code | Open source maintenance fund | 03-terminal-phosphor | F | Terminal donate prompt; commit-stream marquee (T16) |
-| nonprofit-009 | granary-commons | Community grain bank and mill | 04-terra-workshop | G | Millstone pedestal; flour-grain texture recipe |
+| nonprofit-009 | granary-commons | Community grain bank and mill | 23-midcentury-annual | G | Harvest report plates; grain-flow chart wipes (T03) |
 | nonprofit-010 | stagehand | Fund for injured theatre technicians | 08-deco-marquee | K | Backstage corridor; work-light entrance |
-| nonprofit-011 | census-of-birds | Volunteer bird count network | 01-swiss-ledger | B | Tally-mark type monument; count ticks up (T05) |
-| nonprofit-012 | long-table | Neighborhood meal program | 06-toybox-pop | C | Full-bleed illustrated table; plates fill as gifts land |
-| nonprofit-013 | signal-boost | Community radio rescue campaign | 10-riso-print | B | Riso broadcast monument; frequency-band marquee (T16) |
-| nonprofit-014 | mend-collective | Repair cafe network | 06-toybox-pop | L | Marginalia repair tags; stitched underline micro (T22 variant) |
+| nonprofit-011 | census-of-birds | Volunteer bird count network | 24-sketch-margin | B | Hand-tallied monument; marker ticks count up (T05) |
+| nonprofit-012 | long-table | Neighborhood meal program | 21-soft-inflate | C | Inflated plates fill the illustrated table as gifts land (T33) |
+| nonprofit-013 | signal-boost | Community radio rescue campaign | 20-acid-utility | D | Acid schedule sheet; glitch dial steps (T39); frequency marquee (T16) |
+| nonprofit-014 | mend-collective | Repair cafe network | 13-brutalist-poster | B | REPAIR DON'T REPLACE manifesto; sticky-stack fixes (T18) |
 | nonprofit-015 | first-light-fund | Neonatal transport charity | 09-porcelain-air | K | Corridor of soft frames; steady heartbeat progress artifact (T15) |
 | nonprofit-016 | folio-forward | Prison library book drives | 02-editorial-broadsheet | D | Broadsheet appeal masthead; edition counter |
 | nonprofit-017 | high-water-watch | Flood early-warning volunteer network | 07-industrial-spec | F | River gauge console; level scrubs with scroll (T11) |
-| nonprofit-018 | seed-library | Heirloom seed lending library | 04-terra-workshop | L | Marginalia seed envelopes; germination doodles draw in |
-| nonprofit-019 | quiet-rooms | Sensory-friendly hours in public museums | 09-porcelain-air | A | Asymmetric split; soft layered depth, weightless reveals |
-| nonprofit-020 | old-growth-legal | Legal defense fund for ancient forests | 05-noir-atelier | I | Evidence ledger in gold hairlines; slow row reveals |
-| nonprofit-021 | crank-and-chain | Bike repair training for teens | 07-industrial-spec | G | Drivetrain pedestal; exploded chain pin (T32) |
-| nonprofit-022 | letterpress-legacy | Campaign to save a historic print shop | 02-editorial-broadsheet | B | Wood-type monument; press-bed slide entrance (T03) |
-| nonprofit-023 | net-positive | Fishing net recycling cooperative | 01-swiss-ledger | J | Catch-weight ledger horizon; tonnage counters (T05) |
-| nonprofit-024 | midnight-oil | Scholarships for night-school students | 08-deco-marquee | B | Marquee type monument; lamp-glow chase signature |
-| nonprofit-025 | patch-notes | Video game preservation archive | 03-terminal-phosphor | I | Savefile ledger hero; amber palette variant |
+| nonprofit-018 | seed-library | Heirloom seed lending library | 15-archive-index | L | Seed envelope index; cursor-follow previews (T19) |
+| nonprofit-019 | quiet-rooms | Sensory-friendly hours in public museums | 22-terminus-board | A | Gallery wayfinding board; split-flap quiet hours (T36) |
+| nonprofit-020 | old-growth-legal | Legal defense fund for ancient forests | 19-grain-cinema | I | Letterbox case-file reveal (T38); timecode evidence ledger |
+| nonprofit-021 | crank-and-chain | Bike repair training for teens | 14-chrome-liquid | E | Chrome drivetrain collage; sweep on hover (T37) |
+| nonprofit-022 | letterpress-legacy | Campaign to save a historic print shop | 18-type-specimen | G | Wood-type press on a pedestal; glyph waterfall; sorts counter (T05) |
+| nonprofit-023 | net-positive | Fishing net recycling cooperative | 17-scrolly-atlas | C | Pinned coastline chapters (T12); tonnage counters (T05) |
+| nonprofit-024 | midnight-oil | Scholarships for night-school students | 16-bento-console | J | Evening course panels assemble; lamp-amber counters (T05) |
+| nonprofit-025 | patch-notes | Video game preservation archive | 25-pixel-arcade | I | Sprite savefile ledger; pixel-step reveals (T40) |
 
-Language counts: 01 x3, 02 x3, 03 x2, 04 x3, 05 x2, 06 x3, 07 x2, 08 x2, 09 x3, 10 x2. No (language, archetype) pair repeats.
+Language counts: each of 01-25 exactly once. No (language, archetype) pair repeats within this type.
