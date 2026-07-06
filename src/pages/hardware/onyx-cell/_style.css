@@ -560,3 +560,10 @@ html.js .in-view [data-reveal='stamp'] { transition-timing-function: steps(2, en
   .nav-cta { display: none; }
   .vs-table { font-size: var(--scale-small); }
 }
+
+/* Mobile-first audit fix: footer titleblock stacks */
+@media (max-width: 620px) {
+  .titleblock { grid-template-columns: 1fr; }
+  .tb-cell { border-right: none; border-bottom: var(--line-weight) solid var(--color-ink-soft); }
+  .tb-cell:last-child { border-bottom: none; }
+}

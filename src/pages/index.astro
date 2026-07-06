@@ -650,6 +650,7 @@ const jsonLd = {
       </div>
     </nav>
 
+    <div class="ledger-wrap">
     <table class="ledger">
       <thead>
         <tr>
@@ -680,6 +681,7 @@ const jsonLd = {
         ))}
       </tbody>
     </table>
+    </div>
     <p class="empty mono-label" hidden>NO ENTRIES MATCH THE FILTER.</p>
   </main>
 
@@ -1777,6 +1779,12 @@ const jsonLd = {
   }
 
   /* ============ Ledger table ============ */
+  /* On phones the ledger becomes a designed horizontal rail; on desktop it is
+     a normal table so the sticky header keeps tracking the viewport. */
+  @media (max-width: 900px) {
+    .ledger-wrap { overflow-x: auto; scrollbar-width: thin; }
+    .ledger { min-width: 640px; }
+  }
   .ledger {
     width: 100%;
     border-collapse: collapse;

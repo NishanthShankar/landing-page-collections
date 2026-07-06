@@ -331,3 +331,8 @@ html.js [data-reveal].in-view { visibility: visible; }
   html.js .stack .panel { position: static; }
   .band span { font-size: 2rem; }
 }
+
+/* Mobile-first audit fix: nav wraps */
+@media (max-width: 720px) {
+  .nav-links { flex-wrap: wrap; gap: calc(var(--space-unit) * 1.5); }
+}

@@ -468,3 +468,10 @@ html.js .care-label[data-reveal] { transform: rotate(0.8deg) translateY(16px); }
   .section, .hero { padding-inline: calc(var(--space-unit) * 2.5); }
   .footer { margin-inline: calc(var(--space-unit) * 2.5); }
 }
+
+/* Mobile-first audit fix: nav wraps, barcode yields */
+@media (max-width: 720px) {
+  .nav { flex-wrap: wrap; row-gap: var(--space-unit); }
+  .nav-links { flex-wrap: wrap; gap: calc(var(--space-unit) * 1.5); }
+  .nav-barcode { display: none; }
+}

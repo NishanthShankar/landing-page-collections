@@ -460,3 +460,8 @@ html.js .buybar.is-on { transform: translateY(0); }
   .preview { transition: none; }
   html.js .buybar { transition: none; }
 }
+
+/* Mobile-first audit fix: nav wraps */
+@media (max-width: 720px) {
+  .nav-links { flex-wrap: wrap; gap: calc(var(--space-unit) * 2); justify-content: flex-end; }
+}

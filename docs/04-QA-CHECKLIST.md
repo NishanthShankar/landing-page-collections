@@ -40,7 +40,8 @@ A page is `built` only when every box below is checked honestly. A page is `revi
 - [ ] * Semantic landmarks, one `<h1>`, ordered headings, meaningful alt text everywhere.
 - [ ] * AA contrast verified for body and large text against the real rendered backgrounds (including over textures/gradients).
 - [ ] Keyboard pass: tab through the whole page; every interactive element reachable, focus visible and designed.
-- [ ] 360px, 768px, 1280px, 1920px checked. Mobile has at least one deliberate mobile-specific decision. No horizontal scrollbar anywhere (except designed rails).
+- [ ] * 360px, 390px, 768px, 1280px, 1920px checked. Mobile has at least one deliberate mobile-specific decision.
+- [ ] * Zero body-level horizontal overflow at 360px and 390px: `document.documentElement.scrollWidth - document.documentElement.clientWidth` must be 0. Common causes to check: nav link rows that do not wrap, fixed-column grids that never stack, nowrap mono/code content inside grid items missing `min-width: 0`, screen-reader-only utilities losing their specificity fight, `100vw` widths (use `100%`), decorative bleeds outside a clipping ancestor. Designed rails (`overflow-x: auto` containers) are the only sanctioned horizontal scroll.
 - [ ] Fonts self-hosted, `font-display: swap`, no CLS on load; media has explicit dimensions.
 - [ ] `_style.css` contains zero raw colors/fonts/easings (tokens only). `_content.json` contains all copy.
 

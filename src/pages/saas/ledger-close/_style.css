@@ -698,3 +698,9 @@ html.js [data-mask].in-view { clip-path: inset(-0.2em 0 -0.2em 0); }
   .stat-cell { border-left: none; }
   .footer-grid { grid-template-columns: 1fr; }
 }
+
+/* Mobile-first audit fix: flux chart fits 360px */
+@media (max-width: 560px) {
+  .flux-bars { gap: var(--space-unit); grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .flux-col { padding-inline: calc(var(--space-unit) * 0.5); min-width: 0; }
+}

@@ -77,7 +77,7 @@ Non-negotiable technical quality on every page:
 - WCAG AA contrast for body text (4.5:1) and large text (3:1). Decorative text may go lower only if the same content is accessible elsewhere.
 - Keyboard: every interactive element focusable, visible focus styles designed to match the language (never the default blue ring, never `outline: none` without replacement).
 - `prefers-reduced-motion: reduce` honored: entrances become instant, scroll effects become static, looping animation stops. This is implemented on every page, not optionally.
-- Responsive from 360px to 1920px. The mobile layout is designed, not merely stacked. At least one deliberate mobile-specific decision per page.
+- Mobile-first, responsive from 360px to 1920px. Base styles target phones; wider viewports are the enhancement. The mobile layout is designed, not merely stacked: at least one deliberate mobile-specific decision per page, and zero body-level horizontal overflow at any width (04-QA has the exact test).
 - Performance: no layout shift on font load (self-hosted fonts, `font-display: swap` plus metric fallbacks or `size-adjust`), animations on `transform` and `opacity` only, `will-change` used sparingly and removed after use.
 - Astro static output. Pages ship as prerendered HTML with zero framework JS. Per-page vanilla scripts only, and dependencies only from the allowed list in 02-MOTION.
 

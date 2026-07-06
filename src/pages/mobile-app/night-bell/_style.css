@@ -622,3 +622,7 @@ html.js .badge-dock.is-docked { transition: transform var(--dur-base) var(--ease
 @media (prefers-reduced-motion: reduce) {
   .badge-dock, html.js .badge-dock.is-docked { transition: none; }
 }
+
+/* Mobile-first audit fix */
+.panel { min-width: 0; }
+.log { overflow-x: clip; }

@@ -309,3 +309,8 @@ html.js .session-prompt.typing [data-typed] { visibility: visible; }
   .session-line { grid-template-columns: 6ch 1fr; }
   .session-time { display: none; }
 }
+
+/* Mobile-first audit fix: nowrap loglines scroll inside the pane */
+.pane { min-width: 0; }
+.pane .logline, .pane-clip { max-width: 100%; }
+.pane-clip { overflow-x: auto; }
