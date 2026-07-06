@@ -1,0 +1,33 @@
+/* SWAP POINT 2: design tokens. Language: 23-midcentury-annual (mustard dominant). */
+:root {
+  --color-bg: #F3EBDD;
+  --color-surface: #FAF5EA;
+  --color-ink: #2B2A26;
+  --color-ink-soft: #6E6A5E;
+  --color-accent: #D9A514;
+  --color-accent-ink: #2B2A26;
+  --color-line: #D8CDB6;
+
+  /* Print trio extension tokens (dominant: mustard) */
+  --color-trio-2: #1F6E6B;
+  --color-trio-3: #B5472E;
+
+  --font-display: 'League Spartan', 'Futura', sans-serif;
+  --font-body: 'Alegreya Sans', 'Gill Sans', sans-serif;
+  --font-mono: var(--font-display); /* no mono voice; figures use display */
+  --scale-hero: clamp(2.9rem, 8.5vw, 7rem);
+  --scale-h2: clamp(1.75rem, 3.4vw, 2.8rem);
+  --scale-h3: 1.25rem;
+  --scale-body: 1.0625rem;
+  --scale-small: 0.8125rem;
+
+  --space-unit: 0.5rem;
+  --radius-interactive: 2px;
+  --radius-surface: 2px;
+  --line-weight: 1px;
+
+  --ease-signature: cubic-bezier(0.33, 0, 0.2, 1);
+  --dur-fast: 150ms;
+  --dur-base: 340ms;
+  --dur-slow: 750ms;
+}

@@ -1,0 +1,155 @@
+{
+  "meta": {
+    "product_name": "Milk Tooth Pediatric Dental",
+    "product_category": "service",
+    "page_type": "service",
+    "design_language": "06-toybox-pop",
+    "title_tag": "Pediatric Dentist in Sellwood, Portland | Milk Tooth",
+    "meta_description": "Board-certified kids' dentistry in Sellwood. 4.9 from 612 parent reviews. First visits are $95, cleaning included. We answer within 2 hours."
+  },
+  "brand": {
+    "logo_text": "Milk Tooth",
+    "tagline": "Kids' dentistry, minus the dread",
+    "phone": "(503) 555-0164",
+    "phone_href": "tel:+15035550164"
+  },
+  "hero": {
+    "eyebrow": "Sellwood, Portland. Licensed since 2014.",
+    "headline_pre": "The dentist your kid",
+    "headline_block": "asks",
+    "headline_post": "to visit.",
+    "subhead": "Milk Tooth is a pediatric clinic on SE Tacoma Street. Two board-certified specialists, one prize box, zero scary smells.",
+    "cta_primary": { "label": "Book a 25-minute first visit", "href": "#book" },
+    "cta_secondary": { "label": "See what a visit looks like", "href": "#process" },
+    "risk_reducer": "First visits are $95, cleaning included. We answer within 2 hours, weekdays.",
+    "trust_atom": { "score": "4.9", "detail": "from 612 parent reviews" }
+  },
+  "sections": [
+    {
+      "id": "credentials",
+      "kind": "credentials",
+      "items": [
+        { "k": "Board-certified", "v": "2 pediatric specialists" },
+        { "k": "Oregon license", "v": "D9218" },
+        { "k": "Visits since 2014", "v": "11,438" },
+        { "k": "Members", "v": "ADA and AAPD" },
+        { "k": "Nitrous certified", "v": "for the wobbliest nerves" },
+        { "k": "Insured", "v": "and bonded" }
+      ]
+    },
+    {
+      "id": "situations",
+      "kind": "situations",
+      "title": "Sound familiar?",
+      "items": [
+        { "situation": "First tooth, first visit, no idea what to expect.", "response": "Come by age one. We count teeth, you get a plan, everyone gets a sticker." },
+        { "situation": "A front tooth met the playground.", "response": "Call us. Chips and knocks get same-day slots, every weekday." },
+        { "situation": "The wiggly tooth that will not budge.", "response": "Usually it just needs time. If not, the fix takes ten gentle minutes." },
+        { "situation": "Nervous kid. Honestly, more nervous parent.", "response": "You stay in the room the whole time. We narrate everything first." },
+        { "situation": "The school screening said something about braces.", "response": "We do the referral work-up here and only send you out if it is real." }
+      ]
+    },
+    {
+      "id": "process",
+      "kind": "process",
+      "title": "What a first visit looks like",
+      "steps": [
+        { "title": "Before you come", "duration": "10 minutes", "body": "One short form, online. Tell us the fears, the favorites, the snack of choice." },
+        { "title": "The hello", "duration": "5 minutes", "body": "We meet in the play corner, not the chair. Your kid picks the chair music." },
+        { "title": "Count and clean", "duration": "20 minutes", "body": "Teeth counted out loud, cleaned, and fluoride if you want it. You watch everything." },
+        { "title": "The debrief", "duration": "5 minutes", "body": "You get the plan in plain words. Your kid gets the prize box. Fair trade." }
+      ]
+    },
+    {
+      "id": "faces",
+      "kind": "faces",
+      "title": "The humans",
+      "people": [
+        { "name": "Dr. Maya Okafor", "role": "Pediatric dentist, co-founder", "detail": "Hums showtunes while she works. Kids request encores." },
+        { "name": "Dr. Sam Reyes", "role": "Pediatric dentist", "detail": "Keeps a drawer of dinosaur stickers he claims is for the patients." },
+        { "name": "Priya Nair", "role": "Lead hygienist", "detail": "Can spot a loose tooth from across the waiting room." }
+      ]
+    },
+    {
+      "id": "outcomes",
+      "kind": "outcomes",
+      "title": "Receipts from real parents",
+      "cases": [
+        { "summary": "A four-year-old who bit two other dentists now brings us drawings.", "metric": "3 visits", "timeframe": "to turn it around" },
+        { "summary": "Saturday playground chip, fixed before Monday school photos.", "metric": "1 visit", "timeframe": "same day" }
+      ],
+      "reviews": [
+        { "quote": "My daughter asked if we could come back before her next birthday. To the dentist.", "name": "Mira K.", "locality": "Sellwood" },
+        { "quote": "They told us the filling could wait a year. Who does that? We trust them completely.", "name": "Thomas B.", "locality": "Woodstock" },
+        { "quote": "The 2-hour callback is real. Rosie called in 40 minutes on a Tuesday.", "name": "Ana G.", "locality": "Brooklyn" }
+      ]
+    },
+    {
+      "id": "pricing",
+      "kind": "pricing_list",
+      "title": "Prices on the wall, same as in the chair",
+      "note": "Most insurance accepted. No-insurance prices below. Payment plans over $200, no interest.",
+      "rows": [
+        { "service": "First visit, exam and cleaning", "price": "$95" },
+        { "service": "Check-up and cleaning, returning", "price": "$120" },
+        { "service": "Fluoride varnish", "price": "$32" },
+        { "service": "Sealant, per tooth", "price": "$38" },
+        { "service": "White filling", "price": "$155" },
+        { "service": "Wiggly-tooth extraction", "price": "$140" },
+        { "service": "Same-day emergency exam", "price": "$75" }
+      ]
+    },
+    {
+      "id": "area",
+      "kind": "service_area",
+      "title": "Close to home",
+      "areas": ["Sellwood", "Westmoreland", "Woodstock", "Brooklyn", "Eastmoreland", "Creston-Kenilworth"],
+      "note": "On SE Tacoma Street, a block from the library. Bike racks out front, parking in back."
+    },
+    {
+      "id": "faq",
+      "kind": "faq",
+      "title": "Fair questions",
+      "items": [
+        { "q": "My kid chipped a tooth today. How fast can you see us?", "a": "Today, if you call before 3pm on a weekday. We hold two same-day slots every morning for exactly this." },
+        { "q": "Do you take our insurance?", "a": "We bill most Oregon plans directly, including OHP. Text us a photo of your card and Rosie confirms before you book." },
+        { "q": "What if my kid cries the whole time?", "a": "Then we stop, play, and try again. Some first visits are just a tour. That is a fine outcome and we do not charge for tours." },
+        { "q": "When should a first visit happen?", "a": "First tooth or first birthday, whichever comes first. Earlier is easier, for them and for you." },
+        { "q": "What if you quote one thing and find another?", "a": "We call you before doing anything beyond the quote. No surprise line items, ever." }
+      ]
+    },
+    {
+      "id": "book",
+      "kind": "form",
+      "title": "Book the first visit",
+      "subtitle": "25 minutes. $95, cleaning included.",
+      "fields": [
+        { "name": "parent", "label": "Your name", "type": "text", "required": true },
+        { "name": "phone", "label": "Phone", "type": "tel", "required": true },
+        { "name": "age", "label": "Kid's age", "type": "text", "required": true },
+        { "name": "note", "label": "What's going on?", "type": "textarea", "required": false },
+        { "name": "time", "label": "Mornings or afternoons?", "type": "text", "required": false }
+      ],
+      "submit_label": "Send it. We reply in 2 hours.",
+      "promise": "You hear from Rosie at the front desk, not a call center, within 2 hours on weekdays."
+    }
+  ],
+  "footer": {
+    "nap": {
+      "name": "Milk Tooth Pediatric Dental",
+      "street": "1523 SE Tacoma St",
+      "city": "Portland",
+      "region": "OR",
+      "zip": "97202",
+      "phone": "(503) 555-0164"
+    },
+    "hours": "Mon to Fri, 8am to 5pm",
+    "links": [
+      { "label": "Book a visit", "href": "#book" },
+      { "label": "Prices", "href": "#pricing" },
+      { "label": "The visit", "href": "#process" },
+      { "label": "Call us", "href": "tel:+15035550164" }
+    ],
+    "small_print": "Brush twice, floss tonight!"
+  }
+}

@@ -1,0 +1,234 @@
+---
+/*
+PAGE: saas-003 / oncall-relay
+PRODUCT: incident response and paging that turns an alert storm into one page for one human
+MEMORABLE: the hero is a live terminal that types a sev1, pages one phone, and gets an ack while you watch
+HERO ARCHETYPE: F (console frame), checked against catalogue.json
+MOTION: entrance=T04 typed prompt + whole-line prints; scroll=T10 stepped pane cut-ins + T16 log marquee + T05 counters; micro=button bloom + cursor blink, stepped fill sweep, link > prefix, pane border wake; signature=Phosphor wake
+*/
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource/ibm-plex-mono/400.css';
+import '@fontsource/ibm-plex-mono/500.css';
+import '@fontsource/ibm-plex-mono/600.css';
+
+const { hero, sections, marquee, footer, brand, meta } = content;
+const problem = sections.find((s) => s.id === 'problem');
+const how = sections.find((s) => s.id === 'how');
+const capabilities = sections.find((s) => s.id === 'capabilities');
+const proof = sections.find((s) => s.id === 'proof');
+const pricing = sections.find((s) => s.id === 'pricing');
+const faq = sections.find((s) => s.id === 'faq');
+const ctaFinal = sections.find((s) => s.id === 'cta_final');
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: meta.product_name,
+  applicationCategory: 'DeveloperApplication',
+  operatingSystem: 'Web',
+  description: meta.meta_description,
+  offers: [
+    { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'free tier, 5 responders' },
+    { '@type': 'Offer', price: '18', priceCurrency: 'USD', description: 'team, per responder per month, 14-day free trial' }
+  ]
+};
+---
+
+<Base title={meta.title_tag} description={meta.meta_description} jsonLd={jsonLd}>
+  <div class="crt" aria-hidden="true"></div>
+
+  <header class="nav" data-nav>
+    <p class="nav-brand"><span class="accent">{brand.logo_text}</span></p>
+    <nav class="nav-links" aria-label="primary">
+      <a href="#how">[how]</a>
+      <a href="#pricing">[pricing]</a>
+      <a href="#faq">[faq]</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="#pricing">start trial<span class="cursor" aria-hidden="true">&#9646;</span></a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-headline">
+      <p class="eyebrow">{hero.eyebrow}</p>
+      <h1 id="hero-headline" class="glow">{hero.headline}</h1>
+      <p class="subhead">{hero.subhead}</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href={hero.cta_primary.href}>{hero.cta_primary.label}<span class="cursor" aria-hidden="true">&#9646;</span></a>
+        <a class="btn btn-secondary" href={hero.cta_secondary.href}>{hero.cta_secondary.label}</a>
+      </div>
+      <p class="risk">{hero.risk_reducer}</p>
+
+      <figure class="pane hero-pane" role="img" aria-label={hero.media.alt}>
+        <figcaption class="pane-tab">./simulate.log</figcaption>
+        <div class="session" data-session data-command={hero.session.command} data-typo={hero.session.typo}>
+          <p class="session-prompt"><span class="accent">$&nbsp;</span><span data-typed>{hero.session.command}</span><span class="cursor" aria-hidden="true">&#9646;</span></p>
+          {hero.session.lines.map((l) => (
+            <p class="session-line" data-print>
+              <span class:list={['tag', l.tag === 'ACK' ? 'tag-ok' : '']}>{l.tag}</span>
+              <span class="session-text">{l.text}</span>
+              <span class="session-time">{l.time}</span>
+            </p>
+          ))}
+        </div>
+      </figure>
+      <p class="proof-atom">{hero.proof_atom}</p>
+      <span class="giant-cursor" aria-hidden="true">&#9646;</span>
+    </section>
+
+    <div class="statusbar" aria-hidden="true"><span>relay :: incident feed</span><span>sev1 grouped</span><span>ok</span></div>
+
+    <section class="problem" aria-label="the problem" data-reveal>
+      <div class="pane pane-clip">
+        <p class="pane-tab">{problem.tab}</p>
+        <div class="loglines">
+          {problem.lines.map((line) => (
+            <p class:list={['logline', line.startsWith('//') ? 'comment' : '']}>{line}</p>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="how" id="how" aria-labelledby="how-title">
+      <h2 id="how-title" class="glow" data-reveal>{how.title}</h2>
+      <div class="pane-row">
+        {how.steps.map((step, i) => (
+          <article class="pane step" data-reveal style={`--reveal-index:${i}`}>
+            <p class="pane-tab">step 0{i + 1}</p>
+            <h3>{step.title}</h3>
+            <p class="body">{step.body}</p>
+            <pre class="artifact"><code>{step.artifact}</code></pre>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <div class="statusbar" aria-hidden="true"><span>relay :: capabilities</span><span>3 panes</span><span>ok</span></div>
+
+    <section class="caps" aria-label="capabilities">
+      {capabilities.items.map((cap, i) => (
+        <article class:list={['cap', `cap-${i + 1}`]} data-reveal>
+          <div class="cap-copy">
+            <h2>{cap.title}</h2>
+            <p class="body">{cap.body}</p>
+          </div>
+          {cap.artifact_table ? (
+            <div class="pane">
+              <p class="pane-tab">diff --stat</p>
+              <table class="table">
+                <thead>
+                  <tr>{cap.artifact_table.head.map((h) => <th scope="col">{h}</th>)}</tr>
+                </thead>
+                <tbody>
+                  {cap.artifact_table.rows.map((row) => (
+                    <tr>
+                      <th scope="row">{row[0]}</th>
+                      <td>{row[1]}</td>
+                      <td class="accent">{row[2]}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          ) : (
+            <div class="pane">
+              <p class="pane-tab">{i === 1 ? 'git log' : 'inc-4471.timeline'}</p>
+              <pre class="artifact numbered"><code>{cap.artifact}</code></pre>
+            </div>
+          )}
+        </article>
+      ))}
+    </section>
+
+    <section class="proof" aria-labelledby="proof-name">
+      <figure class="pane quote-pane" data-reveal>
+        <p class="pane-tab">cat testimonial.txt</p>
+        <blockquote>
+          <p class="quote">&ldquo;{proof.quote}&rdquo;</p>
+        </blockquote>
+        <figcaption id="proof-name">
+          <span class="accent">{proof.name}</span> // {proof.role}, {proof.company}
+          <span class="metric">{proof.metric}</span>
+        </figcaption>
+      </figure>
+      <dl class="counters" data-reveal>
+        {proof.counters.map((c) => (
+          <div class="counter">
+            <dt>{c.label}</dt>
+            <dd><span class="count glow" data-count={c.value} data-decimals={c.decimals}>{c.value.toLocaleString('en-US', { minimumFractionDigits: c.decimals })}</span>{c.unit}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        {[0, 1].map(() => (
+          <p class="marquee-run">{marquee.join('   ::   ')}   ::   </p>
+        ))}
+      </div>
+    </div>
+
+    <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+      <h2 id="pricing-title" class="glow" data-reveal>{pricing.title}</h2>
+      <div class="pane-row">
+        {pricing.tiers.map((tier, i) => (
+          <article class:list={['pane', 'tier', tier.dominant ? 'tier-dominant' : '']} data-reveal style={`--reveal-index:${i}`}>
+            <p class="pane-tab">{tier.name}</p>
+            <p class="price"><span class="glow">{tier.price}</span> <span class="unit">{tier.unit}</span></p>
+            <ul>
+              {tier.features.map((f) => <li>{f}</li>)}
+            </ul>
+            <a class:list={['btn', tier.dominant ? 'btn-primary' : 'btn-secondary']} href="#">{tier.cta}{tier.dominant && <span class="cursor" aria-hidden="true">&#9646;</span>}</a>
+          </article>
+        ))}
+      </div>
+      <p class="comment pricing-note" data-reveal>{pricing.note}</p>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title" data-reveal>{faq.title}</h2>
+      <div class="faq-list">
+        {faq.items.map((item, i) => (
+          <details class="faq-item" data-reveal style={`--reveal-index:${i}`}>
+            <summary><span class="accent">?</span> {item.q}</summary>
+            <p class="body">{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <section class="final" aria-labelledby="final-title">
+      <div class="pane final-pane" data-reveal>
+        <p class="pane-tab">./next-steps</p>
+        <h2 id="final-title" class="glow">{ctaFinal.title}</h2>
+        <p class="body">{ctaFinal.body}</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href={ctaFinal.cta.href}>{ctaFinal.cta.label}<span class="cursor" aria-hidden="true">&#9646;</span></a>
+        </div>
+        <p class="risk">{ctaFinal.risk_reducer}</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-cols">
+      {footer.columns.map((col) => (
+        <div class="footer-col">
+          <p class="footer-title"># {col.title}</p>
+          <ul>
+            {col.links.map((l) => <li><a href="#">{l}</a></li>)}
+          </ul>
+        </div>
+      ))}
+    </div>
+    <p class="comment">{footer.uptime_line}</p>
+    <p class="exit">{footer.exit_line}<span class="cursor" aria-hidden="true">&#9646;</span></p>
+  </footer>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

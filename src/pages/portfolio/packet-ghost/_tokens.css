@@ -1,0 +1,32 @@
+/* 20-acid-utility tokens, transcribed from docs/design-languages/20-acid-utility.md */
+:root {
+  --color-bg: #0C0C0C;
+  --color-surface: #161616;
+  --color-ink: #F2F2EF;
+  --color-ink-soft: #8F8F88;
+  --color-accent: #C8FF00;
+  --color-accent-ink: #0C0C0C;
+  --color-line: #2B2B28;
+  --color-utility: #9EA3A8; /* extension token: care-tag borders, label text */
+  --glitch-a: #FF2E4D;      /* extension tokens: T39 RGB-split frames only */
+  --glitch-b: #35D0E0;
+
+  --font-display: 'Archivo Black', 'Arial Black', sans-serif;
+  --font-body: 'DM Mono', monospace;
+  --font-mono: 'DM Mono', monospace;
+  --scale-hero: clamp(3rem, 11vw, 9rem);
+  --scale-h2: clamp(1.6rem, 3.6vw, 2.8rem);
+  --scale-h3: 1.125rem;
+  --scale-body: 0.9375rem;
+  --scale-small: 0.75rem;
+
+  --space-unit: 0.5rem;
+  --radius-interactive: 0;
+  --radius-surface: 0;
+  --line-weight: 1px;
+
+  --ease-signature: steps(3, end);
+  --dur-fast: 120ms;
+  --dur-base: 240ms;
+  --dur-slow: 700ms;
+}

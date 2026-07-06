@@ -1,0 +1,44 @@
+/* 25-pixel-arcade tokens, transcribed exactly from docs/design-languages/25-pixel-arcade.md.
+   Base palette (Player One). The Player Two variant is applied by the konami easter egg
+   via html.player-two overrides below. */
+:root {
+  --color-bg: #0a1220;
+  --color-surface: #111b2e;
+  --color-ink: #edf2f7;
+  --color-ink-soft: #93a1b5;
+  --color-accent: #35d0e0;
+  --color-accent-ink: #0a1220;
+  --color-line: #22314a;
+
+  /* Sprite extension tokens: sprites, badges, HUD only. Never CTAs. */
+  --color-sprite-red: #ff3b3b;
+  --color-sprite-yellow: #ffd23f;
+  --color-accent-edge: #1a7e8a; /* darkened accent for the button's hard edge */
+
+  --font-display: 'Silkscreen', monospace;
+  --font-body: 'IBM Plex Sans', 'Helvetica Neue', sans-serif;
+  --font-mono: 'Silkscreen', monospace;
+  --scale-hero: clamp(2.2rem, 6.5vw, 4.8rem);
+  --scale-h2: clamp(1.4rem, 2.8vw, 2.2rem);
+  --scale-h3: 1.125rem;
+  --scale-body: 1.0625rem;
+  --scale-small: 0.75rem;
+
+  --space-unit: 0.5rem;
+  --radius-interactive: 0;
+  --radius-surface: 0;
+  --line-weight: 2px;
+
+  --ease-signature: steps(4, end);
+  --dur-fast: 160ms;
+  --dur-base: 320ms;
+  --dur-slow: 640ms;
+}
+
+/* Player Two variant (konami swap). */
+html.player-two {
+  --color-accent: #7ce86a;
+  --color-accent-ink: #0a1220;
+  --color-accent-edge: #3f8a34;
+  --color-sprite-red: #ff5ca8;
+}

@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "product_name": "Ferro Press",
+    "product_category": "hardware",
+    "page_type": "hardware",
+    "design_language": "14-chrome-liquid",
+    "title_tag": "Ferro Press: 9 bar from a spring, not a pump | $1,180",
+    "meta_description": "A manual lever espresso machine machined from 6061 aluminum. The spring profile declines 9 to 6 bar, with zero pump noise. Run 03 of 400, ships October 2026."
+  },
+  "brand": {
+    "logo_text": "FERRO",
+    "tagline": "Machines for slow mornings."
+  },
+  "nav": {
+    "anchors": [
+      { "label": "The claim", "href": "#claim" },
+      { "label": "Details", "href": "#details" },
+      { "label": "Specs", "href": "#specs" },
+      { "label": "Questions", "href": "#faq" }
+    ],
+    "cta": { "label": "Reserve, $1,180", "href": "#reserve" }
+  },
+  "hero": {
+    "eyebrow": "RUN 03 / 400 UNITS / MACHINED IN PORTLAND",
+    "headline_solid": "Nine bar,",
+    "headline_chrome": "from a spring.",
+    "subhead": "A 14 kg spring delivers the declining 9 to 6 bar profile that pumps flatten. One lever, no motor, nothing to hear except the cup.",
+    "price": "$1,180",
+    "ship_line": "Ships October 2026. Run of 400.",
+    "cta_primary": { "label": "Reserve unit 214 of 400", "href": "#reserve" },
+    "cta_secondary": { "label": "See full specs", "href": "#specs" },
+    "risk_reducers": "Fully refundable until it ships. 5-year warranty on the group.",
+    "pedestal_caption": "FERRO PRESS / SIDE ELEVATION / 1:4"
+  },
+  "sections": [
+    {
+      "id": "claim",
+      "kind": "claim_proof",
+      "eyebrow": "THE CLAIM",
+      "title": "Declining pressure is the whole trick.",
+      "body": "Espresso wants 9 bar at the start of the shot and less at the end, as the puck erodes. A vibratory pump holds a flat line. The Ferro spring starts at 9.1 and glides to 6.0 over 28 seconds, which is why lever shots taste rounder with the same beans. We plotted ours against a $2,400 pump machine.",
+      "plot_caption": "PRESSURE OVER SHOT TIME / FERRO SPRING VS FLAT PUMP",
+      "legend_a": "FERRO SPRING",
+      "legend_b": "FLAT 9-BAR PUMP"
+    },
+    {
+      "id": "details",
+      "kind": "gallery",
+      "eyebrow": "DETAILS",
+      "title": "Four places we did not save money.",
+      "crops": [
+        { "key": "group", "caption": "58 mm group, machined from one billet, 1,200-shot seal rating" },
+        { "key": "pivot", "caption": "Lever pivot on twin sealed bearings, 4.2:1 mechanical advantage" },
+        { "key": "glass", "caption": "Borosilicate sight glass, 350 ml brass boiler behind it" },
+        { "key": "tray", "caption": "Drip tray seam gapped at 0.4 mm, magnets instead of clips" }
+      ]
+    },
+    {
+      "id": "inside",
+      "kind": "exploded",
+      "eyebrow": "INSIDE",
+      "title": "Fourteen moving parts. A pump machine has sixty.",
+      "note": "Scroll to open the machine.",
+      "layers": [
+        { "label": "Lever and knob", "note": "6061 aluminum, walnut ball" },
+        { "label": "Coil spring", "note": "14 kg preload, shot-peened" },
+        { "label": "Piston and shaft", "note": "304 stainless, twin seals" },
+        { "label": "Group and portafilter", "note": "58 mm, single billet" },
+        { "label": "Boiler and sight glass", "note": "350 ml brass, borosilicate" },
+        { "label": "Frame and plinth", "note": "8.6 kg total, rubber feet" }
+      ]
+    },
+    {
+      "id": "specs",
+      "kind": "spec_table",
+      "eyebrow": "SPECIFICATIONS",
+      "title": "The honest numbers.",
+      "groups": [
+        {
+          "group": "DIMENSIONS",
+          "rows": [
+            { "k": "Height, lever down", "v": "312 mm" },
+            { "k": "Height, lever up", "v": "588 mm" },
+            { "k": "Footprint", "v": "214 x 338 mm" },
+            { "k": "Weight", "v": "8.6 kg" }
+          ]
+        },
+        {
+          "group": "PRESSURE",
+          "rows": [
+            { "k": "Spring preload", "v": "14 kg, 9.1 bar peak" },
+            { "k": "Profile", "v": "9.1 to 6.0 bar, declining" },
+            { "k": "Group diameter", "v": "58 mm" },
+            { "k": "Shot volume", "v": "up to 42 ml" }
+          ]
+        },
+        {
+          "group": "MATERIALS",
+          "rows": [
+            { "k": "Frame and lever", "v": "6061 aluminum, machined" },
+            { "k": "Boiler", "v": "Brass, 350 ml, 1,400 W" },
+            { "k": "Piston", "v": "304 stainless steel" },
+            { "k": "Seals", "v": "Food-grade EPDM, user-replaceable" }
+          ]
+        },
+        {
+          "group": "CERTIFICATION",
+          "rows": [
+            { "k": "Electrical", "v": "UL 197, CE" },
+            { "k": "Food contact", "v": "FDA 21 CFR, LFGB" },
+            { "k": "Warranty", "v": "5 years group, 2 years boiler" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "kind": "in_the_box",
+      "eyebrow": "IN THE BOX",
+      "title": "Everything, counted.",
+      "items": [
+        { "qty": "1x", "item": "Ferro Press, assembled and pressure-tested" },
+        { "qty": "1x", "item": "58 mm portafilter, double spout" },
+        { "qty": "1x", "item": "58 mm machined tamper, 480 g" },
+        { "qty": "2x", "item": "Group seal, EPDM" },
+        { "qty": "1x", "item": "Dose cup and blind basket" },
+        { "qty": "1x", "item": "Hex key set, 3 sizes" }
+      ]
+    },
+    {
+      "id": "versus",
+      "kind": "versus",
+      "eyebrow": "VERSUS",
+      "title": "Against the pump machine on your counter.",
+      "col_a": "FERRO PRESS",
+      "col_b": "TYPICAL 9-BAR PUMP",
+      "rows": [
+        { "k": "Pressure profile", "a": "9.1 to 6.0 bar, declining", "b": "Flat 9 bar" },
+        { "k": "Moving parts", "a": "14", "b": "60 or more" },
+        { "k": "Noise at pull", "a": "0 dB added", "b": "58 dB pump whine" },
+        { "k": "Service", "a": "Seals at home, $9, 4 minutes", "b": "Bench service" },
+        { "k": "Warm-up", "a": "14 minutes", "b": "22 to 30 minutes" }
+      ]
+    },
+    {
+      "id": "proof",
+      "kind": "proof",
+      "eyebrow": "PROOF",
+      "press_quote": "The first lever machine we have tested that treats the spring as an instrument instead of a compromise.",
+      "press_source": "Lever & Steam Quarterly, issue 41",
+      "quotes": [
+        {
+          "quote": "Shot four-thousand-something and the seals have not moved. The spring does what my wrist never could.",
+          "name": "Dana Reyes",
+          "role": "Head roaster",
+          "company": "Meridian Coffee Works"
+        },
+        {
+          "quote": "It replaced a machine three times its price. My kitchen is silent at 6 a.m. and the god shots are weekly now.",
+          "name": "Elliot Marsh",
+          "role": "Run 01 owner",
+          "company": "unit 067"
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "kind": "faq",
+      "eyebrow": "QUESTIONS",
+      "items": [
+        {
+          "q": "When exactly does run 03 ship?",
+          "a": "Machining starts August 2026, pressure testing in September, and units leave Portland in October in reservation order. You get the test sheet for your serial number in the box."
+        },
+        {
+          "q": "What does maintenance actually involve?",
+          "a": "Backflush weekly with the blind basket, swap the group seals every 1,200 shots or so. Seals are $9, need one hex key, and take about 4 minutes. There is no pump to fail."
+        },
+        {
+          "q": "Which voltage do you support?",
+          "a": "Two boiler builds: 120 V and 230 V, chosen at reservation. The heating element is the only electrical part in the machine."
+        },
+        {
+          "q": "How do warranty claims work?",
+          "a": "Email a photo and your serial number. Parts ship free both ways for 5 years on the group and 2 on the boiler. If a repair needs the bench, we cover freight inside the US and EU."
+        },
+        {
+          "q": "Can I cancel my reservation?",
+          "a": "Yes, any time before your unit ships, for a full refund to the original payment method. After shipping, the 45-day return window applies."
+        }
+      ]
+    },
+    {
+      "id": "reserve",
+      "kind": "cta_final",
+      "eyebrow": "RESERVE",
+      "title": "Run 03 closes at unit 400.",
+      "body": "Reserve now, pay $1,180 today, and cancel for a full refund any time before your machine ships in October.",
+      "cta_primary": { "label": "Reserve unit 214 of 400", "href": "#" },
+      "risk_reducers": "Fully refundable until it ships. 45-day returns. 5-year group warranty."
+    }
+  ],
+  "footer": {
+    "links": [
+      { "label": "The claim", "href": "#claim" },
+      { "label": "Specifications", "href": "#specs" },
+      { "label": "Warranty", "href": "#faq" },
+      { "label": "Contact", "href": "#" }
+    ],
+    "colophon": "FERRO MACHINE CO. / PORTLAND, OREGON / RUN 03 / 2026"
+  }
+}

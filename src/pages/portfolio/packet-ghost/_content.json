@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "product_name": "Packet Ghost",
+    "product_category": "portfolio",
+    "page_type": "portfolio",
+    "design_language": "20-acid-utility",
+    "title_tag": "Packet Ghost | security research, disclosed",
+    "meta_description": "Berlin security research consultancy. 41 CVEs, 214,000 exposed records sealed before disclosure. Firmware, protocols, red team. Two engagements open."
+  },
+  "brand": {
+    "logo_text": "PACKET GHOST",
+    "tagline": "Security research consultancy, Berlin"
+  },
+  "hero": {
+    "eyebrow": "SECURITY RESEARCH / BERLIN / EST. 2021",
+    "headline": "WE FIND IT BEFORE IT FINDS YOU",
+    "subhead": "Three researchers. Firmware, protocols, and the parts of your stack nobody has read since the founding engineer left. Every finding lands in a ledger like this one.",
+    "cta_primary": { "label": "SEND THE BRIEF 001", "href": "#contact" },
+    "cta_secondary": { "label": "SEE THE WORK", "href": "#work" },
+    "media": { "kind": "illustration", "src": "inline", "alt": "Ledger of disclosed findings" }
+  },
+  "ledger": {
+    "label": "FINDINGS LEDGER / PUBLIC DISCLOSURES / EXCERPT 6 OF 127",
+    "rows": [
+      { "id": "PG-2026-004", "target": "EV CHARGE CONTROLLER", "class": "AUTH BYPASS", "sev": "CRIT", "status": "PATCHED" },
+      { "id": "PG-2025-031", "target": "ACCESS CONTROL READER", "class": "RFID CLONE", "sev": "HIGH", "status": "RECALLED" },
+      { "id": "PG-2025-019", "target": "LOGISTICS API", "class": "IDOR AT SCALE", "sev": "CRIT", "status": "SEALED" },
+      { "id": "PG-2025-007", "target": "HARDWARE WALLET", "class": "FAULT INJECTION", "sev": "HIGH", "status": "PATCHED" },
+      { "id": "PG-2024-042", "target": "SAT TELEMETRY STACK", "class": "REPLAY", "sev": "CRIT", "status": "REBUILT" },
+      { "id": "PG-2024-011", "target": "SMART METER MESH", "class": "KEY REUSE", "sev": "MED", "status": "DISCLOSED" }
+    ]
+  },
+  "sections": [
+    {
+      "id": "work",
+      "kind": "work",
+      "batch": "BATCH 20-01 / SELECTED WORK",
+      "projects": [
+        {
+          "name": "COLD SOLDER",
+          "client": "Hardware wallet vendor",
+          "role": "Firmware teardown, fault injection",
+          "outcome": "3 CVEs. Patched in firmware 2.1.4, eleven days after our report.",
+          "code": "CUT 001 / 6 WKS"
+        },
+        {
+          "name": "GHOST FLEET",
+          "client": "Freight logistics platform",
+          "role": "API and infrastructure research",
+          "outcome": "214,000 exposed shipment records sealed before public disclosure.",
+          "code": "CUT 002 / 4 WKS"
+        },
+        {
+          "name": "PAPER BADGE",
+          "client": "Access control manufacturer",
+          "role": "RFID protocol reversing",
+          "outcome": "Two reader models recalled. CVE-2025-30112 credited.",
+          "code": "CUT 003 / 5 WKS"
+        },
+        {
+          "name": "LOW ORBIT",
+          "client": "Satellite comms startup",
+          "role": "Full red team, telemetry focus",
+          "outcome": "Board mandated a rebuild of the telemetry stack. We retested it free.",
+          "code": "CUT 004 / 9 WKS"
+        }
+      ]
+    },
+    {
+      "id": "capabilities",
+      "kind": "capabilities",
+      "batch": "BATCH 20-02 / CARE INSTRUCTIONS",
+      "items": [
+        { "label": "FIRMWARE TEARDOWN", "clause": "jtag, swd, fault injection, mask rom archaeology" },
+        { "label": "PROTOCOL REVERSING", "clause": "rf, can, proprietary serial, things with no datasheet" },
+        { "label": "RED TEAM OPS", "clause": "objective-based, no theatre, evidence over adrenaline" },
+        { "label": "CLOUD + API ASSESSMENT", "clause": "authz mapping at scale, the idor census" },
+        { "label": "DISCLOSURE HANDLING", "clause": "coordinated, 90 day default, we write the cve text" },
+        { "label": "EXPERT WITNESS", "clause": "plain-language findings that survive cross-examination" }
+      ]
+    },
+    {
+      "id": "ethos",
+      "kind": "ethos",
+      "batch": "BATCH 20-03 / FIBER CONTENT",
+      "headline": "PUBLISH OR IT DIDN'T HAPPEN",
+      "paragraphs": [
+        "We publish our research. Vendors get 90 days and our full cooperation; after that the write-up ships. Clients get the same rigor with the names redacted. If a consultancy's findings never surface anywhere, ask what they actually found.",
+        "We do not sell monitoring, appliances, or retainers dressed as insurance. We sell a few weeks of three people reading your systems more carefully than anyone ever has, and a report you can hand to an engineer without translation.",
+        "We take work we can be good at. If your problem is phishing awareness posters, we will happily name three shops that want the job."
+      ]
+    },
+    {
+      "id": "clients",
+      "kind": "clients",
+      "style": "index",
+      "batch": "BATCH 20-04 / WORN BY",
+      "names": [
+        { "name": "CRYPTO CUSTODY EXCHANGE", "year": "2026", "scope": "FULL-STACK ASSESSMENT" },
+        { "name": "EU ENERGY UTILITY", "year": "2025", "scope": "METER MESH RESEARCH" },
+        { "name": "TIER-1 AUTO SUPPLIER", "year": "2025", "scope": "ECU FIRMWARE" },
+        { "name": "FREIGHT PLATFORM", "year": "2025", "scope": "API RED TEAM" },
+        { "name": "DEFENSE PRIME (NDA)", "year": "2024", "scope": "RF PROTOCOLS" },
+        { "name": "ACCESS CONTROL OEM", "year": "2024", "scope": "READER RECALL" }
+      ]
+    },
+    {
+      "id": "process",
+      "kind": "process",
+      "batch": "BATCH 20-05 / WASH CYCLE",
+      "steps": [
+        { "title": "SCOPE", "duration": "1 WK", "body": "One call, one document. We tell you what we would attack and what it costs. No discovery theatre." },
+        { "title": "RESEARCH", "duration": "2-8 WKS", "body": "Heads down. You get a finding the day we confirm it, not at the end. Criticals within 24 hours." },
+        { "title": "REPORT", "duration": "1 WK", "body": "The ledger, the proof, the fix. Plus a working session with your engineers, recorded." },
+        { "title": "RETEST", "duration": "INCL. 30 DAYS", "body": "We verify your fixes at no charge within thirty days. Findings stay open until they fail to reproduce." }
+      ],
+      "models": [
+        { "kind": "ASSESSMENT SPRINT", "terms": "fixed scope, fixed price" },
+        { "kind": "QUARTERLY RETAINER", "terms": "research days, banked" },
+        { "kind": "DAY RATE", "terms": "2,400 EUR, two-day minimum" }
+      ],
+      "pricing_line": "ASSESSMENTS FROM 24,000 EUR / SCOPE CALL FREE"
+    },
+    {
+      "id": "team",
+      "kind": "team",
+      "batch": "BATCH 20-06 / THREE GHOSTS",
+      "members": [
+        { "identity": "V.O.", "line": "founder / ex national CERT / 23 CVEs / soldering iron always warm" },
+        { "identity": "R.K.", "line": "partner / protocols and rf / wrote the badge paper / 11 CVEs" },
+        { "identity": "T.M.", "line": "partner / cloud and api / broke 3 exchanges legally / 7 CVEs" }
+      ]
+    },
+    {
+      "id": "contact",
+      "kind": "contact",
+      "batch": "BATCH 20-07 / ENTER",
+      "headline": "SEND THE BRIEF. ROUGH IS FINE.",
+      "email_display": "BRIEF@PACKETGHOST.IO",
+      "risk_reducer": "REPLIES WITHIN 2 WORKING DAYS / TWO ENGAGEMENTS OPEN FOR AUTUMN / NDA FIRST IF YOU PREFER"
+    }
+  ],
+  "stats": [
+    { "value": 41, "label": "CVES CREDITED" },
+    { "value": 127, "label": "FINDINGS DISCLOSED" },
+    { "value": 9, "label": "MEDIAN WKS TO PATCH" }
+  ],
+  "marquee_a": "PG-2026-004 / PG-2025-031 / PG-2025-019 / PG-2025-007 / PG-2024-042 / PG-2024-011 / 41 CVES /",
+  "marquee_b": "FIRMWARE / PROTOCOLS / RED TEAM / DISCLOSURE / 52.52 N 13.40 E / BERLIN /",
+  "tape": "WE FIND IT BEFORE IT FINDS YOU / 41 CVES / RETEST INCLUDED /",
+  "footer": {
+    "fiber": [
+      { "label": "RESEARCH", "pct": 61 },
+      { "label": "REPORTING", "pct": 22 },
+      { "label": "DISCLOSURE", "pct": 12 },
+      { "label": "COFFEE", "pct": 5 }
+    ],
+    "coords": "52.5200 N 13.4050 E / KREUZBERG / DOOR CODE CHANGES WEEKLY",
+    "legal": "Packet Ghost GmbH. Registered Berlin HRB 224871. All research published under coordinated disclosure."
+  }
+}

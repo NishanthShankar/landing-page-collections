@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "product_name": "oncall-relay",
+    "product_category": "saas",
+    "page_type": "saas",
+    "design_language": "03-terminal-phosphor",
+    "title_tag": "oncall-relay: the right phone rings in 3.8 seconds",
+    "meta_description": "oncall-relay turns your alert firehose into one page for one human. escalation policies live in git. 14-day trial, no card, 5 responders free forever."
+  },
+  "brand": {
+    "logo_text": "operator@relay:~$",
+    "tagline": "incident response and paging for platform teams"
+  },
+  "hero": {
+    "eyebrow": "// incident response for platform teams    v2.4.1",
+    "headline": "when prod breaks, the right phone rings.",
+    "subhead": "oncall-relay turns your alert firehose into one page, for one human, in a median 3.8 seconds. escalation policies live in git next to the services they guard.",
+    "cta_primary": { "label": "$ start trial --free", "href": "#pricing" },
+    "cta_secondary": { "label": "watch a 4-minute teardown", "href": "#how" },
+    "risk_reducer": "# 14 days, no card. 5 responders free forever.",
+    "proof_atom": "99.985% page delivery across 1,142 platform teams",
+    "media": { "kind": "illustration", "alt": "a terminal session simulating a sev1 incident being paged and acknowledged" },
+    "session": {
+      "command": "relay simulate --sev1",
+      "typo": "relay simulate --sevv",
+      "lines": [
+        { "tag": "ALERT", "text": "checkout-api p99 4.2s, slo is 800ms", "time": "0.0s" },
+        { "tag": "ROUTE", "text": "policy payments.yml, primary maya.o", "time": "0.4s" },
+        { "tag": "PAGE", "text": "maya.o push+sms, others stay asleep", "time": "3.8s" },
+        { "tag": "ACK", "text": "maya.o replied \"on it\"", "time": "47s" }
+      ]
+    }
+  },
+  "sections": [
+    {
+      "id": "problem",
+      "kind": "problem",
+      "tab": "cat 03:12am.log",
+      "lines": [
+        "03:12:07  disk-pressure fires. so do 41 of its friends.",
+        "03:12:31  slack channel gets an @here. four phones light up.",
+        "03:14:02  two responders collide on the same runbook.",
+        "03:23:44  the one person who owns the service is still asleep.",
+        "// you have been paged at 3am for less."
+      ]
+    },
+    {
+      "id": "how",
+      "kind": "how_it_works",
+      "title": "three commands between chaos and one calm page",
+      "steps": [
+        {
+          "title": "pipe everything in",
+          "body": "prometheus, grafana, cloudwatch, or a bare webhook. relay ingests every alert shape you already emit, no reformatting.",
+          "artifact": "$ relay ingest add prometheus\n  ok  listening on /hooks/prom-7f2\n  ok  42 rules mapped in 1.9s"
+        },
+        {
+          "title": "declare who wakes",
+          "body": "escalation is a yaml file in your repo. review it in a pull request like everything else you trust.",
+          "artifact": "# payments.yml\nservice: checkout-api\nprimary: maya.o\nescalate:\n  after: 5m\n  to: platform-secondary\nquiet_hours: respect"
+        },
+        {
+          "title": "page one human",
+          "body": "relay dedupes the storm into one incident and pages exactly one responder. everyone else finds out at standup.",
+          "artifact": "$ relay status inc-4471\n  sev1  checkout-api\n  paged  maya.o  3.8s\n  acked  47s\n  storm  41 alerts, 1 page"
+        }
+      ]
+    },
+    {
+      "id": "capabilities",
+      "kind": "capability",
+      "items": [
+        {
+          "title": "the storm becomes a sentence",
+          "body": "grouping rules collapse cascades into a single incident with a cause chain. last quarter our median customer squeezed 1,847 raw alerts into 12 pages.",
+          "artifact_table": {
+            "head": ["", "before relay", "with relay"],
+            "rows": [
+              ["alerts / week", "1,847", "1,847"],
+              ["pages / week", "312", "12"],
+              ["humans woken", "4 per page", "1 per page"],
+              ["median ack", "11m 20s", "90s"]
+            ]
+          }
+        },
+        {
+          "title": "escalation you can code-review",
+          "body": "policies version with your services. a bad on-call change gets caught in review, not at 3am. rollback is git revert.",
+          "artifact": "$ git log --oneline relay/\n  9f2c1aa fix: respect maya pto\n  4d0e77b feat: add secondary ring\n  1a9b3c0 chore: quiet hours 23:00"
+        },
+        {
+          "title": "a timeline you can hand to the postmortem",
+          "body": "every page, ack, escalation, and silence is timestamped and exportable. the incident writes its own first draft.",
+          "artifact": "00:00.0  alert received\n00:03.8  paged maya.o\n00:47.2  acked\n04:12.9  mitigated, error rate 0.02%\n11:30.4  resolved, notes attached"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "kind": "proof",
+      "quote": "we went from an 11-minute scramble across four phones to a 90-second ack on one. the pages that used to wake the whole team now wake the person who owns the fix.",
+      "name": "maya okafor",
+      "role": "platform lead",
+      "company": "torchline energy",
+      "metric": "mtta 11m 20s to 90s in the first month",
+      "counters": [
+        { "value": 3.8, "decimals": 1, "unit": "s", "label": "median alert-to-page" },
+        { "value": 99.985, "decimals": 3, "unit": "%", "label": "page delivery" },
+        { "value": 1142, "decimals": 0, "unit": "", "label": "platform teams" }
+      ]
+    },
+    {
+      "id": "pricing",
+      "kind": "pricing",
+      "title": "pricing prints on one screen",
+      "tiers": [
+        {
+          "name": "free",
+          "price": "$0",
+          "unit": "forever",
+          "features": ["5 responders", "2 escalation policies", "push + email paging", "7-day timeline history"],
+          "dominant": false,
+          "cta": "$ create account"
+        },
+        {
+          "name": "team",
+          "price": "$18",
+          "unit": "per responder / month",
+          "features": ["unlimited policies in git", "sms + voice fallback", "alert storm grouping", "postmortem export", "slack + teams sync"],
+          "dominant": true,
+          "cta": "$ start trial --free"
+        },
+        {
+          "name": "fleet",
+          "price": "$29",
+          "unit": "per responder / month",
+          "features": ["everything in team", "sso + scim", "audit log export", "99.99% delivery sla", "dedicated ingest region"],
+          "dominant": false,
+          "cta": "$ start trial --fleet"
+        }
+      ],
+      "note": "# annual pays 10 months. cancel with one command, export everything."
+    },
+    {
+      "id": "faq",
+      "kind": "faq",
+      "title": "faq.txt",
+      "items": [
+        {
+          "q": "can we import from pagerduty or opsgenie?",
+          "a": "yes. relay import reads your schedules, escalation policies, and users, and writes them as yaml you can review before anything goes live. most teams migrate in under an hour."
+        },
+        {
+          "q": "what happens if push fails at 3am?",
+          "a": "delivery falls through push, then sms, then a voice call that reads the incident aloud. the fallback chain is part of the policy file, so you decide the order and the timing."
+        },
+        {
+          "q": "does relay respect time zones and pto?",
+          "a": "schedules are timezone-aware and read a simple pto file. if the primary is off, the ring rotates before the page fires, not after."
+        },
+        {
+          "q": "who counts as a responder?",
+          "a": "anyone who can be paged. viewers, stakeholders, and the status page are free and unlimited."
+        },
+        {
+          "q": "can we self-host the ingest path?",
+          "a": "fleet plans can run the ingest agent inside your vpc so alert payloads never leave your network. paging still rides our delivery mesh for the sla."
+        }
+      ]
+    },
+    {
+      "id": "cta_final",
+      "kind": "cta_final",
+      "title": "your next sev1 is already scheduled. it just did not tell you.",
+      "body": "set up relay in 12 minutes. the next page finds the right person, and only the right person.",
+      "cta": { "label": "$ start trial --free", "href": "#pricing" },
+      "risk_reducer": "# 14 days, no card. keep the free tier forever."
+    }
+  ],
+  "marquee": [
+    "03:12:44 inc-4471 sev1 checkout-api paged maya.o 3.8s",
+    "04:02:19 inc-4472 sev3 batch-worker grouped, 17 alerts, 0 pages",
+    "09:15:02 policy payments.yml updated via pr #212",
+    "11:48:56 inc-4473 sev2 search-index paged theo.k 4.1s acked 62s",
+    "13:37:00 uptime check ok 99.985% rolling 90d",
+    "17:22:31 pto file updated, ring rotated to secondary",
+    "21:09:47 inc-4474 sev4 auto-resolved, no humans woken"
+  ],
+  "footer": {
+    "columns": [
+      { "title": "product", "links": ["docs", "changelog", "status", "pricing"] },
+      { "title": "compare", "links": ["vs pagerduty", "vs opsgenie", "vs a slack channel"] },
+      { "title": "company", "links": ["about", "security", "careers", "contact"] }
+    ],
+    "uptime_line": "uptime 99.985% / 340 days since last delivery incident",
+    "exit_line": "exit 0"
+  }
+}

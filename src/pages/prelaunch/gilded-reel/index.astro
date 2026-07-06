@@ -1,0 +1,148 @@
+---
+/*
+PAGE: prelaunch-025 / gilded-reel
+PRODUCT: The Gilded Reel, a restored 1938 single-screen cinema in Whitstable reopening March 14, 2027; one email capture
+MEMORABLE: the page opens as a film: letterbox bars part over a corridor of silver frames while a reel timecode runs
+HERO ARCHETYPE: K (corridor; nested frames pulling into the capture form; 19+K+Cinzel unused in catalogue)
+MOTION: entrance=T38 letterbox reveal + title-card line dissolves; scroll=T11 scroll timecode in nav, scene dissolves on section entry; micro=button/link dissolves, slate numbers typing in steps, input underline to amber; signature=End-slate stamp on submit (SCENE SAVED); grid violation=the auditorium figure walks off its frame's bottom edge
+*/
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource/cinzel/400.css';
+import '@fontsource/cinzel/700.css';
+import '@fontsource/epilogue/300.css';
+import '@fontsource/epilogue/400.css';
+import '@fontsource/azeret-mono/400.css';
+
+const { meta, brand, hero, sections, footer } = content;
+const intrigue = sections.find((s) => s.id === 'intrigue');
+const proof = sections.find((s) => s.id === 'proof');
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: meta.title_tag,
+    description: meta.meta_description,
+    potentialAction: {
+      '@type': 'RegisterAction',
+      name: hero.capture.cta_label,
+      target: '#capture',
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Event',
+    name: 'The Gilded Reel reopening night',
+    startDate: '2027-03-14',
+    eventStatus: 'https://schema.org/EventScheduled',
+    location: {
+      '@type': 'Place',
+      name: 'The Gilded Reel',
+      address: { '@type': 'PostalAddress', streetAddress: 'Harbour Street', addressLocality: 'Whitstable', addressCountry: 'GB' },
+    },
+  },
+];
+---
+
+<Base title={meta.title_tag} description={meta.meta_description} jsonLd={jsonLd}>
+  <div class="reel" data-reel>
+    <header class="nav">
+      <p class="wordmark">{brand.logo_text}</p>
+      <p class="timecode" data-timecode aria-hidden="true">00:00:00:00</p>
+    </header>
+
+    <!-- letterbox bars (T38): part on load -->
+    <div class="bar bar-top" aria-hidden="true"></div>
+    <div class="bar bar-bottom" aria-hidden="true"></div>
+
+    <main>
+      <!-- SCENE 01: hero + capture inside a corridor of frames (K) -->
+      <section class="frame scene scene-hero" data-scene>
+        <div class="frame-inner">
+          <div class="corridor" aria-hidden="true">
+            <span class="corridor-frame cf-1"></span>
+            <span class="corridor-frame cf-2"></span>
+            <span class="corridor-frame cf-3"></span>
+            <span class="corridor-frame cf-4"></span>
+          </div>
+          <div class="hero-card">
+            <p class="slate" data-slate><span class="slate-scene">{hero.eyebrow.split(' / ')[0]}</span> / {hero.eyebrow.split(' / ')[1]}<span class="slate-window">{hero.launch_window}</span></p>
+            <h1>
+              {hero.headline_lines.map((line) => <span class="title-line">{line}</span>)}
+            </h1>
+            <p class="subhead">{hero.subhead}</p>
+            <form class="capture" id="capture" data-capture novalidate>
+              <label class="slate capture-label" for="email">{hero.capture.label}</label>
+              <div class="capture-row">
+                <input id="email" name="email" type="email" required placeholder={hero.capture.placeholder} autocomplete="email" />
+                <button class="btn" type="submit">{hero.capture.cta_label}</button>
+              </div>
+              <p class="risk">{hero.capture.risk_reducer}</p>
+              <div class="end-slate" data-success hidden>
+                <p class="end-slate-head">{hero.capture.success.headline}</p>
+                <p class="end-slate-body">{hero.capture.success.body}</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCENE 02: intrigue, the auditorium -->
+      <section class="frame scene" data-scene>
+        <div class="frame-inner frame-split">
+          <div class="scene-copy">
+            <p class="slate" data-slate><span class="slate-scene">{intrigue.eyebrow.split(' / ')[0]}</span> / {intrigue.eyebrow.split(' / ')[1]}</p>
+            <h2>{intrigue.title}</h2>
+            <p class="scene-body">{intrigue.body}</p>
+            <dl class="facts">
+              {intrigue.facts.map((f) => (
+                <div class="fact"><dt>{f.k}</dt><dd class:list={{ sealed: f.v.startsWith('SEALED') }}>{f.v}</dd></div>
+              ))}
+            </dl>
+          </div>
+          <figure class="auditorium" role="img" aria-label={intrigue.artifact_alt}>
+            <svg viewBox="0 0 460 300" fill="none" stroke="var(--color-ink)" stroke-width="1.2" aria-hidden="true">
+              <!-- proscenium -->
+              <path d="M60 250 V70 Q60 44 90 40 H370 Q400 44 400 70 V250" />
+              <path d="M74 250 V78 Q74 56 96 54 H364 Q386 56 386 78 V250" stroke="var(--color-ink-soft)" />
+              <!-- curtain -->
+              <path d="M96 54 v40 q10 8 0 18 q-10 10 0 20 M124 54 v46 q8 8 0 16 q-8 10 0 22" stroke="var(--color-ink-soft)" />
+              <path d="M364 54 v40 q-10 8 0 18 q10 10 0 20 M336 54 v46 q-8 8 0 16 q8 10 0 22" stroke="var(--color-ink-soft)" />
+              <!-- screen glow -->
+              <rect x="140" y="86" width="180" height="104" stroke="var(--color-accent)" stroke-width="1" />
+              <!-- projection beam -->
+              <path d="M430 30 L320 92 M430 42 L320 184" stroke="var(--color-accent)" stroke-width="0.8" stroke-dasharray="3 5" />
+              <circle cx="434" cy="36" r="7" />
+              <!-- raked rows -->
+              <path d="M84 262 H376 M96 276 H364 M108 290 H352" stroke-width="1" />
+            </svg>
+            <figcaption class="slate">FIG / PLASTERWORK SURVEY, SHEET 4</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- SCENE 03: proof atom as a credit block (connective, unframed) -->
+      <section class="connective scene" data-scene>
+        <p class="slate" data-slate><span class="slate-scene">{proof.eyebrow.split(' / ')[0]}</span> / {proof.eyebrow.split(' / ')[1]}</p>
+        <div class="credit">
+          <p class="credit-role">{proof.role}</p>
+          <p class="credit-name">{proof.text}</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="credits">
+      <p class="slate end">{footer.slate}</p>
+      <p class="credit-role">ENQUIRIES</p>
+      <p class="contact"><a href={`mailto:${footer.contact}`}>{footer.contact}</a></p>
+      <p class="colophon">{footer.colophon}</p>
+    </footer>
+  </div>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

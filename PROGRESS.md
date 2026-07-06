@@ -58,8 +58,9 @@ Living state of the repo. Read this first when resuming work. Update it before e
   - [x] src/pages/index.astro catalogue page (Swiss Ledger, filters verified in browser)
   - [x] Specimen strip: 25 live-rendered language cards (real tokens + fonts), click-to-copy language id, filter-from-card. Verified in browser.
 - [ ] Phase 3: Page production (250 pages, status tracked in catalogue.json)
-  - [ ] saas 0/25, hardware 0/25, service 0/25, mobile-app 0/25, ecommerce 0/25,
-        education 0/25, event 0/25, prelaunch 0/25, portfolio 0/25, nonprofit 0/25
+  - [x] Reference set: 25 pages built, one per design language (2026-07-06). Every language now has a living exemplar.
+  - [ ] saas 3/25, hardware 3/25, service 2/25, mobile-app 3/25, ecommerce 2/25,
+        education 2/25, event 3/25, prelaunch 3/25, portfolio 1/25, nonprofit 3/25
 
 ## The 25 design languages (fixed identities, do not drift)
 
@@ -93,6 +94,7 @@ Living state of the repo. Read this first when resuming work. Update it before e
 
 ## Session log
 
+- **2026-07-06 (session 3).** Built the 25-page reference set: one page per design language, spread across all 10 types, via 13 parallel forked builders. All pages: full page-type anatomy, four motion layers with the language's signature move, reduced-motion and no-JS paths, JSON-LD, tokens-only styles. Build green (27 routes). Catalogue entries flipped to built with distinctiveness blocks (all 25 triples unique). Spec amendment: 21-soft-inflate gained --color-accent-deep (#E84D93) because white on #FF7AB6 fails AA large-text. Known non-bug: entrances gated on requestAnimationFrame do not play in occluded tabs (Chrome throttling); they play on focus, which is correct. Noted for later: Clash Display weight 500 not yet self-hosted (starwheel uses 600 throughout).
 - **2026-07-04 (session 2).** Expanded from 10 to 25 design languages (user request: more languages, modern scroll-based aesthetics). New: 11-kinetic-editorial through 25-pixel-arcade, all specced at exemplar depth with scroll-first motion signatures. Motion doc gained T17-T19 (variable axis scrub, sticky stack, cursor-follow preview) and T35-T40 (depth dolly, split-flap, chrome sweep, letterbox, glitch step, pixel step). All 10 rosters redistributed: each type now uses each of the 25 languages exactly once; hero archetypes diversified so no (language, archetype) pair exceeds 3 uses across the repo (palette variants cover recurrences). Specimen strip now renders all 25 languages live with in-card motion; field guide covers all 25. sync-catalogue.mjs now always refreshes hero letters from rosters. All validations green, build green.
 - **2026-07-04 (session 1, addendum).** Built the specimen strip on the catalogue: one card per design language rendered with its actual fonts (fontsource packages + self-hosted Erode in public/fonts) and token values. Each card carries the referable language id (e.g. 10-riso-print) with click-to-copy, and a FILTER action that jumps the ledger to that language. To brief an implementing agent, reference the page id from the ledger (e.g. saas-014) plus the language id from the specimen card.
 - **2026-07-04 (session 1, end).** All 20 spec docs complete (verified: zero dashes, 250 unique roster entries, zero distinctiveness collisions). Astro scaffolded, build green, catalogue page built and browser-verified (entrance, filters, 250 rows). Phase 3 is next: build pages.

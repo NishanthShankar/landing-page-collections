@@ -1,0 +1,219 @@
+---
+/*
+PAGE: saas-009 / splitrun
+PRODUCT: Splitrun, feature flags and experiments for mobile teams; flags evaluate on device, results read back without a release.
+MEMORABLE: the hero claim splits into Variant A and Variant B lines whose widths scrub apart as you scroll, the product demonstrated by the typography itself.
+HERO ARCHETYPE: E (stacked collage: layered type blocks, variant plates, an oversized asterisk overlapping the headline)
+MOTION: entrance=T02 line-mask; scroll=T17 hero variant scrub + T18 sticky capability stack + T16 marquees + T10 role reveals; micro=wdth-louden buttons, T22 links, nav wordmark scrub; signature=variant halves scrub apart (T17)
+*/
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource-variable/anybody';
+import '@fontsource/public-sans/400.css';
+import '@fontsource/public-sans/500.css';
+
+const sec = (id: string) => content.sections.find((s) => s.id === id) as any;
+const how = sec('how');
+const caps = sec('capabilities');
+const proof = sec('proof');
+const pricing = sec('pricing');
+const faq = sec('faq');
+const problem = sec('problem');
+const ctaFinal = sec('cta_final');
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: content.meta.product_name,
+  applicationCategory: 'DeveloperApplication',
+  operatingSystem: 'iOS, Android',
+  description: content.meta.meta_description,
+  offers: {
+    '@type': 'Offer',
+    price: '0',
+    priceCurrency: 'USD',
+    description: 'Free to 5,000 monthly active users',
+  },
+};
+
+const marqueeRepeat = (text: string) => Array(4).fill(text + ' * ').join('');
+---
+
+<Base title={content.meta.title_tag} description={content.meta.meta_description} jsonLd={jsonLd}>
+  <header class="nav">
+    <a class="wordmark" href="#top">{content.brand.logo_text}</a>
+    <nav class="nav-links" aria-label="Page sections">
+      <a href="#how">How it works</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#pricing">Pricing</a>
+      <a class="nav-cta" href="#pricing">Start free</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO: archetype E, stacked collage. The asterisk overlaps the headline (grid violation). -->
+    <section class="hero" id="hero">
+      <span class="hero-asterisk" aria-hidden="true">*</span>
+      <p class="eyebrow hero-eyebrow"><span class="mask"><span class="mask-inner">{content.hero.eyebrow}</span></span></p>
+      <div class="hero-stack">
+        <p class="variant-label label-a"><span class="mask"><span class="mask-inner">{content.hero.variant_a_label}</span></span></p>
+        <h1 class="hero-headline">
+          <span class="hero-line line-a"><span class="mask"><span class="mask-inner">{content.hero.headline_line_a}</span></span></span>
+          <span class="hero-line line-b"><span class="mask"><span class="mask-inner"><em>{content.hero.headline_line_b}</em></span></span></span>
+        </h1>
+        <p class="variant-label label-b"><span class="mask"><span class="mask-inner">{content.hero.variant_b_label}</span></span></p>
+      </div>
+      <div class="hero-foot">
+        <p class="hero-subhead">{content.hero.subhead}</p>
+        <div class="hero-actions">
+          <a class="btn" href={content.hero.cta_primary.href}><span class="btn-label">{content.hero.cta_primary.label}</span></a>
+          <a class="link-plain" href={content.hero.cta_secondary.href}>{content.hero.cta_secondary.label}</a>
+          <p class="risk">{content.hero.risk_reducer}</p>
+        </div>
+        <p class="proof-atom">{content.hero.proof_atom}</p>
+      </div>
+    </section>
+
+    <!-- PROBLEM MIRROR -->
+    <section class="problem" aria-labelledby="problem-h">
+      <hr class="rule" data-reveal style="--reveal-index:0" />
+      <p class="eyebrow" id="problem-h" data-reveal style="--reveal-index:1">{problem.eyebrow}</p>
+      <p class="statement" data-reveal style="--reveal-index:2">{problem.body}</p>
+    </section>
+
+    <!-- MARQUEE DIVIDER: the hypothesis (T16) -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track"><span>{marqueeRepeat(content.marquees.hypothesis)}</span><span>{marqueeRepeat(content.marquees.hypothesis)}</span></div>
+    </div>
+
+    <!-- HOW IT WORKS -->
+    <section class="how" id="how" aria-labelledby="how-h">
+      <hr class="rule" data-reveal style="--reveal-index:0" />
+      <p class="eyebrow" data-reveal style="--reveal-index:1">{how.eyebrow}</p>
+      <h2 class="h2" id="how-h" data-reveal style="--reveal-index:2">{how.heading}</h2>
+      <ol class="steps">
+        {how.steps.map((step: any, i: number) => (
+          <li class="step" data-reveal style={`--reveal-index:${i + 3}`}>
+            <p class="step-index" aria-hidden="true">0{i + 1}</p>
+            <h3 class="h3">{step.title}</h3>
+            <p class="step-body">{step.body}</p>
+            <div class="artifact" role="img" aria-label={`Example output for ${step.title}`}>
+              {step.artifact.map((line: string) => <span class="artifact-line">{line}</span>)}
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <!-- CAPABILITIES: T18 sticky stack of typographic posters -->
+    <section class="stack" id="capabilities" aria-label="Capabilities">
+      {caps.posters.map((poster: any, i: number) => (
+        <article class="poster" style={`--stack-index:${i}`}>
+          <p class="eyebrow">{caps.eyebrow} / 0{i + 1}</p>
+          <h2 class="poster-headline">
+            {poster.title.split(' ').map((word: string) =>
+              word.toLowerCase() === poster.accent_word.toLowerCase() ? <em>{word} </em> : <span>{word} </span>
+            )}
+          </h2>
+          <div class="poster-body">
+            <p>{poster.body}</p>
+            <div class="artifact" role="img" aria-label={`Example log for ${poster.title}`}>
+              {poster.artifact.map((line: string) => <span class="artifact-line">{line}</span>)}
+            </div>
+          </div>
+        </article>
+      ))}
+    </section>
+
+    <!-- PROOF: one long statement quote -->
+    <section class="proof" aria-labelledby="proof-h">
+      <hr class="rule" data-reveal style="--reveal-index:0" />
+      <p class="eyebrow" id="proof-h" data-reveal style="--reveal-index:1">{proof.eyebrow}</p>
+      <blockquote class="quote">
+        <p class="statement" data-reveal style="--reveal-index:2">&ldquo;{proof.quote}&rdquo;</p>
+        <footer data-reveal style="--reveal-index:3">
+          <p class="quote-name">{proof.name}, {proof.role}</p>
+          <p class="quote-meta">{proof.company}</p>
+          <p class="quote-metric">{proof.metric}</p>
+        </footer>
+      </blockquote>
+      <div class="hero-actions" data-reveal style="--reveal-index:4">
+        <a class="btn" href="#pricing"><span class="btn-label">Run your first split</span></a>
+        <p class="risk">Free to 5,000 MAU. No card.</p>
+      </div>
+    </section>
+
+    <!-- MARQUEE DIVIDER: the rhythm -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track"><span>{marqueeRepeat(content.marquees.rhythm)}</span><span>{marqueeRepeat(content.marquees.rhythm)}</span></div>
+    </div>
+
+    <!-- PRICING -->
+    <section class="pricing" id="pricing" aria-labelledby="pricing-h">
+      <p class="eyebrow" data-reveal style="--reveal-index:0">{pricing.eyebrow}</p>
+      <h2 class="h2" id="pricing-h" data-reveal style="--reveal-index:1">{pricing.heading}</h2>
+      <div class="tiers">
+        {pricing.tiers.map((tier: any, i: number) => (
+          <div class:list={['tier', { 'is-dominant': tier.dominant }]} data-reveal style={`--reveal-index:${i + 2}`}>
+            <h3 class="tier-name">{tier.name}</h3>
+            <p class="tier-price">{tier.price}<span class="tier-unit"> {tier.unit}</span></p>
+            <ul class="tier-features">
+              {tier.features.map((f: string) => <li>{f}</li>)}
+            </ul>
+            <a class:list={['btn', { 'btn-quiet': !tier.dominant }]} href="#"><span class="btn-label">{tier.dominant ? 'Start free trial' : 'Choose ' + tier.name}</span></a>
+          </div>
+        ))}
+      </div>
+      <p class="risk pricing-risk" data-reveal style="--reveal-index:5">{pricing.risk_reducer}</p>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq" aria-labelledby="faq-h">
+      <hr class="rule" data-reveal style="--reveal-index:0" />
+      <p class="eyebrow" id="faq-h" data-reveal style="--reveal-index:1">{faq.eyebrow}</p>
+      <div class="faq-list">
+        {faq.items.map((item: any, i: number) => (
+          <details class="faq-item" data-reveal style={`--reveal-index:${i + 2}`}>
+            <summary><span class="faq-q">{item.q}</span><span class="faq-mark" aria-hidden="true">*</span></summary>
+            <p class="faq-a">{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <!-- FINAL CTA with text-as-texture backdrop -->
+    <section class="final" aria-labelledby="final-h">
+      <div class="texture" aria-hidden="true">
+        {Array(8).fill(0).map(() => <span>Ship both answers.</span>)}
+      </div>
+      <h2 class="final-headline" id="final-h">
+        <span data-reveal style="--reveal-index:0">{ctaFinal.heading_line_a}</span>
+        <span data-reveal style="--reveal-index:1"><em>{ctaFinal.heading_line_b}</em></span>
+      </h2>
+      <p class="final-body" data-reveal style="--reveal-index:2">{ctaFinal.body}</p>
+      <div class="hero-actions" data-reveal style="--reveal-index:3">
+        <a class="btn" href={ctaFinal.cta.href}><span class="btn-label">{ctaFinal.cta.label}</span></a>
+        <p class="risk">{ctaFinal.risk_reducer}</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-sentence" aria-hidden="true">{content.footer.sentence}</p>
+    <div class="footer-index">
+      {content.footer.columns.map((col: any) => (
+        <div class="footer-col">
+          <p class="eyebrow">{col.title}</p>
+          {col.links.map((l: any) => <a href={l.href}>{l.label}</a>)}
+        </div>
+      ))}
+      <p class="footer-colophon">{content.footer.colophon}</p>
+    </div>
+  </footer>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

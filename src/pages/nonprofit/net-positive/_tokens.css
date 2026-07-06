@@ -1,0 +1,30 @@
+/* 17-scrolly-atlas tokens, transcribed from docs/design-languages/17-scrolly-atlas.md */
+:root {
+  --color-bg: #F7F4ED;
+  --color-surface: #FDFBF6;
+  --color-ink: #24221D;
+  --color-ink-soft: #6C675C;
+  --color-accent: #D64533;
+  --color-accent-ink: #F7F4ED;
+  --color-line: #DED8C8;
+  --color-data: #33628C; /* extension token: data layers only */
+
+  --font-display: 'Source Serif 4 Variable', Georgia, serif;
+  --font-body: 'IBM Plex Sans', 'Helvetica Neue', sans-serif;
+  --font-mono: 'Sometype Mono', monospace;
+  --scale-hero: clamp(2.8rem, 7.5vw, 6rem);
+  --scale-h2: clamp(1.7rem, 3.2vw, 2.6rem);
+  --scale-h3: 1.25rem;
+  --scale-body: 1.0625rem;
+  --scale-small: 0.8125rem;
+
+  --space-unit: 0.5rem;
+  --radius-interactive: 3px;
+  --radius-surface: 6px;
+  --line-weight: 1px;
+
+  --ease-signature: cubic-bezier(0.25, 0.9, 0.3, 1);
+  --dur-fast: 150ms;
+  --dur-base: 350ms;
+  --dur-slow: 800ms;
+}

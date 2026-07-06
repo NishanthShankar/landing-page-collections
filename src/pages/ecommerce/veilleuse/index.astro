@@ -1,0 +1,299 @@
+---
+// PAGE: ecommerce-005 / veilleuse
+// PRODUCT: Veilleuse, a 27 percent extrait de parfum (cade smoke, iris, beeswax) in a refillable 50ml flacon.
+// MEMORABLE: the page is a dark room where the light comes up on one bottle, and buying spreads brass ink from the click.
+// HERO ARCHETYPE: C (full-bleed immersion; vignette atmosphere edge to edge, type overlaid, buy box as a velvet mat)
+// MOTION: entrance=vignette fade + T02 line-mask stagger; scroll=T10 role reveals + T12 pinned accords + T14 ghost numeral; micro=T21+T20 buttons, T22 links, T25 inputs, row ink lift; signature=T31 ink spread on add-to-cart
+// NOTE: nav is transparent-then-velvet per language; sticky mobile buy bar per ecommerce anatomy, styled as a velvet mat.
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource/marcellus/400.css';
+import '@fontsource/cormorant/300-italic.css';
+import '@fontsource/cormorant/400-italic.css';
+import '@fontsource/jost/300.css';
+import '@fontsource/jost/400.css';
+import '@fontsource/jost/500.css';
+
+const { meta, brand, hero, buy_box, sections, footer } = content;
+const sec = (id: string) => sections.find((s) => s.id === id)!;
+const sensory = sec('sensory');
+const composition = sec('composition');
+const comparison = sec('comparison');
+const proof = sec('proof');
+const refills = sec('refills');
+const faq = sec('faq');
+const ctaFinal = sec('cta_final');
+
+const priceValidUntil = '2026-12-31';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: 'Veilleuse extrait de parfum, 50ml refillable flacon',
+  description: meta.meta_description,
+  brand: { '@type': 'Brand', name: 'Veilleuse' },
+  offers: {
+    '@type': 'Offer',
+    price: buy_box.price,
+    priceCurrency: buy_box.currency,
+    availability: 'https://schema.org/InStock',
+    priceValidUntil,
+    hasMerchantReturnPolicy: {
+      '@type': 'MerchantReturnPolicy',
+      returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+      merchantReturnDays: 60,
+      returnFees: 'https://schema.org/FreeReturn',
+    },
+    shippingDetails: {
+      '@type': 'OfferShippingDetails',
+      shippingRate: { '@type': 'MonetaryAmount', value: 0, currency: 'USD' },
+      deliveryTime: {
+        '@type': 'ShippingDeliveryTime',
+        handlingTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 1, unitCode: 'DAY' },
+        transitTime: { '@type': 'QuantitativeValue', minValue: 2, maxValue: 6, unitCode: 'DAY' },
+      },
+    },
+  },
+};
+---
+
+<Base title={meta.title_tag} description={meta.meta_description} jsonLd={jsonLd}>
+  <div class="page">
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="nav" data-nav>
+      <nav aria-label="Primary">
+        <div class="nav-side nav-left">
+          <a href="#composition">Composition</a>
+          <a href="#refills">Refills</a>
+        </div>
+        <a class="nav-mark" href="#top">{brand.logo_text}</a>
+        <div class="nav-side nav-right">
+          <a href="#faq">Particulars</a>
+          <a class="nav-cart" href="#buy">Cart <span data-cart-count>(0)</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- HERO: archetype C, full-bleed immersion -->
+      <section class="hero" aria-label="Veilleuse extrait de parfum">
+        <div class="hero-pool" aria-hidden="true"></div>
+        <figure class="hero-flacon" aria-hidden="true">
+          <svg viewBox="0 0 220 460" role="img" aria-label={hero.media.alt}>
+            <defs>
+              <linearGradient id="v-glass" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#c6a15b" stop-opacity="0.14" />
+                <stop offset="0.6" stop-color="#c6a15b" stop-opacity="0.04" />
+                <stop offset="1" stop-color="#c6a15b" stop-opacity="0.18" />
+              </linearGradient>
+            </defs>
+            <rect x="62" y="120" width="96" height="290" rx="10" fill="url(#v-glass)" stroke="#c6a15b" stroke-width="1" />
+            <rect x="62" y="300" width="96" height="110" rx="10" fill="#c6a15b" opacity="0.13" />
+            <rect x="84" y="86" width="52" height="36" fill="none" stroke="#c6a15b" stroke-width="1" />
+            <rect x="90" y="34" width="40" height="52" rx="4" fill="none" stroke="#c6a15b" stroke-width="1" />
+            <line x1="84" y1="104" x2="136" y2="104" stroke="#c6a15b" stroke-width="0.5" opacity="0.7" />
+            <ellipse cx="110" cy="440" rx="72" ry="8" fill="#c6a15b" opacity="0.05" />
+            <line x1="79" y1="196" x2="141" y2="196" stroke="#c6a15b" stroke-width="0.5" opacity="0.5" />
+            <text x="110" y="228" text-anchor="middle" fill="#c6a15b" opacity="0.85" font-family="Marcellus, serif" font-size="15" letter-spacing="3">VEILLEUSE</text>
+            <text x="110" y="252" text-anchor="middle" fill="#8f887a" font-family="Jost, sans-serif" font-size="8" letter-spacing="2">EXTRAIT No. 1</text>
+          </svg>
+        </figure>
+
+        <div class="hero-copy">
+          <p class="eyebrow" data-entrance="1">{hero.eyebrow}</p>
+          <h1 data-entrance="2"><span class="mask"><span class="mask-inner">{hero.headline}</span></span></h1>
+          <p class="deck" data-entrance="3">{hero.subhead}</p>
+          <a class="hairline-link" href={hero.cta_secondary.href} data-entrance="4">{hero.cta_secondary.label}</a>
+        </div>
+
+        <!-- Buy box: the page's most-crafted object -->
+        <aside class="buybox mat" id="buy" data-entrance="5" data-buybox aria-label="Purchase Veilleuse">
+          <h2 class="buybox-name">{buy_box.name}</h2>
+          <p class="buybox-line">{buy_box.one_line}</p>
+          <p class="buybox-price"><span class="currency">$</span><span data-price>{buy_box.price}</span></p>
+          <p
+            class="buybox-math"
+            data-unit-math
+            data-math-flacon={buy_box.unit_math}
+            data-math-refill="$86 / 50ml refill. The glass stays on your shelf."
+          >{buy_box.unit_math}</p>
+
+          <fieldset class="variants">
+            <legend class="eyebrow">The vessel</legend>
+            {buy_box.variants.map((v, i) => (
+              <label class="variant">
+                <input type="radio" name="variant" value={v.id} data-price-value={v.price} checked={i === 0} />
+                <span class="variant-frame" aria-hidden="true"></span>
+                <span class="variant-label">{v.label}</span>
+                <span class="variant-detail">{v.detail}</span>
+                <span class="variant-price">${v.price}</span>
+              </label>
+            ))}
+          </fieldset>
+
+          <div class="qty" data-qty>
+            <span class="eyebrow" id="qty-label">Bottles</span>
+            <div class="qty-controls" role="group" aria-labelledby="qty-label">
+              <button type="button" data-qty-dec aria-label="One bottle fewer">&minus;</button>
+              <span class="qty-value" data-qty-value aria-live="polite">1</span>
+              <button type="button" data-qty-inc aria-label="One bottle more">+</button>
+            </div>
+          </div>
+
+          <button class="btn-primary" type="button" data-add-to-cart>
+            <span class="btn-label">{hero.cta_primary.label}, $<span data-cta-price>{buy_box.price}</span></span>
+          </button>
+          <ul class="reducers">
+            {buy_box.risk_reducers.map((r) => <li>{r}</li>)}
+          </ul>
+        </aside>
+      </section>
+
+      <!-- Sensory vignette -->
+      <section class="section spine-left" aria-labelledby="sensory-h">
+        <span class="jeweler-rule" data-reveal="rule" aria-hidden="true"></span>
+        <p class="eyebrow" id="sensory-h" data-reveal="fade">{sensory.eyebrow}</p>
+        <p class="sensory-body" data-reveal="mask">{sensory.body}</p>
+      </section>
+
+      <!-- Composition: T12 pinned accords + manifest rows -->
+      <section class="section spine-right composition" id="composition" aria-labelledby="composition-h">
+        <span class="ghost-numeral" data-ghost aria-hidden="true">No.&thinsp;1</span>
+        <span class="jeweler-rule" data-reveal="rule" aria-hidden="true"></span>
+        <p class="eyebrow" data-reveal="fade">{composition.eyebrow}</p>
+        <h2 id="composition-h" data-reveal="mask">{composition.heading}</h2>
+        <p class="deck" data-reveal="fade">{composition.deck}</p>
+
+        <div class="accords" data-accords>
+          <div class="accords-pin mat">
+            {composition.accords.map((a, i) => (
+              <article class:list={['accord', { 'is-active': i === 0 }]} data-accord={i}>
+                <p class="accord-index" aria-hidden="true">{String(i + 1).padStart(2, '0')} / 03</p>
+                <h3 class="accord-name">{a.name}</h3>
+                <p class="accord-note">{a.note}</p>
+                <p class="accord-body">{a.body}</p>
+              </article>
+            ))}
+          </div>
+          <div class="accord-steps" aria-hidden="true">
+            {composition.accords.map((_, i) => <div class="accord-step" data-accord-step={i}></div>)}
+          </div>
+        </div>
+
+        <ul class="manifest" data-reveal="group">
+          {composition.rows.map((row) => (
+            <li class="manifest-row">
+              <span class="manifest-component">{row.component}</span>
+              <span class="manifest-detail">{row.detail}</span>
+              <span class="manifest-origin">{row.origin}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <!-- Why it is better -->
+      <section class="section spine-left" aria-labelledby="difference-h">
+        <span class="jeweler-rule" data-reveal="rule" aria-hidden="true"></span>
+        <p class="eyebrow" data-reveal="fade">{comparison.eyebrow}</p>
+        <h2 id="difference-h" data-reveal="mask">{comparison.heading}</h2>
+        <div class="compare">
+          <p class="compare-theirs" data-reveal="fade"><span class="compare-tag">Elsewhere</span>{comparison.theirs}</p>
+          <p class="compare-ours" data-reveal="fade"><span class="compare-tag">Here</span>{comparison.ours}</p>
+        </div>
+      </section>
+
+      <!-- Proof -->
+      <section class="section spine-right" aria-labelledby="proof-h">
+        <span class="jeweler-rule" data-reveal="rule" aria-hidden="true"></span>
+        <p class="eyebrow" id="proof-h" data-reveal="fade">{proof.eyebrow}</p>
+        <p class="aggregate" data-reveal="fade">{proof.aggregate.score} from {proof.aggregate.count} buyers</p>
+        <div class="reviews">
+          {proof.reviews.map((r) => (
+            <blockquote class="review" data-reveal="mask">
+              <p class="review-quote">{r.quote}</p>
+              <footer class="review-meta">
+                <span class="review-monogram" aria-hidden="true">{r.name.charAt(0)}</span>
+                <cite>{r.name}, {r.city}</cite>
+                <span class="review-detail">{r.detail} &middot; {r.rating}/5</span>
+              </footer>
+            </blockquote>
+          ))}
+        </div>
+      </section>
+
+      <!-- Refill math -->
+      <section class="section spine-left" id="refills" aria-labelledby="refills-h">
+        <span class="jeweler-rule" data-reveal="rule" aria-hidden="true"></span>
+        <p class="eyebrow" data-reveal="fade">{refills.eyebrow}</p>
+        <h2 id="refills-h" data-reveal="mask">{refills.heading}</h2>
+        <ul class="refill-list" data-reveal="group">
+          <li class="manifest-row">
+            <span class="manifest-component">{refills.one_time.label}</span>
+            <span class="manifest-detail">{refills.one_time.detail}</span>
+            <span class="manifest-origin refill-price">{refills.one_time.price}</span>
+          </li>
+          <li class="manifest-row">
+            <span class="manifest-component">{refills.standing.label}</span>
+            <span class="manifest-detail">{refills.standing.detail}</span>
+            <span class="manifest-origin refill-price">{refills.standing.price}</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section spine-right" id="faq" aria-labelledby="faq-h">
+        <span class="jeweler-rule" data-reveal="rule" aria-hidden="true"></span>
+        <p class="eyebrow" id="faq-h" data-reveal="fade">{faq.eyebrow}</p>
+        <div class="faq" data-reveal="group">
+          {faq.items.map((item) => (
+            <details class="faq-item">
+              <summary>{item.q}</summary>
+              <p>{item.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <!-- Final CTA: carries the T31 ink spread -->
+      <section class="section cta-final" aria-labelledby="final-h" data-final>
+        <div class="ink" data-ink aria-hidden="true"></div>
+        <span class="jeweler-rule" data-reveal="rule" aria-hidden="true"></span>
+        <p class="eyebrow" data-reveal="fade">{ctaFinal.eyebrow}</p>
+        <h2 id="final-h" data-reveal="mask">{ctaFinal.heading}</h2>
+        <p class="final-price" data-reveal="fade">$<span data-price-final>{buy_box.price}</span> / 50ml &middot; refills $86</p>
+        <button class="btn-primary" type="button" data-add-to-cart>
+          <span class="btn-label">{hero.cta_primary.label}, $<span data-cta-price>{buy_box.price}</span></span>
+        </button>
+        <p class="confirmation" data-confirmation hidden>{ctaFinal.confirmation}</p>
+        <ul class="reducers reducers-center">
+          {buy_box.risk_reducers.map((r) => <li>{r}</li>)}
+        </ul>
+      </section>
+    </main>
+
+    <!-- Sticky mobile buy bar -->
+    <div class="buybar" data-buybar hidden>
+      <span class="buybar-name">Veilleuse</span>
+      <span class="buybar-price">$<span data-buybar-price>{buy_box.price}</span></span>
+      <button class="btn-primary buybar-btn" type="button" data-add-to-cart>
+        <span class="btn-label">Add to cart</span>
+      </button>
+    </div>
+
+    <footer class="footer">
+      <span class="jeweler-rule" aria-hidden="true"></span>
+      <p class="footer-mark">{brand.logo_text}</p>
+      <nav class="footer-links" aria-label="Footer">
+        {footer.links.map((l) => <a href={l.href}>{l.label}</a>)}
+      </nav>
+      <p class="footer-signoff">{footer.signoff}</p>
+      <p class="footer-colophon">{footer.colophon}</p>
+    </footer>
+  </div>
+</Base>
+
+<script>
+  import './_page.js';
+</script>

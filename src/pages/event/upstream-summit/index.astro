@@ -1,0 +1,286 @@
+---
+// PAGE: event-007 / upstream-summit
+// PRODUCT: Upstream Summit 2026, a two-day invite+apply summit for open source maintainers, Rotterdam, Oct 15-16.
+// MEMORABLE: a stapled-manifesto poster whose agenda panels stack like flyers and whose lineup is a raw ruled index of maintainers.
+// HERO ARCHETYPE: D (editorial masthead: masthead row, 2px rules, dateline, then a viewport-filling Bebas statement)
+// MOTION: entrance=none (first paint IS the entrance); scroll=steps(1) reveals + T18 sticky-stack agenda; micro=instant swaps; signature=The march (one 36s marquee of the when/where atom)
+// NOTE: language forbids sticky nav; the event doc's sticky-CTA intent is met by repeating atom+CTA at hero, lineup, agenda, tickets, and final.
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource/bebas-neue/400.css';
+import '@fontsource/libre-franklin/400.css';
+import '@fontsource/libre-franklin/600.css';
+
+const { meta, brand, event, hero, sections, footer } = content;
+const sec = (id: string) => sections.find((s) => s.id === id)!;
+const premise = sec('premise');
+const lineup = sec('lineup');
+const agenda = sec('agenda');
+const venue = sec('venue');
+const tickets = sec('tickets');
+const sponsors = sec('sponsors');
+const faq = sec('faq');
+const ctaFinal = sec('cta_final');
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Event',
+  name: 'Upstream Summit 2026',
+  description: meta.meta_description,
+  startDate: event.start_date,
+  endDate: event.end_date,
+  eventStatus: 'https://schema.org/EventScheduled',
+  eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+  location: {
+    '@type': 'Place',
+    name: venue.name,
+    address: { '@type': 'PostalAddress', streetAddress: 'Goudsesingel 52', postalCode: '3011 KD', addressLocality: 'Rotterdam', addressCountry: 'NL' },
+  },
+  offers: [
+    { '@type': 'Offer', name: 'Maintainer seat', price: 90, priceCurrency: 'EUR', validThrough: event.apply_deadline, availability: 'https://schema.org/LimitedAvailability' },
+    { '@type': 'Offer', name: 'Supporter seat', price: 240, priceCurrency: 'EUR', validThrough: event.start_date, availability: 'https://schema.org/LimitedAvailability' },
+  ],
+  performer: lineup.headliners.map((h) => ({ '@type': 'Person', name: h.name })),
+  organizer: { '@type': 'Organization', name: 'Upstream Foundation' },
+};
+
+// Repeated-word texture band rows (typography, not decoration)
+const bandRows = Array.from({ length: 7 });
+---
+
+<Base title={meta.title_tag} description={meta.meta_description} jsonLd={jsonLd}>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" aria-label="Site header">
+    <span class="nav-mark">{brand.logo_text}</span>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#lineup">Lineup</a>
+      <a href="#agenda">Agenda</a>
+      <a href="#venue">Venue</a>
+      <a href="#tickets">Tickets</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO: archetype D, editorial masthead -->
+    <section class="hero" aria-label="Upstream Summit 2026">
+      <div class="masthead-row">
+        <span>{event.name}</span>
+        <span>{event.edition}</span>
+        <span><time datetime={event.start_date}>OCT 15</time>-<time datetime={event.end_date}>16 2026</time> / {event.city.toUpperCase()}</span>
+      </div>
+      <span class="margin-label" aria-hidden="true">EDITION 002</span>
+      <h1>{hero.headline}</h1>
+      <p class="hero-premise">{hero.subhead}</p>
+      <p class="atom" data-atom>{event.atom}</p>
+      <div class="cta-row">
+        <a class="block-cta" href={hero.cta_primary.href} data-cta>{hero.cta_primary.label}</a>
+        <p class="reducer">{hero.risk_reducer} <span class="deadline" data-deadline data-deadline-date={event.apply_deadline}>{event.apply_deadline_label}</span></p>
+      </div>
+      <a class="text-link" href={hero.cta_secondary.href}>{hero.cta_secondary.label}</a>
+    </section>
+
+    <!-- THE MARCH: the single permitted marquee -->
+    <div class="march" aria-hidden="true">
+      <div class="march-track">
+        <span>{event.atom} &nbsp;/&nbsp; APPLY BY SEP 12 &nbsp;/&nbsp; 240 SEATS &nbsp;/&nbsp; </span>
+        <span>{event.atom} &nbsp;/&nbsp; APPLY BY SEP 12 &nbsp;/&nbsp; 240 SEATS &nbsp;/&nbsp; </span>
+      </div>
+    </div>
+
+    <!-- Premise -->
+    <section class="section" data-reveal aria-labelledby="premise-h">
+      <p class="eyebrow" id="premise-h">THE PREMISE</p>
+      {premise.body_lines.map((line) => (
+        <p class="premise-line" set:html={
+          premise.highlights.reduce(
+            (acc, h) => acc.replaceAll(h, `<mark>${h}</mark>`),
+            line
+          )
+        } />
+      ))}
+    </section>
+
+    <hr />
+
+    <!-- Lineup: headliners at editorial scale + the raw maintainer index -->
+    <section class="section" id="lineup" aria-labelledby="lineup-h">
+      <p class="eyebrow" id="lineup-h">THE LINEUP</p>
+      {lineup.headliners.map((h) => (
+        <article class="headliner" data-reveal>
+          <h2>{h.name}</h2>
+          <p class="headliner-credential">{h.credential}</p>
+          <p class="headliner-session"><mark>{h.session}</mark></p>
+        </article>
+      ))}
+
+      <div class="index-head" data-reveal>
+        <h3 class="index-title">{lineup.roster_label}</h3>
+        <p class="index-note">{lineup.roster_note}</p>
+      </div>
+      <table class="index" data-reveal>
+        <thead>
+          <tr><th scope="col">No.</th><th scope="col">Name</th><th scope="col">Maintains</th></tr>
+        </thead>
+        <tbody>
+          {lineup.roster.map((r, i) => (
+            <tr>
+              <td>{String(i + 1).padStart(3, '0')}</td>
+              <td>{r.name}</td>
+              <td>{r.credential}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p class="atom-repeat" data-reveal>{event.atom} &nbsp; <a class="text-link" href="#tickets">Apply -&gt;</a></p>
+    </section>
+
+    <hr />
+
+    <!-- Agenda: T18 sticky stack of poster panels -->
+    <section class="section" id="agenda" aria-labelledby="agenda-h">
+      <p class="eyebrow" id="agenda-h">THE AGENDA</p>
+      <div class="stack">
+        {agenda.days.map((day) => (
+          <article class="panel">
+            <p class="panel-label">{day.label}</p>
+            <h2 class="panel-statement">{day.statement}</h2>
+            <table class="sessions">
+              <tbody>
+                {day.sessions.map((s) => (
+                  <tr class:list={[{ 'is-highlight': s.highlight }]}>
+                    <td><time datetime={`${day.date}T${s.time}`}>{s.time}</time></td>
+                    <td>{s.highlight ? <mark>{s.title}</mark> : s.title}</td>
+                    <td>{s.room}</td>
+                    <td>{s.format.toUpperCase()}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </article>
+        ))}
+        <article class="panel panel-last">
+          <p class="panel-label">BOTH DAYS</p>
+          <h2 class="panel-statement">THE HALLWAY</h2>
+          <p class="panel-body">The schedule stops at 17:00 because the hallway is the point. No program, no facilitation, 239 other people who get it.</p>
+          <p class="atom-repeat">{event.atom} &nbsp; <a class="text-link" href="#tickets">Apply -&gt;</a></p>
+        </article>
+      </div>
+    </section>
+
+    <hr />
+
+    <!-- Venue -->
+    <section class="section" id="venue" data-reveal aria-labelledby="venue-h">
+      <p class="eyebrow" id="venue-h">THE BUILDING</p>
+      <h2 class="venue-name">{venue.name}</h2>
+      <p class="venue-character">{venue.character}</p>
+      <ul class="fact-list">
+        <li><strong>ADDRESS:</strong> {venue.address}</li>
+        <li><strong>TRANSIT:</strong> {venue.transit}</li>
+        <li><strong>HOTELS:</strong> {venue.hotels}</li>
+        <li><strong>ACCESS:</strong> <mark>{venue.accessibility}</mark></li>
+      </ul>
+    </section>
+
+    <hr />
+
+    <!-- Tickets -->
+    <section class="section" id="tickets" data-reveal aria-labelledby="tickets-h">
+      <p class="eyebrow" id="tickets-h">THE SEATS</p>
+      <table class="tiers">
+        <thead>
+          <tr><th scope="col">Tier</th><th scope="col">Price</th><th scope="col">Deadline</th><th scope="col">Includes</th><th scope="col">Left</th></tr>
+        </thead>
+        <tbody>
+          {tickets.tiers.map((t) => (
+            <tr>
+              <td class="tier-name">{t.name}</td>
+              <td class="tier-price">{t.price}</td>
+              <td>{t.deadline}</td>
+              <td>
+                <ul class="tier-includes">
+                  {t.includes.map((inc) => <li>{inc}</li>)}
+                </ul>
+              </td>
+              <td class="tier-left">{t.availability}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p class="tickets-note">{tickets.note}</p>
+      <p class="atom" data-atom>{event.atom}</p>
+      <a class="block-cta" href="#apply" data-cta>{hero.cta_primary.label}</a>
+      <p class="reducer">{hero.risk_reducer}</p>
+    </section>
+
+    <hr />
+
+    <!-- Sponsor ledger -->
+    <section class="section" data-reveal aria-labelledby="sponsors-h">
+      <p class="eyebrow" id="sponsors-h">{sponsors.heading}</p>
+      <p class="sponsors-note">{sponsors.note}</p>
+      <table class="ledger">
+        <tbody>
+          {sponsors.rows.map((row) => (
+            <tr>
+              <td class="ledger-name">{row.name}</td>
+              <td>{row.tier}</td>
+              <td>{row.line}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+
+    <hr />
+
+    <!-- FAQ -->
+    <section class="section" data-reveal aria-labelledby="faq-h">
+      <p class="eyebrow" id="faq-h">QUESTIONS</p>
+      {faq.items.map((item) => (
+        <details class="faq-item">
+          <summary>{item.q}</summary>
+          <p>{item.a}</p>
+        </details>
+      ))}
+    </section>
+
+    <!-- Text-as-texture band (once per page) -->
+    <div class="band" aria-hidden="true">
+      {bandRows.map(() => <span>UPSTREAM UPSTREAM UPSTREAM UPSTREAM UPSTREAM UPSTREAM</span>)}
+    </div>
+
+    <!-- Final CTA with designed states -->
+    <section class="section final" id="apply" data-reveal aria-labelledby="final-h">
+      <h2 id="final-h" class="final-heading">{ctaFinal.heading}</h2>
+      <p class="final-body">{ctaFinal.body}</p>
+      <p class="atom" data-atom>{event.atom}</p>
+      <a class="block-cta" href="#" data-cta data-state="open">{ctaFinal.states.open.label}</a>
+      <p class="reducer" data-state-note>{ctaFinal.states.open.note} <span class="deadline" data-deadline data-deadline-date={event.apply_deadline}>{event.apply_deadline_label}</span></p>
+      <nav class="final-nav" aria-label="Repeated navigation">
+        <a href="#lineup">Lineup</a> / <a href="#agenda">Agenda</a> / <a href="#venue">Venue</a> / <a href="#tickets">Tickets</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <hr />
+    <p>{footer.organizer}</p>
+    <p>{footer.past}</p>
+    <p class="footer-links">
+      {footer.links.map((l, i) => (
+        <>
+          <a class="text-link" href={l.href}>{l.label}</a>{i < footer.links.length - 1 ? ' / ' : ''}
+        </>
+      ))}
+    </p>
+    <p class="footer-signoff">{footer.signoff}</p>
+  </footer>
+</Base>
+
+<script>
+  import './_page.js';
+</script>

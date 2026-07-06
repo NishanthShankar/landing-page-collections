@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "product_name": "Net Positive",
+    "product_category": "nonprofit",
+    "page_type": "nonprofit",
+    "design_language": "17-scrolly-atlas",
+    "title_tag": "Net Positive: worn fishing nets back to work",
+    "meta_description": "Cornish fishers retire about 190 tonnes of worn net a year. Follow one net from the deck at Newlyn to pellets at the yard, and fund the next haul."
+  },
+  "brand": {
+    "logo_text": "Net Positive",
+    "tagline": "A fishing net recycling cooperative, Cornwall"
+  },
+  "hero": {
+    "eyebrow": "RECYCLING COOPERATIVE / NEWLYN, CORNWALL",
+    "headline": "A net works for thirty years. Then we put it back to work.",
+    "subhead": "Net Positive pays fishers by the kilo to land their worn gear, sorts it at the harbour, and turns it into pellets that buy the next collection. Follow one net through the whole loop.",
+    "cta_primary": { "label": "Fund the next haul", "href": "#donate" },
+    "cta_secondary": { "label": "Read the survey", "href": "#ch-01" },
+    "proof_atom": "386.2 tonnes retired since 2019, weighed at 14 harbours",
+    "media": { "kind": "illustration", "src": "inline", "alt": "Contour map of the Cornish coast with harbour waypoints" }
+  },
+  "sections": [
+    {
+      "id": "ch-01",
+      "kind": "stakes",
+      "waypoint": "CH. 01",
+      "coords": "50.10 N, 5.55 W",
+      "title": "The gear that never leaves",
+      "steps": [
+        "A midwater trawl net weighs about 640 kilograms and fishes hard for decades. When it finally frays past mending, there has been nowhere sensible for it to go. Skips at most harbours refuse it. Landfill charges by the tonne. So worn gear waits in yards, or worse, goes over the side.",
+        "Cornish boats retire roughly 190 tonnes of net and rope every year. Before 2019, our survey found that less than a fifth of it was collected for anything at all. The rest is a slow leak of nylon into the water that feeds the people who own it."
+      ],
+      "numbers": [
+        { "value": 640, "unit": "kg", "label": "one worn trawl net", "source_line": "weighed at Newlyn, March 2025" },
+        { "value": 190, "unit": "t", "label": "retired in Cornwall yearly", "source_line": "coop harbour survey, 2024" },
+        { "value": 18, "unit": "%", "label": "collected before we started", "source_line": "baseline survey, 2019" }
+      ]
+    },
+    {
+      "id": "ch-02",
+      "kind": "theory_of_change",
+      "waypoint": "CH. 02",
+      "coords": "50.12 N, 5.54 W",
+      "title": "From deck to bale",
+      "intro": "This is what your donation actually does, step by step. No step is hypothetical; the loop has run since 2019.",
+      "steps": [
+        {
+          "title": "The bin on the quay",
+          "body": "Your gift keeps a marked collection bin on the quay at 14 harbours from Looe to St Ives, and pays the haulier who empties it. A bin costs 34 pounds a month to service. Fishers use it because it is closer than the skip and never turns them away."
+        },
+        {
+          "title": "Paid by the kilo",
+          "body": "The coop pays members 11 pence per kilo of landed gear, weighed on the spot. That price turned net disposal from a cost into a small settlement day. 212 member boats have weighed in at least once; 71 do it every season."
+        },
+        {
+          "title": "Sorted and baled at the yard",
+          "body": "At the Newlyn yard, a paid crew of four strips lead lines and floats, sorts net by polymer, and presses 250 kilogram bales. Nylon 6 goes one way, polyethylene another. A clean bale is worth about 4 times a mixed one, which is why the sorting wage matters."
+        },
+        {
+          "title": "Pellets buy the next collection",
+          "body": "Bales ship to a regranulating plant in Devon and come back as pellets sold to makers of kayak hulls, deck hardware, and spectacle frames. Every tonne sold covers about 6 weeks of one harbour's collection. The loop closes and starts again."
+        }
+      ]
+    },
+    {
+      "id": "equivalences",
+      "kind": "equivalences",
+      "waypoint": "CH. 03",
+      "title": "What your money buys",
+      "intro": "Unit costs from the 2025 accounts, rounded to the nearest pound.",
+      "items": [
+        { "amount": 12, "outcome": "pays a fisher for 109 kg of landed net, weighed same day", "basis": "11p per kilo, member rate" },
+        { "amount": 30, "outcome": "services one quay bin for four weeks", "basis": "34 pounds monthly cost, shared haulage" },
+        { "amount": 75, "outcome": "sorts and presses one full 250 kg bale", "basis": "yard wages at 2025 rates" },
+        { "amount": 180, "outcome": "clears a retiring boat's whole end-of-season haul", "basis": "median 1.6 t per boat, 2024 season" }
+      ]
+    },
+    {
+      "id": "transparency",
+      "kind": "transparency",
+      "waypoint": "CH. 04",
+      "title": "Open books",
+      "intro": "Where the last pound went, from the audited 2025 accounts. Pellet revenue covered 44 percent of running costs; donations covered the rest.",
+      "allocation": [
+        { "label": "Harbour payments and collection", "pct": 71 },
+        { "label": "Yard wages and training", "pct": 14 },
+        { "label": "Transport and regranulation", "pct": 9 },
+        { "label": "Administration", "pct": 6 }
+      ],
+      "artifacts": [
+        { "label": "Annual report 2025 (PDF)", "href": "#" },
+        { "label": "Board and member list", "href": "#" },
+        { "label": "Charity Commission filing", "href": "#" }
+      ]
+    },
+    {
+      "id": "voices",
+      "kind": "voices",
+      "quotes": [
+        {
+          "quote": "I weighed in 1,340 kilos last October. First time in forty years anyone paid me to get rid of net instead of charging me.",
+          "name": "Peter Hosking",
+          "role": "Skipper, PZ 194, member since 2020",
+          "kind": "community"
+        },
+        {
+          "quote": "We fund a lot of coastal projects. This is the only one that sends us a weighbridge ticket with the thank you letter.",
+          "name": "Miriam Voss",
+          "role": "Trustee, monthly donor since 2022",
+          "kind": "donor"
+        }
+      ]
+    },
+    {
+      "id": "donate",
+      "kind": "donate_box",
+      "waypoint": "CH. 05",
+      "title": "Fund the next haul",
+      "presets": [12, 30, 75, 180],
+      "anchor_index": 2,
+      "custom": true,
+      "cadence": {
+        "default": "once",
+        "monthly_line": "Monthly gifts let us guarantee the kilo price to members a season ahead."
+      },
+      "risk_reducer": "Registered charity no. 1187364. 87p of every pound reaches harbour operations. Cancel a monthly gift any month, one click."
+    },
+    {
+      "id": "cta-final",
+      "kind": "cta_final",
+      "line": "A bin on the quay, a fair price per kilo, a crew at the yard: that is the whole machine. Your gift is the fuel.",
+      "cta": { "label": "Fund the next haul", "href": "#donate" }
+    }
+  ],
+  "footer": {
+    "colophon": "SURVEYED 2026 / 5 CHAPTERS / 14 HARBOURS / REG. CHARITY 1187364",
+    "links": [
+      { "label": "Annual report", "href": "#" },
+      { "label": "Become a member boat", "href": "#" },
+      { "label": "Harbour map", "href": "#" },
+      { "label": "Contact the yard", "href": "#" }
+    ],
+    "legal": "Net Positive is a registered charity and cooperative society. The Old Ice Works, Newlyn, Cornwall."
+  }
+}

@@ -1,0 +1,308 @@
+---
+// PAGE: mobile-app-013 / starwheel
+// PRODUCT: Starwheel, a stargazing app that finds tonight's nearest genuinely dark sky for city-adjacent stargazers.
+// MEMORABLE: The page is a slow descent into night: planes dolly apart, Lyra draws itself in glowing hairline, and a focus ring fills with your scroll.
+// HERO ARCHETYPE: C (full-bleed immersion), checked against catalogue.json
+// MOTION: entrance=T01 surfacing blur-rise, glow last | scroll=T35 dolly ambient, T11 constellation glow-draw, T12 pinned walkthrough | micro=halo breathe, card drift, glow dots, T22 | signature=Pressure gauge ring (hero to final CTA)
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+
+const { hero, sections, footer, brand, meta } = content;
+const moments = sections.filter((s) => s.kind === 'moment');
+const rail = sections.find((s) => s.kind === 'rail');
+const depth = sections.find((s) => s.kind === 'depth');
+const proof = sections.find((s) => s.kind === 'proof');
+const privacy = sections.find((s) => s.kind === 'privacy');
+const faq = sections.find((s) => s.kind === 'faq');
+const ctaFinal = sections.find((s) => s.kind === 'cta_final');
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'MobileApplication',
+  name: meta.product_name,
+  operatingSystem: 'iOS, Android',
+  applicationCategory: 'EducationalApplication',
+  description: meta.meta_description,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+};
+---
+
+<Base title={meta.title_tag} description={meta.meta_description} jsonLd={jsonLd}>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" data-nav>
+    <p class="nav-wordmark">{brand.logo_text}</p>
+    <nav aria-label="Page">
+      <a href="#moments">Moments</a>
+      <a href="#atlas">Atlas</a>
+      <a href="#privacy">Privacy</a>
+    </nav>
+    <a class="nav-cta" href="#download">Download</a>
+  </header>
+
+  <main id="main">
+    <!-- HERO · scene 1 · full-bleed immersion -->
+    <section class="scene hero" aria-labelledby="hero-h">
+      <div class="plane plane-a" aria-hidden="true">
+        <div class="horizon-glow"></div>
+        <svg class="constellation constellation-far" viewBox="0 0 320 200" aria-hidden="true">
+          <path class="c-path" d="M30 160 L92 120 L150 138 L214 88 L286 104" pathLength="1" />
+          <circle cx="30" cy="160" r="2.5" /><circle cx="92" cy="120" r="2" /><circle cx="150" cy="138" r="2.5" /><circle cx="214" cy="88" r="2" /><circle cx="286" cy="104" r="3" />
+        </svg>
+      </div>
+
+      <div class="scene-inner hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-entrance style="--ent: 0">{hero.eyebrow}</p>
+          <h1 id="hero-h" data-entrance style="--ent: 1">{hero.headline}</h1>
+          <p class="subhead" data-entrance style="--ent: 2">{hero.subhead}</p>
+          <div class="badge-row" id="download" data-entrance style="--ent: 3">
+            <span class="gauge" aria-hidden="true">
+              <svg viewBox="0 0 56 56"><circle class="gauge-track" cx="28" cy="28" r="25" pathLength="1" /><circle class="gauge-fill" data-gauge cx="28" cy="28" r="25" pathLength="1" /></svg>
+            </span>
+            <a class="badge" href={hero.cta_primary.href}><span class="badge-store">{hero.cta_primary.label}</span><span class="badge-verb">Download free</span></a>
+            <a class="badge badge-secondary" href={hero.cta_secondary.href}><span class="badge-store">{hero.cta_secondary.label}</span><span class="badge-verb">Download free</span></a>
+          </div>
+          <p class="risk" data-entrance style="--ent: 4">{hero.risk_reducer}</p>
+          <p class="proof-atom" data-entrance style="--ent: 5"><span class="glow-stat">{hero.proof_atom.split(' ')[0]}</span> {hero.proof_atom.split(' ').slice(1).join(' ')}</p>
+        </div>
+
+        <div class="hero-device" data-entrance style="--ent: 2">
+          <div class="phone">
+            <span class="phone-cam" aria-hidden="true"></span>
+            <div class="screen screen-tonight" role="img" aria-label={hero.media.alt}>
+              <p class="scr-title">{hero.frame_screen.title}</p>
+              <ul class="scr-rows">
+                {hero.frame_screen.elements.map((el) => <li>{el}</li>)}
+              </ul>
+              <p class="scr-go">Go</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="plane plane-c" aria-hidden="true">
+        <p class="fragment fragment-bortle">Bortle 4<span>22 min east</span></p>
+        <p class="fragment fragment-clear">Clear 21:40</p>
+      </div>
+    </section>
+
+    <!-- MOMENTS -->
+    <div id="moments">
+      <section class="scene moment" aria-labelledby={`m-${moments[0].id}`}>
+        <div class="plane plane-a" aria-hidden="true"><div class="depth-orb"></div></div>
+        <div class="scene-inner moment-grid">
+          <div class="moment-copy" data-reveal>
+            <p class="eyebrow">{moments[0].time_label}</p>
+            <h2 id={`m-${moments[0].id}`}>{moments[0].situation}</h2>
+            <p class="body">{moments[0].body}</p>
+          </div>
+          <div class="moment-device" data-reveal data-drift>
+            <div class="mini-panel">
+              <p class="scr-title">{moments[0].screen.title}</p>
+              <ul class="scr-rows">{moments[0].screen.elements.map((el) => <li>{el}</li>)}</ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene moment moment-alt" id="atlas" aria-labelledby={`m-${moments[1].id}`}>
+        <div class="plane plane-a" aria-hidden="true"><div class="horizon-glow horizon-mid"></div></div>
+        <div class="scene-inner moment-grid">
+          <div class="moment-device" data-reveal data-drift>
+            <div class="mini-panel">
+              <p class="scr-title">{moments[1].screen.title}</p>
+              <svg class="atlas-map" viewBox="0 0 240 150" aria-label="Light pollution map with a dark pocket east of town">
+                <rect x="0" y="0" width="240" height="150" fill="none" />
+                <ellipse cx="52" cy="70" rx="58" ry="42" class="zone zone-bright" />
+                <ellipse cx="118" cy="84" rx="44" ry="34" class="zone zone-mid" />
+                <ellipse cx="196" cy="96" rx="40" ry="30" class="zone zone-dark" />
+                <path class="route" d="M52 70 C 96 52, 140 66, 192 94" pathLength="1" data-draw />
+                <circle cx="52" cy="70" r="3" class="dot-here" />
+                <circle cx="192" cy="94" r="3.5" class="dot-there" />
+              </svg>
+              <ul class="scr-rows">{moments[1].screen.elements.map((el) => <li>{el}</li>)}</ul>
+            </div>
+          </div>
+          <div class="moment-copy" data-reveal>
+            <p class="eyebrow">{moments[1].time_label}</p>
+            <h2 id={`m-${moments[1].id}`}>{moments[1].situation}</h2>
+            <p class="body">{moments[1].body}</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene moment moment-sky" aria-labelledby={`m-${moments[2].id}`}>
+        <div class="plane plane-a" aria-hidden="true">
+          <svg class="constellation constellation-lyra" viewBox="0 0 420 300" aria-hidden="true">
+            <path class="c-path c-lyra" d="M96 52 L150 88 L138 156 L206 196 L286 168 L216 118 L150 88" pathLength="1" data-draw />
+            <circle cx="96" cy="52" r="4" class="c-star c-vega" /><circle cx="150" cy="88" r="2.5" /><circle cx="138" cy="156" r="2.5" /><circle cx="206" cy="196" r="3" /><circle cx="286" cy="168" r="2.5" /><circle cx="216" cy="118" r="2" />
+          </svg>
+        </div>
+        <div class="scene-inner moment-center">
+          <div class="moment-copy" data-reveal>
+            <p class="eyebrow">{moments[2].time_label}</p>
+            <h2 id={`m-${moments[2].id}`}>{moments[2].situation}</h2>
+            <p class="body">{moments[2].body}</p>
+            <p class="sky-label"><span class="glow-stat">Lyra</span> · Vega overhead · <span class="red-mode">red mode on</span></p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- WALKTHROUGH · pinned frame, screen steps (T12) -->
+    <section class="walkthrough" aria-labelledby="walk-h">
+      <h2 id="walk-h" class="visually-hidden">Three screens, one night</h2>
+      <div class="walk-track" data-walk>
+        <div class="walk-sticky">
+          <div class="phone phone-walk">
+            <span class="phone-cam" aria-hidden="true"></span>
+            <div class="screen walk-screen is-active" data-walk-screen="0">
+              <p class="scr-title">Tonight</p>
+              <ul class="scr-rows"><li>Clear from 21:40</li><li>Moon sets 22:12</li><li>Best hour 23:00</li></ul>
+              <p class="scr-go">Go</p>
+            </div>
+            <div class="screen walk-screen" data-walk-screen="1">
+              <p class="scr-title">Atlas</p>
+              <svg class="atlas-map" viewBox="0 0 240 150" aria-hidden="true">
+                <ellipse cx="52" cy="70" rx="58" ry="42" class="zone zone-bright" />
+                <ellipse cx="196" cy="96" rx="40" ry="30" class="zone zone-dark" />
+                <path class="route route-static" d="M52 70 C 96 52, 140 66, 192 94" />
+              </svg>
+              <ul class="scr-rows"><li>Bortle 4 · 22 min</li></ul>
+            </div>
+            <div class="screen walk-screen walk-screen-red" data-walk-screen="2">
+              <p class="scr-title">Wheel</p>
+              <svg class="atlas-map" viewBox="0 0 240 150" aria-hidden="true">
+                <path d="M40 110 L92 66 L138 92 L196 44" fill="none" class="wheel-lines" />
+                <circle cx="40" cy="110" r="2.5" class="wheel-star" /><circle cx="92" cy="66" r="2" class="wheel-star" /><circle cx="138" cy="92" r="2.5" class="wheel-star" /><circle cx="196" cy="44" r="3" class="wheel-star" />
+              </svg>
+              <ul class="scr-rows"><li>Lyra · Vega overhead</li></ul>
+            </div>
+          </div>
+          <div class="walk-captions" aria-hidden="false">
+            {rail.screens.map((s, i) => (
+              <p class="walk-caption" data-walk-caption={i}>{s.caption}</p>
+            ))}
+          </div>
+        </div>
+        {rail.screens.map((_, i) => <div class="walk-step" data-walk-step={i}></div>)}
+      </div>
+    </section>
+
+    <!-- DEPTH -->
+    <section class="scene depth-section" aria-labelledby="depth-h">
+      <div class="plane plane-a" aria-hidden="true"><div class="depth-orb depth-orb-left"></div></div>
+      <div class="scene-inner moment-grid">
+        <div class="moment-copy" data-reveal>
+          <p class="eyebrow">For the ones who check the data</p>
+          <h2 id="depth-h">{depth.title}</h2>
+          <p class="body">{depth.body}</p>
+        </div>
+        <div class="moment-device" data-reveal data-drift>
+          <table class="spec-table">
+            <tbody>
+              {depth.artifact.rows.map(([k, v]) => (
+                <tr><th scope="row">{k}</th><td>{v}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROOF -->
+    <section class="scene proof" aria-labelledby="proof-h">
+      <div class="scene-inner">
+        <h2 id="proof-h" class="visually-hidden">What people say</h2>
+        <div class="proof-grid">
+          {proof.reviews.map((r) => (
+            <figure class="review" data-reveal data-drift>
+              <p class="review-stars"><span class="glow-stat">{r.stars}</span> <span class="review-count">{r.count_line}</span></p>
+              <blockquote>{r.quote}</blockquote>
+              <figcaption>{r.handle}</figcaption>
+            </figure>
+          ))}
+          <figure class="review review-press" data-reveal data-drift>
+            <blockquote>{proof.press[0].quote}</blockquote>
+            <figcaption>{proof.press[0].outlet}</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIVACY -->
+    <section class="scene privacy" id="privacy" aria-labelledby="privacy-h">
+      <div class="scene-inner">
+        <p class="eyebrow" data-reveal>Privacy nutrition</p>
+        <h2 id="privacy-h" data-reveal>What Starwheel knows</h2>
+        <div class="privacy-panel" data-reveal>
+          <div class="privacy-col">
+            <h3>On the device</h3>
+            <ul>{privacy.on_device.map((i) => <li>{i}</li>)}</ul>
+          </div>
+          <div class="privacy-col">
+            <h3>Never collected</h3>
+            <ul>{privacy.not_collected.map((i) => <li>{i}</li>)}</ul>
+          </div>
+        </div>
+        <p class="privacy-note" data-reveal>{privacy.note}</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="scene faq" aria-labelledby="faq-h">
+      <div class="scene-inner faq-inner">
+        <h2 id="faq-h" data-reveal>Fair questions</h2>
+        <div class="faq-list">
+          {faq.items.map((item) => (
+            <details data-reveal>
+              <summary>{item.q}<span class="faq-dot" aria-hidden="true"></span></summary>
+              <p>{item.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="scene cta-final" aria-labelledby="cta-h">
+      <div class="plane plane-a" aria-hidden="true"><div class="horizon-glow"></div></div>
+      <div class="scene-inner cta-inner">
+        <h2 id="cta-h" data-reveal>{ctaFinal.headline}</h2>
+        <p class="body" data-reveal>{ctaFinal.body}</p>
+        <div class="badge-row badge-row-center" data-reveal>
+          <span class="gauge gauge-final" aria-hidden="true">
+            <svg viewBox="0 0 56 56"><circle class="gauge-track" cx="28" cy="28" r="25" pathLength="1" /><circle class="gauge-fill" data-gauge cx="28" cy="28" r="25" pathLength="1" /></svg>
+          </span>
+          <a class="badge" href="#download"><span class="badge-store">App Store</span><span class="badge-verb">Download free</span></a>
+          <a class="badge badge-secondary" href="#download"><span class="badge-store">Google Play</span><span class="badge-verb">Download free</span></a>
+        </div>
+        <p class="risk" data-reveal>{ctaFinal.risk_reducer}</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="nav-wordmark">{brand.logo_text}</p>
+      <nav aria-label="Footer">
+        {footer.links.map((l) => <a href={l.href}>{l.label}</a>)}
+      </nav>
+      <p class="footer-platform">{footer.platform_line}</p>
+      <p class="footer-colophon">{footer.colophon}</p>
+      <p class="footer-signoff"><span class="signoff-dot" aria-hidden="true"></span>{footer.signoff}</p>
+    </div>
+  </footer>
+
+  <div class="dock" data-dock aria-hidden="true">
+    <a class="badge" href="#download"><span class="badge-store">App Store</span></a>
+    <a class="badge badge-secondary" href="#download"><span class="badge-store">Google Play</span></a>
+  </div>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "product_name": "Upstream Summit",
+    "product_category": "event",
+    "page_type": "event",
+    "design_language": "13-brutalist-poster",
+    "title_tag": "Upstream Summit 2026 | Rotterdam, Oct 15-16",
+    "meta_description": "Two days off the issue tracker for open source maintainers. Talks, clinics, and the hallway. Oct 15-16, Rotterdam, from EUR 90. Apply by Sep 12."
+  },
+  "brand": {
+    "logo_text": "UPSTREAM",
+    "tagline": "The maintainers summit"
+  },
+  "event": {
+    "name": "Upstream Summit",
+    "edition": "SECOND EDITION",
+    "start_date": "2026-10-15",
+    "end_date": "2026-10-16",
+    "city": "Rotterdam",
+    "venue": "Het Industriegebouw",
+    "price_from": "EUR 90",
+    "atom": "OCT 15-16 / ROTTERDAM / FROM EUR 90",
+    "apply_deadline": "2026-09-12",
+    "apply_deadline_label": "APPLICATIONS CLOSE SEP 12"
+  },
+  "hero": {
+    "eyebrow": "INVITE + APPLY / 240 SEATS",
+    "headline": "TWO DAYS FOR THE PEOPLE WHO KEEP THE INTERNET PATCHED.",
+    "subhead": "A summit for open source maintainers. No sponsors on stage, no product keynotes, no booth hall. Talks, clinics, and the hallway.",
+    "cta_primary": { "label": "APPLY FOR A SEAT, EUR 90", "href": "#tickets" },
+    "cta_secondary": { "label": "See the full agenda", "href": "#agenda" },
+    "media": { "kind": "none", "alt": "" },
+    "risk_reducer": "Fee waived on request, no questions asked. Refundable until Oct 1."
+  },
+  "sections": [
+    {
+      "id": "premise",
+      "kind": "premise",
+      "body_lines": [
+        "You review pull requests at midnight for software that runs hospitals, banks, and half the phones on earth. Your compensation is a heart emoji.",
+        "Upstream is two days with the only people who understand: 240 maintainers, in one building, off the record.",
+        "You leave with a succession plan, a funding plan, or at minimum, 239 people who have read your CONTRIBUTING.md."
+      ],
+      "highlights": ["off the record", "a succession plan"]
+    },
+    {
+      "id": "lineup",
+      "kind": "lineup",
+      "headliners": [
+        {
+          "name": "ANSA OKORIE",
+          "credential": "Maintains libcurl's TLS layer, 14 years",
+          "session": "The bus factor is one and the bus is coming: succession for solo maintainers"
+        },
+        {
+          "name": "PETRA LINDQVIST",
+          "credential": "Wrote the Postgres planner docs, runs pgweek",
+          "session": "Saying no 400 times a year without burning out or becoming a jerk"
+        }
+      ],
+      "roster_label": "THE MAINTAINER INDEX",
+      "roster_note": "A partial index. 240 seats, 61 remain.",
+      "roster": [
+        { "name": "R. Okafor", "credential": "maintains a font subsetter used by 3 browsers" },
+        { "name": "S. Baptiste", "credential": "keeps a 19-year-old IRC daemon alive" },
+        { "name": "M. Vasquez", "credential": "runs CI for 1,142 scientific Python wheels" },
+        { "name": "T. Eriksen", "credential": "maintains the timezone database's test suite" },
+        { "name": "H. Nakamura", "credential": "solo maintainer, image codec in every Android build" },
+        { "name": "L. Fournier", "credential": "triages 60 CVE reports a month, unpaid" },
+        { "name": "A. Adeyemi", "credential": "wrote the SSH banner your server shows" },
+        { "name": "K. Sorensen", "credential": "maintains a build tool she wrote at 19" },
+        { "name": "D. Marchetti", "credential": "keeps a critical Perl module on life support" },
+        { "name": "J. Whitfield", "credential": "documentation lead, kernel scheduling subsystem" },
+        { "name": "P. Andrade", "credential": "maintains the CSV parser in your data stack" },
+        { "name": "N. Kovacs", "credential": "runs the mirror network for a package registry" }
+      ]
+    },
+    {
+      "id": "agenda",
+      "kind": "agenda",
+      "days": [
+        {
+          "date": "2026-10-15",
+          "label": "DAY ONE / THURSDAY OCT 15",
+          "statement": "THE WORK",
+          "sessions": [
+            { "time": "09:00", "title": "Doors, coffee, name tags with your project not your employer", "room": "Hall", "format": "arrival", "highlight": false },
+            { "time": "10:00", "title": "The bus factor is one and the bus is coming", "room": "Main", "format": "talk", "highlight": true },
+            { "time": "11:30", "title": "Funding clinic: your project, a real budget, 25 minutes", "room": "Rooms 2-5", "format": "clinic", "highlight": false },
+            { "time": "14:00", "title": "Saying no 400 times a year", "room": "Main", "format": "talk", "highlight": true },
+            { "time": "15:30", "title": "Live triage: one gnarly issue queue, worked in public", "room": "Main", "format": "live build", "highlight": true },
+            { "time": "17:00", "title": "The hallway, formalized: no program until 19:00", "room": "Everywhere", "format": "hallway", "highlight": false }
+          ]
+        },
+        {
+          "date": "2026-10-16",
+          "label": "DAY TWO / FRIDAY OCT 16",
+          "statement": "THE EXIT PLANS",
+          "sessions": [
+            { "time": "09:30", "title": "Handing over a project without killing it: three case studies", "room": "Main", "format": "panel", "highlight": true },
+            { "time": "11:00", "title": "Security disclosure for one-person teams", "room": "Main", "format": "talk", "highlight": false },
+            { "time": "13:30", "title": "Documentation debt clinic: bring your worst README", "room": "Rooms 2-5", "format": "clinic", "highlight": false },
+            { "time": "15:00", "title": "The unmaintained future: what dies when you stop", "room": "Main", "format": "debate", "highlight": true },
+            { "time": "16:30", "title": "Closing: commitments in writing, witnessed", "room": "Main", "format": "closing", "highlight": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venue",
+      "kind": "venue",
+      "name": "Het Industriegebouw",
+      "character": "A 1952 postwar reconstruction block, all concrete and daylight, ten minutes on foot from Rotterdam Centraal.",
+      "address": "Goudsesingel 52, 3011 KD Rotterdam, Netherlands",
+      "transit": "From Rotterdam Centraal: metro to Blaak (4 min) or walk (10 min). Trams 21 and 24 stop outside.",
+      "hotels": "A block of rooms is held at CitizenM Blaak until Sep 20; code UPSTREAM26 at booking.",
+      "accessibility": "Step-free access throughout. All talks live-captioned. A quiet room runs both days."
+    },
+    {
+      "id": "tickets",
+      "kind": "tickets",
+      "tiers": [
+        {
+          "name": "MAINTAINER SEAT",
+          "price": "EUR 90",
+          "deadline": "Apply by Sep 12",
+          "includes": ["Both days", "Lunches and coffee", "Talk recordings", "Fee waived on request, no questions asked"],
+          "availability": "61 of 240 left"
+        },
+        {
+          "name": "SUPPORTER SEAT",
+          "price": "EUR 240",
+          "deadline": "Until sold out",
+          "includes": ["Both days", "Everything above", "Funds two waived maintainer seats", "Your name in the colophon, not on stage"],
+          "availability": "38 of 60 left"
+        }
+      ],
+      "note": "Applications are reviewed weekly. Maintaining something real is the only criterion; stars are not counted. Groups of 3+ from one project share a code; students apply as maintainers, fee waived."
+    },
+    {
+      "id": "sponsors",
+      "kind": "sponsors",
+      "heading": "THE LEDGER",
+      "note": "Sponsors pay for the building and the captions. They get this table and our thanks. No stage time, no booths, no attendee list.",
+      "rows": [
+        { "name": "Fastmail for Teams", "tier": "Building", "line": "Email infrastructure, Melbourne" },
+        { "name": "Grafbase", "tier": "Captions", "line": "API tooling, Berlin" },
+        { "name": "Tarsnap", "tier": "Coffee", "line": "Backups for the paranoid, one-person company" },
+        { "name": "The Sovereign Tech Fund", "tier": "Waived seats", "line": "Public funding for public code" }
+      ]
+    },
+    {
+      "id": "faq",
+      "kind": "faq",
+      "items": [
+        {
+          "q": "What does invite + apply mean?",
+          "a": "Half the seats go to invited maintainers of load-bearing projects. The other half are open applications, reviewed weekly by last year's attendees. Maintaining something real is the only criterion."
+        },
+        {
+          "q": "Refunds and transfers?",
+          "a": "Full refund until Oct 1, no reason needed. After that, transfer your seat to any maintainer by emailing the desk. Supporter seats are refundable until Sep 15."
+        },
+        {
+          "q": "Are talks recorded?",
+          "a": "Talks yes, published three weeks after. Clinics and the hallway never. The debate is recorded but speakers approve the cut."
+        },
+        {
+          "q": "I need a visa letter.",
+          "a": "Request it in the application form. Letters go out within 5 working days of acceptance, signed and stamped, with the venue and dates."
+        },
+        {
+          "q": "Dietary and accessibility needs?",
+          "a": "Both are free-text fields on the application. Lunches cover vegan, halal, kosher, and gluten-free by default. Tell us anything else and it will be handled."
+        }
+      ]
+    },
+    {
+      "id": "cta_final",
+      "kind": "cta_final",
+      "heading": "240 SEATS. NO BOOTHS. NO KEYNOTE SPONSOR.",
+      "body": "If you maintain something people depend on, this is your room.",
+      "states": {
+        "open": { "label": "APPLY FOR A SEAT, EUR 90", "note": "Applications close Sep 12. Reviewed weekly." },
+        "deadline_passed": { "label": "APPLICATIONS CLOSED", "note": "Early applications closed Sep 12. Released seats go to the waitlist in order." },
+        "sold_out": { "label": "JOIN THE WAITLIST", "note": "Released tickets go out in order, usually 5-15 per week." }
+      }
+    }
+  ],
+  "footer": {
+    "organizer": "Organized by the Upstream Foundation, Stichting reg. 86241733, Rotterdam.",
+    "past": "First edition: 2025, Ghent. 188 maintainers, 41 succession plans signed.",
+    "links": [
+      { "label": "Code of conduct", "href": "#" },
+      { "label": "Sponsor prospectus", "href": "#" },
+      { "label": "2025 talk archive", "href": "#" },
+      { "label": "Contact the desk", "href": "#" }
+    ],
+    "signoff": "SEE YOU UPSTREAM."
+  }
+}

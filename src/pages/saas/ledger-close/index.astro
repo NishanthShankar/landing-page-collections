@@ -1,0 +1,297 @@
+---
+/*
+PAGE: saas-001 / ledger-close
+PRODUCT: LedgerClose, month-end close automation for accounting teams; trial-goal, product-led.
+MEMORABLE: The hero is the close checklist itself, a ruled ledger that fills in pass by pass as you scroll the method.
+HERO ARCHETYPE: I (Ledger sheet)
+MOTION: entrance=T30 grid materialize + T01 rise; scroll=T12 pinned ledger-fill + T10 role reveals + T05 counters + T11 bar draw; micro=T21 fill sweep, T22 underline draw, T25 input rule, cell index flips; signature=Red stamp on final CTA
+*/
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import '@fontsource-variable/archivo/wdth.css';
+import '@fontsource/fragment-mono';
+import './_tokens.css';
+import './_style.css';
+
+const { meta, brand, nav, hero, sections, footer } = content;
+const byId = Object.fromEntries(sections.map((s) => [s.id, s]));
+const problem = byId.problem;
+const walk = byId.walkthrough;
+const caps = byId.capabilities;
+const proof = byId.proof;
+const pricing = byId.pricing;
+const faq = byId.faq;
+const ctaFinal = byId.cta;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: meta.product_name,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Web',
+  description: meta.meta_description,
+  offers: {
+    '@type': 'Offer',
+    price: '74',
+    priceCurrency: 'USD',
+    description: '14-day free trial, no card required',
+  },
+};
+---
+
+<Base title={meta.title_tag} description={meta.meta_description} jsonLd={jsonLd}>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" data-nav>
+    <p class="nav-mark">{brand.logo_text}</p>
+    <nav aria-label="Page">
+      {nav.anchors.map((a) => <a class="nav-link" href={a.href}>{a.label}</a>)}
+    </nav>
+    <a class="btn btn-primary nav-cta" href={nav.cta.href}>{nav.cta.label}</a>
+  </header>
+
+  <main id="main">
+    <!-- HERO: archetype I, the ledger sheet is the hero -->
+    <section class="hero" aria-labelledby="hero-h">
+      <div class="hero-head">
+        <p class="eyebrow rule-in" data-reveal>{hero.eyebrow}</p>
+        <h1 id="hero-h" class="hero-headline">
+          <span class="rise" style="--i:0">{hero.headline_pre}</span>
+          <em class="rise hang" style="--i:1">{hero.headline_accent}</em>
+          <span class="rise" style="--i:2">{hero.headline_post}</span>
+        </h1>
+      </div>
+      <div class="hero-grid">
+        <div class="hero-copy rise" style="--i:3">
+          <p class="hero-subhead">{hero.subhead}</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href={hero.cta_primary.href}>{hero.cta_primary.label}</a>
+            <a class="btn btn-ghost" href={hero.cta_secondary.href}>{hero.cta_secondary.label}</a>
+          </div>
+          <p class="risk mono">{hero.risk_reducer}</p>
+          <p class="proof-atom mono">{hero.proof_atom}</p>
+        </div>
+        <figure class="hero-ledger rise" style="--i:4">
+          <figcaption class="mono ledger-caption">{hero.ledger.caption}</figcaption>
+          <table class="ledger-table">
+            <thead>
+              <tr>{hero.ledger.col_headers.map((h) => <th class="mono" scope="col">{h}</th>)}</tr>
+            </thead>
+            <tbody>
+              {hero.ledger.rows.map((r) => (
+                <tr>
+                  <td class="mono cell-idx">{r.idx}</td>
+                  <td>{r.task}</td>
+                  <td class="mono">{r.owner}</td>
+                  <td class="mono cell-status">{r.status}</td>
+                  <td class="mono cell-fig">{r.figure}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PROBLEM MIRROR -->
+    <section class="band problem" aria-labelledby="problem-h">
+      <p class="index-label mono" data-reveal>{problem.index} / {problem.label}</p>
+      <h2 id="problem-h" class="visually-hidden">The problem</h2>
+      <p class="problem-body" data-reveal>{problem.body}</p>
+    </section>
+
+    <!-- METHOD: T12 pinned ledger-fill walkthrough -->
+    <section class="band walk" id="walkthrough" aria-labelledby="walk-h" data-walk>
+      <p class="index-label mono" data-reveal>{walk.index} / {walk.label}</p>
+      <h2 id="walk-h" class="h2" data-reveal data-mask>{walk.title}</h2>
+      <div class="walk-grid">
+        <div class="walk-steps">
+          {walk.steps.map((s, i) => (
+            <article class="walk-step" data-step={i + 1}>
+              <p class="mono step-no">PASS {s.no}</p>
+              <h3 class="h3">{s.title}</h3>
+              <p class="step-body">{s.body}</p>
+            </article>
+          ))}
+        </div>
+        <figure class="walk-panel" data-panel data-stage="1">
+          <figcaption class="mono ledger-caption">{walk.panel_caption}</figcaption>
+          <table class="ledger-table">
+            <tbody>
+              {hero.ledger.rows.map((r, ri) => (
+                <tr>
+                  <td class="mono cell-idx">{r.idx}</td>
+                  <td>{r.task}</td>
+                  <td class="mono cell-status">
+                    {walk.steps.map((s, si) => (
+                      <span class="stage-status" data-for-stage={si + 1}>{s.statuses[ri]}</span>
+                    ))}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p class="mono walk-lock" aria-hidden="true">PERIOD LOCKED</p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES: three deep-dives, three different layouts -->
+    <section class="band" id="capabilities" aria-labelledby="caps-h">
+      <p class="index-label mono" data-reveal>{caps.index} / {caps.label}</p>
+      <h2 id="caps-h" class="visually-hidden">Capabilities</h2>
+
+      <article class="cap cap-match" aria-labelledby="cap1-h">
+        <div class="cap-copy">
+          <p class="mono cap-no" data-reveal>{caps.items[0].no}</p>
+          <h3 id="cap1-h" class="h2" data-reveal data-mask>{caps.items[0].title}</h3>
+          <p data-reveal>{caps.items[0].body}</p>
+        </div>
+        <figure class="cap-artifact" data-reveal>
+          <figcaption class="mono ledger-caption">{caps.items[0].artifact_caption}</figcaption>
+          <table class="ledger-table match-table">
+            <tbody>
+              {caps.items[0].artifact_rows.map((r) => (
+                <tr>
+                  <td class="mono">{r.left}</td>
+                  <td class="mono">{r.right}</td>
+                  <td class:list={['mono', 'cell-status', { 'is-review': r.verdict === 'REVIEW' }]}>{r.verdict}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </figure>
+      </article>
+
+      <!-- Grid violation: this figure goes full-bleed with its own 5-column rhythm -->
+      <article class="cap cap-flux" aria-labelledby="cap2-h">
+        <div class="cap-copy">
+          <p class="mono cap-no" data-reveal>{caps.items[1].no}</p>
+          <h3 id="cap2-h" class="h2" data-reveal data-mask>{caps.items[1].title}</h3>
+          <p data-reveal>{caps.items[1].body}</p>
+        </div>
+        <figure class="flux-figure" data-reveal data-bars>
+          <figcaption class="mono ledger-caption">{caps.items[1].figure_caption}</figcaption>
+          <div class="flux-bars" role="img" aria-label="Bar chart of operating expense variance by category">
+            {caps.items[1].bars.map((b, i) => (
+              <div class="flux-col">
+                <div class="flux-bar" style={`--h:${b.value}%; --i:${i}`}></div>
+                <p class="mono flux-note">{b.note}</p>
+                <p class="mono flux-label">{b.label}</p>
+              </div>
+            ))}
+          </div>
+        </figure>
+      </article>
+
+      <article class="cap cap-trail" aria-labelledby="cap3-h">
+        <p class="mono cap-rail" aria-hidden="true">{caps.items[2].no} / AUDIT TRAIL</p>
+        <div class="cap-copy">
+          <h3 id="cap3-h" class="h2" data-reveal data-mask>{caps.items[2].title}</h3>
+          <p data-reveal>{caps.items[2].body}</p>
+        </div>
+        <figure class="cap-artifact" data-reveal>
+          <figcaption class="mono ledger-caption">{caps.items[2].artifact_caption}</figcaption>
+          <ul class="trail mono">
+            {caps.items[2].log.map((line) => <li>{line}</li>)}
+          </ul>
+        </figure>
+      </article>
+    </section>
+
+    <!-- PROOF -->
+    <section class="band proof" aria-labelledby="proof-h">
+      <p class="index-label mono" data-reveal>{proof.index} / {proof.label}</p>
+      <h2 id="proof-h" class="visually-hidden">Proof</h2>
+      <figure class="pull-quote" data-reveal>
+        <blockquote>
+          <p class="quote-text">{proof.quote}</p>
+        </blockquote>
+        <figcaption class="mono">
+          {proof.name}, {proof.role}, {proof.company} / {proof.metric}
+        </figcaption>
+      </figure>
+      <dl class="stat-row">
+        {proof.stats.map((s, i) => (
+          <div class="stat-cell" data-reveal style={`--i:${i}`}>
+            <dt class="mono stat-note">{s.note}</dt>
+            <dd>
+              <span class="stat-value mono" data-count={s.value}>{s.value}</span>
+              <span class="mono stat-unit">{s.unit}</span>
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <!-- PRICING -->
+    <section class="band" id="pricing" aria-labelledby="pricing-h">
+      <p class="index-label mono" data-reveal>{pricing.index} / {pricing.label}</p>
+      <h2 id="pricing-h" class="h2" data-reveal data-mask>{pricing.title}</h2>
+      <div class="tiers">
+        {pricing.tiers.map((t, i) => (
+          <div class:list={['tier', { 'is-dominant': t.dominant }]} data-reveal style={`--i:${i}`}>
+            <p class="mono tier-name">{t.name}</p>
+            <p class="tier-price"><span class="mono">{t.price}</span> <span class="mono tier-unit">{t.unit}</span></p>
+            <ul class="tier-features">
+              {t.features.map((f) => <li>{f}</li>)}
+            </ul>
+            <a class:list={['btn', t.dominant ? 'btn-primary' : 'btn-ghost']} href="#cta">Start free</a>
+          </div>
+        ))}
+      </div>
+      <p class="risk mono" data-reveal>{pricing.risk_reducer}</p>
+    </section>
+
+    <!-- FAQ -->
+    <section class="band" id="faq" aria-labelledby="faq-h">
+      <p class="index-label mono" data-reveal>{faq.index} / {faq.label}</p>
+      <h2 id="faq-h" class="visually-hidden">Questions</h2>
+      <div class="faq-list">
+        {faq.items.map((item, i) => (
+          <details class="faq-item" data-reveal style={`--i:${i}`}>
+            <summary><span class="mono faq-no">{String(i + 1).padStart(2, '0')}</span>{item.q}</summary>
+            <p>{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <!-- FINAL CTA (signature: red stamp) -->
+    <section class="band cta-final" id="cta" aria-labelledby="cta-h" data-stamp-zone>
+      <p class="index-label mono" data-reveal>{ctaFinal.index} / {ctaFinal.label}</p>
+      <h2 id="cta-h" class="h2" data-reveal data-mask>{ctaFinal.title}</h2>
+      <p class="cta-body" data-reveal>{ctaFinal.body}</p>
+      <form class="cta-form" data-reveal>
+        <label class="mono form-label" for="email">{ctaFinal.form_label}</label>
+        <div class="form-row">
+          <input id="email" type="email" name="email" autocomplete="email" required placeholder="controller@company.com" />
+          <button class="btn btn-primary" type="submit" data-stamp>{ctaFinal.form_button}</button>
+        </div>
+        <p class="risk mono">{ctaFinal.risk_reducer}</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <p class="nav-mark">{brand.logo_text}</p>
+        <p class="mono footer-tag">{brand.tagline}</p>
+      </div>
+      {footer.columns.map((col) => (
+        <nav aria-label={col.title}>
+          <p class="mono footer-title">{col.title}</p>
+          <ul class="footer-links">
+            {col.links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+          </ul>
+        </nav>
+      ))}
+    </div>
+    <p class="mono colophon">{footer.colophon}</p>
+  </footer>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

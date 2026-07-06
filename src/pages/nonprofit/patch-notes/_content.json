@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "product_name": "Patch Notes",
+    "product_category": "nonprofit",
+    "page_type": "nonprofit",
+    "design_language": "25-pixel-arcade",
+    "title_tag": "Patch Notes: the archive where games respawn",
+    "meta_description": "3,749 classic games cannot be legally bought today. Patch Notes images them, clears the rights, and shelves them in public reading rooms. 1,247 saved."
+  },
+  "brand": {
+    "logo_text": "PATCH NOTES",
+    "tagline": "Play is history."
+  },
+  "nav": {
+    "anchors": [
+      { "label": "The problem", "href": "#stakes" },
+      { "label": "How it works", "href": "#theory" },
+      { "label": "Where money goes", "href": "#transparency" }
+    ],
+    "cta": { "label": "Donate", "href": "#donate" }
+  },
+  "hero": {
+    "eyebrow": "VIDEO GAME PRESERVATION ARCHIVE / EST. 2017",
+    "hud_world": "WORLD 1-1 / THE ARCHIVE",
+    "headline": "Every game deserves a save file.",
+    "subhead": "Patch Notes rescues games the market deleted: out-of-print cartridges, dead servers, disks shedding their own data. We image them, clear the rights, and put them back where anyone can play.",
+    "proof_atom": "1,247 titles preserved since 2017",
+    "score": 1247,
+    "cta_primary": { "label": "Fund the next rescue", "href": "#donate" },
+    "risk_reducer": "87 cents of every dollar goes to preservation work. Registered 501(c)(3), EIN 82-4471938.",
+    "savefile_browser": {
+      "title": "SAVEFILE BROWSER v2.5",
+      "slots": [
+        { "slot": "SLOT 01", "game": "Starlane Courier (1994)", "status": "RESCUED 2024", "detail": "publisher dissolved 1997" },
+        { "slot": "SLOT 02", "game": "Marrow Deep (1988)", "status": "IMAGING", "detail": "disk 3 of 4, oxide shed risk" },
+        { "slot": "SLOT 03", "game": "Signal Garden (2009)", "status": "RIGHTS CLEARED", "detail": "servers off since 2014" },
+        { "slot": "SLOT 04", "game": "?????????????", "status": "AWAITING FUNDS", "detail": "estate lot, 112 disks" }
+      ]
+    }
+  },
+  "sections": [
+    {
+      "id": "stakes",
+      "kind": "stakes",
+      "hud_world": "WORLD 1-2 / THE DELETION TIMER",
+      "heading": "Games are the only art form that switches itself off.",
+      "body": "A film survives in any archive with a shelf. A game needs its media readable, its hardware alive, and sometimes a server that a company turned off a decade ago. Nobody is the villain here; the system just has no save button. We are the save button.",
+      "numbers": [
+        { "value": "3,749", "label": "of the 4,317 boxed games in our pre-1996 reference index cannot be legally bought today", "source_line": "Patch Notes reference index, audited January 2026" },
+        { "value": "214", "label": "online-only games switched off in the last six years, taking every copy with them", "source_line": "server shutdown tracker, 2020 to 2026" },
+        { "value": "11%", "label": "of 1980s magnetic media fails each year; oxide shed accelerates after year 40", "source_line": "lab failure rates across 9,384 imaged disks" }
+      ]
+    },
+    {
+      "id": "theory",
+      "kind": "theory_of_change",
+      "hud_world": "WORLD 2-1 / HOW A GIFT BECOMES A GAME",
+      "heading": "How a gift becomes a game.",
+      "steps": [
+        { "title": "Acquire", "body": "Your gift bids on at-risk lots: developer attics, estate sales, liquidation crates. Last year we won 38 lots before the recyclers did.", "artifact": "LOT 47: one developer's attic, 112 disks" },
+        { "title": "Image", "body": "The lab reads each disk at flux level, capturing the magnetic signal itself before the plastic gives up. One pass, archival forever.", "artifact": "9,384 disks and cartridges imaged" },
+        { "title": "Verify", "body": "Checksums, manuals, box scans, and yes, the save files. A game is not preserved until a stranger could play it correctly in 2126.", "artifact": "1,247 titles verified and shelved" },
+        { "title": "License", "body": "Our counsel signs reading-room agreements with rights holders, so preserved games are played legally, not traded quietly.", "artifact": "31 catalog agreements signed" },
+        { "title": "Play", "body": "Anyone walks into a partner library, sits at a cabinet, and plays. Researchers get remote access. Nothing we save stays in a vault.", "artifact": "Reading rooms: Portland, Milwaukee, Providence" }
+      ]
+    },
+    {
+      "id": "equivalences",
+      "kind": "equivalences",
+      "hud_world": "WORLD 2-2 / UNIT COSTS",
+      "heading": "What a gift buys, at lab rates.",
+      "items": [
+        { "amount": 12, "outcome": "images one floppy at flux level before it fails", "basis": "22 minutes of machine time per disk, 2025 lab rate" },
+        { "amount": 30, "outcome": "acquires and dumps one cartridge", "basis": "median winning bid plus postage, 2025" },
+        { "amount": 75, "outcome": "fully verifies one game and shelves it", "basis": "checksums, metadata, and a reading-room build" },
+        { "amount": 180, "outcome": "rescues one estate-sale lot", "basis": "a typical crate runs 40 to 60 disks" }
+      ]
+    },
+    {
+      "id": "transparency",
+      "kind": "transparency",
+      "hud_world": "WORLD 3-1 / WHERE MONEY GOES",
+      "heading": "Where money goes.",
+      "body": "Audited annually. The full catalog ledger is public: every title, every lot, every dollar it took.",
+      "allocation": [
+        { "label": "Imaging lab and acquisitions", "pct": 68 },
+        { "label": "Rights and legal", "pct": 19 },
+        { "label": "Operations", "pct": 9 },
+        { "label": "Fundraising", "pct": 4 }
+      ],
+      "artifacts": [
+        { "label": "Annual report 2025 (PDF)", "href": "#" },
+        { "label": "Full catalog ledger", "href": "#" },
+        { "label": "Board and filings", "href": "#" }
+      ]
+    },
+    {
+      "id": "voices",
+      "kind": "voices",
+      "hud_world": "WORLD 3-2 / TWO PLAYER",
+      "quotes": [
+        { "quote": "I finished Starlane Courier this spring. It stopped being purchasable in 2011 and the servers died in 2014. My dad played it the year I was born, and now we argue about the best route through sector five.", "name": "Maya Okafor", "role": "reading room regular, Milwaukee", "kind": "community" },
+        { "quote": "I give because my first game exists nowhere except a landfill and my memory. Three of its sequels are on the shelf now. Mine is still on the wanted list, which is exactly why I keep giving.", "name": "Dan Reyes", "role": "monthly donor since 2021", "kind": "donor" }
+      ]
+    },
+    {
+      "id": "donate",
+      "kind": "donate_box",
+      "hud_world": "BONUS STAGE / CONTINUE THE ARCHIVE",
+      "heading": "Fund the next rescue",
+      "presets": [12, 30, 75, 180],
+      "anchor_index": 2,
+      "custom": true,
+      "cadence": {
+        "default": "once",
+        "monthly_line": "Monthly gifts let us plan acquisitions a season ahead instead of bidding at the last minute."
+      },
+      "equivalence_lines": {
+        "12": "$12 images one floppy at flux level before it fails.",
+        "30": "$30 acquires and dumps one cartridge.",
+        "75": "$75 fully verifies one game and shelves it.",
+        "180": "$180 rescues one estate-sale lot, 40 to 60 disks."
+      },
+      "cta": { "label": "Give now", "href": "#" },
+      "risk_reducer": "87 cents of every dollar funds preservation. Registered 501(c)(3), EIN 82-4471938. Recurring gifts cancel any month, one click."
+    },
+    {
+      "id": "cta_final",
+      "kind": "cta_final",
+      "heading": "Game over is optional.",
+      "line": "Your gift buys the lot, images the disks, clears the rights, and puts the game back on a public shelf.",
+      "cta": { "label": "Press start", "href": "#donate" }
+    }
+  ],
+  "footer": {
+    "attract": "CONTINUE?",
+    "colophon": "CREDITS 01 / Patch Notes is a registered 501(c)(3), EIN 82-4471938",
+    "links": [
+      { "label": "Annual report 2025", "href": "#" },
+      { "label": "Catalog ledger", "href": "#" },
+      { "label": "Board and filings", "href": "#" },
+      { "label": "Contact", "href": "#" }
+    ],
+    "note": "Reading rooms in Portland, Milwaukee, and Providence. Research access by application."
+  }
+}

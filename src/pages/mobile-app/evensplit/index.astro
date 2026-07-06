@@ -1,0 +1,229 @@
+---
+/*
+PAGE: mobile-app-011 / evensplit
+PRODUCT: trip expense splitting that works without accounts, offline first, synced by invite link
+MEMORABLE: puffy receipt bubbles cascade down a tilted axis and the balance pill physically squashes to "All square"
+HERO ARCHETYPE: H (diagonal axis), checked against catalogue.json
+MOTION: entrance=T01 float-up + pump-up hero device (two decreasing overshoots); scroll=seam draw (T11 fallback) + T12 pinned walkthrough stepping 3 screens; micro=squash-and-stretch presses, breathing cards, pill wobble; signature=balance pill squash on settle
+*/
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource/baloo-2/400.css';
+import '@fontsource/baloo-2/500.css';
+import '@fontsource/baloo-2/700.css';
+import '@fontsource/baloo-2/800.css';
+
+const { hero, sections, footer, brand, meta } = content;
+const moments = sections.find((s) => s.id === 'moments');
+const rail = sections.find((s) => s.id === 'rail');
+const proof = sections.find((s) => s.id === 'proof');
+const privacy = sections.find((s) => s.id === 'privacy');
+const faq = sections.find((s) => s.id === 'faq');
+const ctaFinal = sections.find((s) => s.id === 'cta_final');
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'MobileApplication',
+  name: meta.product_name,
+  operatingSystem: 'iOS, Android',
+  applicationCategory: 'FinanceApplication',
+  description: meta.meta_description,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Free for trips up to 6 people. Plus is 3.99 per year for bigger groups.' }
+};
+---
+
+<Base title={meta.title_tag} description={meta.meta_description} jsonLd={jsonLd}>
+  <header class="nav" aria-label="site">
+    <p class="nav-brand">{brand.logo_text}</p>
+    <nav class="nav-links" aria-label="primary">
+      <a href="#moments">Moments</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="#get">Download</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-headline">
+      <div class="hero-band" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow" data-float style="--float-i:0">{hero.eyebrow}</p>
+        <h1 id="hero-headline" data-float style="--float-i:1">{hero.headline}</h1>
+        <p class="subhead" data-float style="--float-i:2">{hero.subhead}</p>
+        <div class="badge-plinth" data-float style="--float-i:3" id="get">
+          <a class="badge" href="#" aria-label="Download on the App Store">
+            <svg viewBox="0 0 20 24" aria-hidden="true"><path d="M16.4 12.8c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.86-1.6 0-3.1 1-4 2.4-1.7 3-0.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3.1 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0-.1-2.6-1-2.7-3.8zM13.9 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.9-1 2.9 1.1.1 2.2-.6 2.8-1.4z"/></svg>
+            <span><small>Download on the</small>App Store</span>
+          </a>
+          <a class="badge" href="#" aria-label="Get it on Google Play">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5v19c0 .4.5.7.8.4l10-9.5c.2-.2.2-.6 0-.8l-10-9.5c-.3-.3-.8 0-.8.4zM16.5 9.2l2.9 1.7c.8.5.8 1.7 0 2.2l-2.9 1.7-2.6-2.8 2.6-2.8z"/></svg>
+            <span><small>Get it on</small>Google Play</span>
+          </a>
+        </div>
+        <p class="risk" data-float style="--float-i:4">{hero.risk_reducer}</p>
+      </div>
+
+      <div class="hero-stage" role="img" aria-label={hero.media.alt}>
+        <span class="receipt r1" aria-hidden="true">Taxi 24.50</span>
+        <span class="receipt r2" aria-hidden="true">Groceries 61.80</span>
+        <span class="receipt r3" aria-hidden="true">Trams 9.20</span>
+        <div class="device" data-hero-device>
+          <span class="device-cam" aria-hidden="true"></span>
+          <div class="screen">
+            <p class="screen-title">{hero.frame_screen.app_title}</p>
+            {hero.frame_screen.rows.map((row) => (
+              <div class="screen-row">
+                <span class="avatar" aria-hidden="true">{row.who.slice(0, 1)}</span>
+                <span class="row-main">{row.what}<small>{row.who} paid</small></span>
+                <span class="row-amount">{row.amount}</span>
+              </div>
+            ))}
+            <p class="balance-pill">{hero.frame_screen.balance}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="seam seam-tilt" aria-hidden="true"></div>
+
+    <section class="moments" id="moments" aria-label="moments in a trip">
+      {moments.items.map((m, i) => (
+        <article class:list={['moment', `moment-${i + 1}`]} data-reveal>
+          <div class="moment-copy">
+            <p class="eyebrow">{m.time_label}</p>
+            <h2>{m.situation}</h2>
+            <p class="body">{m.body}</p>
+          </div>
+          <div class="mini-screen" aria-hidden="true">
+            <p class="screen-title">{m.screen.title}</p>
+            <p class="mini-big">{m.screen.big}</p>
+            <p class="mini-sub">{m.screen.sub}</p>
+            <p class="mini-chips">{m.screen.chips.map((c) => <span class="chip">{c}</span>)}</p>
+          </div>
+        </article>
+      ))}
+    </section>
+
+    <div class="seam" aria-hidden="true"></div>
+
+    <section class="rail-wrap" aria-labelledby="rail-title">
+      <div class="rail-stage" data-rail>
+        <h2 id="rail-title">{rail.title}</h2>
+        <div class="rail-flex">
+          <div class="device device-rail">
+            <span class="device-cam" aria-hidden="true"></span>
+            <div class="screen">
+              <div class="rail-screen" data-state="add">
+                <p class="screen-title">New expense</p>
+                <p class="mini-big">34.00</p>
+                <p class="mini-sub">Cash, lunch at the hut</p>
+                <p class="mini-chips"><span class="chip">You</span><span class="chip">Sam</span><span class="chip">Priya</span></p>
+              </div>
+              <div class="rail-screen" data-state="balances" hidden>
+                <p class="screen-title">Balances</p>
+                <div class="screen-row"><span class="avatar" aria-hidden="true">S</span><span class="row-main">Sam<small>is owed</small></span><span class="row-amount">18.37</span></div>
+                <div class="screen-row"><span class="avatar" aria-hidden="true">Y</span><span class="row-main">You<small>owe</small></span><span class="row-amount">18.37</span></div>
+                <div class="screen-row"><span class="avatar" aria-hidden="true">P</span><span class="row-main">Priya<small>square</small></span><span class="row-amount">0.00</span></div>
+              </div>
+              <div class="rail-screen" data-state="settle" hidden>
+                <p class="screen-title">Settle up</p>
+                <p class="mini-big">18.37</p>
+                <p class="mini-sub">You to Sam, once</p>
+                <p class="balance-pill" data-settle-pill>All square</p>
+              </div>
+            </div>
+          </div>
+          <ol class="rail-captions">
+            {rail.steps.map((step, i) => (
+              <li data-caption={step.state} class:list={[i === 0 ? 'is-active' : '']}>{step.caption}</li>
+            ))}
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <div class="seam" aria-hidden="true"></div>
+
+    <section class="proof" aria-labelledby="proof-title">
+      <h2 id="proof-title" class="visually-hidden">What people say</h2>
+      <p class="rating" data-reveal>
+        <svg class="stars" viewBox="0 0 116 20" aria-hidden="true">
+          {[0, 1, 2, 3, 4].map((i) => (
+            <path transform={`translate(${i * 24} 0)`} d="M10 0l2.9 6.2 6.6.8-4.9 4.6 1.3 6.5L10 14.9 4.1 18l1.3-6.5L.5 7l6.6-.8z" />
+          ))}
+        </svg>
+        {proof.rating_line}
+      </p>
+      <div class="reviews">
+        {proof.reviews.map((r, i) => (
+          <figure class="review" data-reveal style={`--reveal-index:${i}`}>
+            <blockquote><p>&ldquo;{r.quote}&rdquo;</p></blockquote>
+            <figcaption>{r.handle}</figcaption>
+          </figure>
+        ))}
+      </div>
+      <p class="press" data-reveal>&ldquo;{proof.press.quote}&rdquo; <span>{proof.press.outlet}</span></p>
+    </section>
+
+    <section class="privacy" id="privacy" aria-labelledby="privacy-title">
+      <div class="privacy-panel" data-reveal>
+        <h2 id="privacy-title">{privacy.title}</h2>
+        <div class="privacy-cols">
+          <div>
+            <h3>On your phones</h3>
+            <ul>{privacy.collected.map((c) => <li>{c}</li>)}</ul>
+          </div>
+          <div>
+            <h3>Never collected</h3>
+            <ul class="never">{privacy.not_collected.map((c) => <li>{c}</li>)}</ul>
+          </div>
+        </div>
+        <p class="body">{privacy.note}</p>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title" data-reveal>Fair questions</h2>
+      {faq.items.map((item, i) => (
+        <details class="faq-item" data-reveal style={`--reveal-index:${i}`}>
+          <summary>{item.q}</summary>
+          <p class="body">{item.a}</p>
+        </details>
+      ))}
+    </section>
+
+    <section class="final" aria-labelledby="final-title">
+      <div class="final-panel" data-reveal>
+        <h2 id="final-title">{ctaFinal.title}</h2>
+        <p class="body">{ctaFinal.body}</p>
+        <div class="badge-plinth">
+          <a class="badge" href="#" aria-label="Download on the App Store">
+            <svg viewBox="0 0 20 24" aria-hidden="true"><path d="M16.4 12.8c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.86-1.6 0-3.1 1-4 2.4-1.7 3-0.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3.1 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0-.1-2.6-1-2.7-3.8zM13.9 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.9-1 2.9 1.1.1 2.2-.6 2.8-1.4z"/></svg>
+            <span><small>Download on the</small>App Store</span>
+          </a>
+          <a class="badge" href="#" aria-label="Get it on Google Play">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5v19c0 .4.5.7.8.4l10-9.5c.2-.2.2-.6 0-.8l-10-9.5c-.3-.3-.8 0-.8.4zM16.5 9.2l2.9 1.7c.8.5.8 1.7 0 2.2l-2.9 1.7-2.6-2.8 2.6-2.8z"/></svg>
+            <span><small>Get it on</small>Google Play</span>
+          </a>
+        </div>
+        <p class="risk">{ctaFinal.risk_reducer}</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <nav aria-label="footer">
+      <ul class="footer-links">
+        {footer.links.map((l) => <li><a href="#">{l}</a></li>)}
+      </ul>
+    </nav>
+    <p class="platform">{footer.platform_line}</p>
+    <p class="legal">{footer.legal}</p>
+  </footer>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

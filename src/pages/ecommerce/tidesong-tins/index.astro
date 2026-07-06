@@ -1,0 +1,235 @@
+---
+// PAGE: ecommerce-004 / tidesong-tins
+// PRODUCT: Tidesong Tins, a library of six coastal tinned-fish recipes sold as a numbered set.
+// MEMORABLE: the six-recipe index whose tin art exists only under your cursor, like a card catalogue with living drawers.
+// HERO ARCHETYPE: I (ledger sheet; the hero is the library's index with a mounted buy box)
+// MOTION: entrance=T02 line-mask title + per-character meta fade + row cascade; scroll=T19 living index + T15 tin ticker; micro=whole-row hover choreography, T21 fill sweeps, T25 underline inputs; signature=T19 cursor-follow tin previews
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource-variable/bodoni-moda';
+import '@fontsource/martian-mono/400.css';
+import '@fontsource/albert-sans/400.css';
+
+const { brand, hero, buy_box, tins, footer } = content;
+const sections = Object.fromEntries(content.sections.map((s) => [s.id, s]));
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: 'Tidesong Tins: The Library, six tins',
+  description: content.meta.meta_description,
+  brand: { '@type': 'Brand', name: 'Tidesong Tins' },
+  aggregateRating: {
+    '@type': 'AggregateRating',
+    ratingValue: '4.8',
+    reviewCount: '1417',
+  },
+  offers: {
+    '@type': 'Offer',
+    price: '68.00',
+    priceCurrency: 'USD',
+    availability: 'https://schema.org/InStock',
+    priceValidUntil: '2026-12-31',
+    hasMerchantReturnPolicy: {
+      '@type': 'MerchantReturnPolicy',
+      merchantReturnDays: 60,
+      returnFees: 'https://schema.org/FreeReturn',
+      returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+    },
+    shippingDetails: {
+      '@type': 'OfferShippingDetails',
+      shippingRate: { '@type': 'MonetaryAmount', value: '0', currency: 'USD' },
+      deliveryTime: {
+        '@type': 'ShippingDeliveryTime',
+        transitTime: { '@type': 'QuantitativeValue', minValue: 3, maxValue: 5, unitCode: 'DAY' },
+      },
+    },
+  },
+};
+
+const artPaths: Record<string, string> = {
+  waves: 'M8 40 Q 20 30, 32 40 T 56 40 T 80 40 T 104 40 M8 54 Q 20 44, 32 54 T 56 54 T 80 54 T 104 54 M8 26 Q 20 16, 32 26 T 56 26 T 80 26 T 104 26',
+  sun: 'M56 16 v10 M56 54 v10 M28 40 h-10 M94 40 h-10 M36 20 l6 8 M76 60 l-6 -8 M76 20 l-6 8 M36 60 l6 -8 M56 28 a12 12 0 1 0 0.1 0',
+  diamond: 'M56 12 L88 40 L56 68 L24 40 Z M56 24 L76 40 L56 56 L36 40 Z',
+  shell: 'M56 64 C 20 64, 20 22, 56 16 C 92 22, 92 64, 56 64 Z M56 16 v48 M38 20 L48 62 M74 20 L64 62',
+  stripes: 'M16 20 h80 M16 32 h80 M16 44 h80 M16 56 h80',
+  spiral: 'M56 40 a4 4 0 0 1 8 0 a10 10 0 0 1 -16 8 a16 16 0 0 1 8 -28 a24 24 0 0 1 16 40 a32 32 0 0 1 -48 -24',
+};
+---
+
+<Base title={content.meta.title_tag} description={content.meta.meta_description} jsonLd={jsonLd}>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="band-nav">
+    <a class="wordmark" href="#top">{brand.logo_text}</a>
+    <p class="nav-ticker" aria-hidden="true">{brand.ticker}</p>
+    <nav class="nav-links" aria-label="Page">
+      <a href="#library">LIBRARY</a>
+      <a href="#provenance">PROVENANCE</a>
+      <a href="#buy">CART / 0</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-lead">
+        <p class="mono meta-type" data-metatype>{hero.eyebrow}</p>
+        <h1 id="hero-title" class="hero-title"><span class="mask"><span class="mask-inner">{hero.headline}</span></span></h1>
+        <p class="hero-sub">{hero.subhead}</p>
+        <p class="stamp" aria-hidden="true">{hero.stamp}</p>
+      </div>
+
+      <aside class="buybox" id="buy" data-buybox aria-label="Purchase">
+        <h2 class="buybox-name">{buy_box.name}</h2>
+        <p class="buybox-what">{buy_box.what}</p>
+        <p class="buybox-price"><strong data-price>{buy_box.price}</strong> <span class="mono">{buy_box.unit_math}</span></p>
+        <fieldset class="cadence-toggle">
+          <legend class="mono">HOW OFTEN</legend>
+          <label><input type="radio" name="cadence" value="once" checked /> <span>{buy_box.onetime_label}, {buy_box.price}</span></label>
+          <label><input type="radio" name="cadence" value="standing" /> <span>{buy_box.subscription.label}, {buy_box.subscription.price} every 12 weeks</span></label>
+        </fieldset>
+        <p class="mono cadence-note" data-cadence-note hidden>{buy_box.subscription.note}</p>
+        <button class="btn-buy" type="button" data-addcart>{buy_box.cta_label} <span data-btn-price>{buy_box.price}</span></button>
+        {buy_box.risk_reducers.map((r) => <p class="mono risk">{r}</p>)}
+      </aside>
+    </section>
+
+    <section class="library" id="library" aria-labelledby="library-title">
+      <div class="reg reg-tl" aria-hidden="true"></div>
+      <div class="reg reg-tr" aria-hidden="true"></div>
+      <div class="reg reg-bl" aria-hidden="true"></div>
+      <div class="reg reg-br" aria-hidden="true"></div>
+      <h2 id="library-title" class="library-title"><span class="lib-word">The Library</span> <span class="mono">6 RECIPES / 6 COASTS</span></h2>
+      <ol class="index" data-index>
+        {tins.map((t, i) => (
+          <li class="row" data-row data-art={t.art} data-no={t.no} style={`--row:${i}`}>
+            <button class="row-line" type="button" aria-expanded="false">
+              <span class="mono row-no">{t.no}</span>
+              <span class="row-name">{t.name}</span>
+              <span class="mono row-meta">{t.meta}</span>
+            </button>
+            <div class="drawer" hidden>
+              <figure class="mount">
+                <svg viewBox="0 0 112 80" role="img" aria-label={`Tin art for ${t.name}`}>
+                  <rect x="4" y="4" width="104" height="72" rx="8" fill="none" stroke="#141414" stroke-width="2" />
+                  <path d={artPaths[t.art]} fill="none" stroke="#002FA7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <figcaption class="mono">FIG. {t.no} / {t.name.toUpperCase()}</figcaption>
+              </figure>
+              <p class="drawer-note">{t.note}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <p class="margin-ticker mono" data-ticker aria-hidden="true">TIN 001 / 006</p>
+
+    <section class="prose" aria-labelledby="sensory-title" data-reveal>
+      <h2 id="sensory-title">{sections.sensory.title} <span class="mono">MINUTE 01 / MONTH 06</span></h2>
+      <p class="sensory">{sections.sensory.body}</p>
+    </section>
+
+    <section class="prose" id="provenance" aria-labelledby="prov-title" data-reveal>
+      <h2 id="prov-title">{sections.provenance.title} <span class="mono">BOATS / METHODS / PLACES</span></h2>
+      <p class="prov-note">{sections.provenance.note}</p>
+      <table class="manifest">
+        <thead>
+          <tr><th class="mono">TIN</th><th class="mono">METHOD</th><th class="mono">ORIGIN</th></tr>
+        </thead>
+        <tbody>
+          {sections.provenance.rows.map((r) => (
+            <tr>
+              <td>{r.component}</td>
+              <td>{r.detail}</td>
+              <td class="mono">{r.origin.toUpperCase()}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+
+    <section class="prose compare" aria-labelledby="compare-title" data-reveal>
+      <h2 id="compare-title">{sections.comparison.title} <span class="mono">FACTS ONLY</span></h2>
+      <div class="compare-cols">
+        <div>
+          <h3 class="mono">THE SUPERMARKET TIN</h3>
+          <p>{sections.comparison.theirs}</p>
+        </div>
+        <div>
+          <h3 class="mono">TIDESONG, BATCH 41</h3>
+          <p>{sections.comparison.ours}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose" aria-labelledby="proof-title" data-reveal>
+      <h2 id="proof-title">{sections.proof.title} <span class="mono">{sections.proof.aggregate.score} FROM {sections.proof.aggregate.count} BUYERS</span></h2>
+      <ol class="reviews">
+        {sections.proof.reviews.map((r, i) => (
+          <li class="review" style={`--row:${i}`}>
+            <p class="review-quote">"{r.quote}"</p>
+            <p class="mono review-meta">{r.name.toUpperCase()} / {r.city.toUpperCase()} / {r.detail.toUpperCase()} / {r.rating} OF 5</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="prose" aria-labelledby="cadence-title" data-reveal>
+      <h2 id="cadence-title">{sections.cadence.title} <span class="mono">YOUR CALL</span></h2>
+      <div class="cadence-cols">
+        <div>
+          <h3 class="mono">{sections.cadence.onetime.label.toUpperCase()}</h3>
+          <p class="cadence-price">{sections.cadence.onetime.price}</p>
+          <p>{sections.cadence.onetime.line}</p>
+        </div>
+        <div>
+          <h3 class="mono">{sections.cadence.standing.label.toUpperCase()}</h3>
+          <p class="cadence-price">{sections.cadence.standing.price}</p>
+          <p>{sections.cadence.standing.line}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose" id="faq" aria-labelledby="faq-title" data-reveal>
+      <h2 id="faq-title">{sections.faq.title} <span class="mono">05 ITEMS</span></h2>
+      <div class="faqs">
+        {sections.faq.items.map((f, i) => (
+          <details class="faq">
+            <summary><span class="mono faq-no">{String(i + 1).padStart(2, '0')}</span> {f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <section class="final" aria-label="Add to cart" data-reveal>
+      <p class="final-line">{sections.cta_final.line}</p>
+      <button class="final-row mono" type="button" data-addcart>{sections.cta_final.row_label}</button>
+      <p class="mono final-risks">{buy_box.risk_reducers[0]} &middot; {buy_box.risk_reducers[1]}</p>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <ol class="colophon-index">
+      {footer.links.map((l) => (
+        <li><a href={l.href}><span class="mono">{l.no}</span> {l.label}</a></li>
+      ))}
+    </ol>
+    <p class="mono colophon-line">{footer.colophon}</p>
+  </footer>
+
+  <div class="preview" data-preview aria-hidden="true"></div>
+
+  <div class="buybar mono" data-buybar hidden>
+    <span class="buybar-name">The Library</span>
+    <span class="buybar-price">$68</span>
+    <button class="buybar-cta" type="button" data-addcart>Add</button>
+  </div>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

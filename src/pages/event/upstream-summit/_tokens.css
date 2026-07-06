@@ -1,0 +1,34 @@
+/* 13-brutalist-poster tokens, base palette. Transcribed from docs/design-languages/13-brutalist-poster.md */
+:root {
+  /* Color */
+  --color-bg: #ffffff;
+  --color-surface: #ffffff; /* no cards exist; surface equals bg by decree */
+  --color-ink: #000000;
+  --color-ink-soft: #444444;
+  --color-accent: #0000ee; /* 1994 link blue: every interactive element */
+  --color-accent-ink: #ffffff;
+  --color-line: #000000;
+  --color-highlight: #ffff00; /* highlighter pen; inline text runs only */
+
+  /* Type */
+  --font-display: 'Bebas Neue', 'Arial Narrow', sans-serif;
+  --font-body: 'Libre Franklin', 'Helvetica Neue', sans-serif;
+  --font-mono: unset;
+  --scale-hero: clamp(4.5rem, 16vw, 15rem);
+  --scale-h2: clamp(2.4rem, 6vw, 5rem);
+  --scale-h3: 1.5rem;
+  --scale-body: 1.0625rem;
+  --scale-small: 0.8125rem;
+
+  /* Space and shape */
+  --space-unit: 0.5rem;
+  --radius-interactive: 0;
+  --radius-surface: 0;
+  --line-weight: 2px;
+
+  /* Motion: the easing is NO easing */
+  --ease-signature: steps(1, end);
+  --dur-fast: 0ms;
+  --dur-base: 0ms;
+  --dur-slow: 0ms;
+}

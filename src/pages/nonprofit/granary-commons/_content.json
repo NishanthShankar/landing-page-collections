@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "product_name": "Granary Commons",
+    "product_category": "nonprofit",
+    "page_type": "nonprofit",
+    "design_language": "23-midcentury-annual",
+    "title_tag": "Granary Commons: the county that mills its own flour",
+    "meta_description": "A community grain bank and stone mill in Alder County, Ohio. 38,412 pounds milled last year. Surplus grain in, neighborhood flour out."
+  },
+  "brand": {
+    "logo_text": "Granary Commons",
+    "tagline": "A community grain bank and mill, Alder County, Ohio"
+  },
+  "org": {
+    "founded": "2017",
+    "ein": "47-2210583",
+    "area": "Alder County, Ohio",
+    "risk_reducer": "84 cents of every dollar reaches programs. EIN 47-2210583, donations tax deductible."
+  },
+  "hero": {
+    "eyebrow": "A COMMUNITY GRAIN BANK AND MILL / ALDER COUNTY, OHIO",
+    "headline": "The county that mills its own flour",
+    "subhead": "Sixty-one growers deposit surplus grain. One stone mill turns it into flour for the bakeries and the pantry shelf. The ledger is public and the bread is close by.",
+    "proof_atom": "38,412 lb milled in 2025",
+    "cta_primary": { "label": "Fund the winter mill days", "href": "#donate" },
+    "media": { "kind": "illustration", "src": "inline", "alt": "Geometric plate of a millstone at sunrise" }
+  },
+  "sections": [
+    {
+      "id": "stakes",
+      "kind": "stakes",
+      "opener": "THE SITUATION",
+      "body": "Grain grows here and flour does not. The gap between those two facts is what this organization exists to close.",
+      "numbers": [
+        { "value": "41,200", "unit": "lb", "label": "surplus county grain that went to waste the year before we opened", "source_line": "FIG. 01 / COUNTY EXTENSION SURVEY, 2016" },
+        { "value": "74", "unit": "miles", "label": "to the nearest commercial mill that takes small lots", "source_line": "FIG. 02 / STATE MILLING DIRECTORY" },
+        { "value": "3", "unit": "of 5", "label": "county bakeries closed since 2019, all citing flour freight costs", "source_line": "FIG. 03 / CHAMBER OF COMMERCE LEDGER" }
+      ]
+    },
+    {
+      "id": "theory",
+      "kind": "theory_of_change",
+      "opener": "HOW GRAIN BECOMES BREAD",
+      "steps": [
+        { "title": "Deposit", "body": "Growers bring surplus grain to the bank: a bucket from a garden plot or a truck bed from a field edge. It is weighed and credited to their name.", "artifact": "61 depositors on the 2025 ledger" },
+        { "title": "Grade and store", "body": "Every lot is moisture-tested and graded, then binned by grain. Storage is the expensive, invisible step that donations actually buy.", "artifact": "4 bins, 22 tons capacity" },
+        { "title": "Mill days", "body": "The stone mill runs every Tuesday and the first Saturday of the month. Volunteers run the day; a paid miller keeps the stones honest.", "artifact": "58 mill days in 2025" },
+        { "title": "Flour moves", "body": "Depositors draw flour against their credit. The rest goes to two pay-what-you-can bakeries and the county pantry shelf, priced at cost or below.", "artifact": "9 partner shelves and ovens" }
+      ]
+    },
+    {
+      "id": "equivalences",
+      "kind": "equivalences",
+      "opener": "WHAT A GIFT BUYS",
+      "items": [
+        { "amount": 18, "outcome": "one 25 lb sack milled, bagged, and delivered", "basis": "2025 per-sack operating cost, all-in" },
+        { "amount": 60, "outcome": "one grower's harvest graded and stored for a season", "basis": "bin space, testing, and insurance per average lot" },
+        { "amount": 150, "outcome": "a full public mill day, about 640 lb of flour", "basis": "miller's day rate plus power and maintenance reserve" }
+      ]
+    },
+    {
+      "id": "transparency",
+      "kind": "transparency",
+      "opener": "WHERE MONEY GOES",
+      "allocation": [
+        { "label": "Programs: storage, milling, delivery", "pct": 78 },
+        { "label": "Mill upkeep and stone dressing", "pct": 13 },
+        { "label": "Administration", "pct": 9 }
+      ],
+      "milled_by_year": [
+        { "year": "2021", "lb": 9840 },
+        { "year": "2022", "lb": 16300 },
+        { "year": "2023", "lb": 24750 },
+        { "year": "2024", "lb": 31080 },
+        { "year": "2025", "lb": 38412 }
+      ],
+      "artifacts": [
+        { "label": "2025 harvest report (PDF)", "href": "#" },
+        { "label": "Board, bylaws, and minutes", "href": "#" },
+        { "label": "IRS Form 990, three years", "href": "#" }
+      ]
+    },
+    {
+      "id": "voices",
+      "kind": "voices",
+      "opener": "TWO VOICES FROM THE LEDGER",
+      "quotes": [
+        { "quote": "I gave for two years before I ever visited. The ledger they publish matched the flour on the shelf, sack for sack. That is why I moved to a monthly gift.", "name": "Miriam Kowalcik", "role": "Donor since 2022", "kind": "donor" },
+        { "quote": "I brought in three hundred pounds of rye I could not sell. It came back as bread on my own street. I run the scale on Tuesdays now.", "name": "Ray Otero", "role": "Depositor and volunteer, 2021 to present", "kind": "community" }
+      ]
+    },
+    {
+      "id": "donate_box",
+      "kind": "donate_box",
+      "heading": "Fund the winter mill days",
+      "presets": [10, 25, 60, 150],
+      "anchor_index": 2,
+      "custom": true,
+      "cadence": {
+        "default": "once",
+        "monthly_line": "Monthly gifts let us book mill days a season ahead."
+      },
+      "echo": {
+        "10": "keeps the moisture meter calibrated for a month",
+        "25": "bags and labels a whole mill day's flour",
+        "60": "grades and stores one grower's harvest for a season",
+        "150": "funds a full public mill day, about 640 lb of flour"
+      },
+      "risk_reducer": "84 cents of every dollar reaches programs. EIN 47-2210583, donations tax deductible. Recurring gifts cancel any month, one click."
+    },
+    {
+      "id": "urgency",
+      "kind": "urgency",
+      "deadline": "2026-12-01",
+      "match": { "source": "the Alder Mill Trust", "cap": "$32,000" },
+      "line": "Every gift is doubled until December 1, matched by the Alder Mill Trust up to $32,000."
+    },
+    {
+      "id": "cta_final",
+      "kind": "cta_final",
+      "line": "Surplus grain in, neighborhood flour out. Your gift pays for the middle.",
+      "secondary": { "label": "Volunteer on a mill day", "href": "#" }
+    }
+  ],
+  "footer": {
+    "registration": "Granary Commons is a registered 501(c)(3), EIN 47-2210583. Founded 2017.",
+    "contact": "The Mill House, 12 Race Street, Alder, Ohio. Tuesdays, or by the newsletter.",
+    "links": [
+      { "label": "2025 harvest report", "href": "#" },
+      { "label": "Board and governance", "href": "#" },
+      { "label": "Depositor handbook", "href": "#" },
+      { "label": "Newsletter", "href": "#" }
+    ],
+    "colophon": "PRINTED IN AN EDITION OF ONE / SET IN LEAGUE SPARTAN AND ALEGREYA SANS"
+  }
+}

@@ -1,0 +1,272 @@
+---
+// PAGE: mobile-app-025 / night-bell
+// PRODUCT: Night Bell, an on-call alerting app that holds low-severity pages overnight and rings through for real incidents.
+// MEMORABLE: the hero is a live bench of instrument panels quietly holding pages while you read, beside a phone that sleeps.
+// HERO ARCHETYPE: A (asymmetric split 7/5), checked against catalogue.json
+// MOTION: entrance=assembly (T01 40ms steps + T02 headline + T05 stat count) | scroll=T11 sparkline draw, T12 pinned incident walkthrough | micro=detent buttons, panel lift, T22 underlines, faq disclosure | signature=detach-and-dock digest tile; live feed panel (singular)
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource/familjen-grotesk/400.css';
+import '@fontsource/familjen-grotesk/500.css';
+import '@fontsource/familjen-grotesk/700.css';
+import '@fontsource/fira-code/400.css';
+import '@fontsource/fira-code/500.css';
+
+const { brand, hero, hero_panels, sections, cta_final, footer } = content;
+const moments = sections.find((s) => s.kind === 'moment_group');
+const walk = sections.find((s) => s.kind === 'rail');
+const depth = sections.find((s) => s.kind === 'depth');
+const proof = sections.find((s) => s.kind === 'proof');
+const privacy = sections.find((s) => s.kind === 'privacy');
+const faq = sections.find((s) => s.kind === 'faq');
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'MobileApplication',
+  name: content.meta.product_name,
+  operatingSystem: 'iOS, Android',
+  applicationCategory: 'DeveloperApplication',
+  description: content.meta.meta_description,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+};
+---
+
+<Base title={content.meta.title_tag} description={content.meta.meta_description} jsonLd={jsonLd}>
+  <header class="rail">
+    <span class="wordmark">{brand.logo_text}</span>
+    <nav class="rail-nav" aria-label="Page">
+      <a href="#moments">Moments</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <span class="status-chip"><i class="lamp lamp-positive" aria-hidden="true"></i>{brand.status_chip}</span>
+    <a class="btn btn-primary rail-cta" href="#get">Download</a>
+  </header>
+
+  <main>
+    <section class="hero" id="get" aria-labelledby="hero-headline">
+      <div class="hero-copy">
+        <p class="microlabel" data-reveal style="--ri: 0">{hero.eyebrow}</p>
+        <h1 class="headline" id="hero-headline">
+          <span class="mask"><span class="mask-inner">The pager that</span></span>
+          <span class="mask"><span class="mask-inner">respects sleep.</span></span>
+        </h1>
+        <p class="subhead" data-reveal style="--ri: 1">{hero.subhead}</p>
+        <div class="badges" data-reveal style="--ri: 2">
+          <a class="badge" href="#get" aria-label="Download Night Bell on the App Store">
+            <span class="badge-pre">Download on the</span>
+            <span class="badge-store">App Store</span>
+          </a>
+          <a class="badge" href="#get" aria-label="Get Night Bell on Google Play">
+            <span class="badge-pre">Get it on</span>
+            <span class="badge-store">Google Play</span>
+          </a>
+        </div>
+        <p class="reducer" data-reveal style="--ri: 3">{hero.risk_reducer}</p>
+      </div>
+
+      <div class="hero-bench" aria-label="Night Bell, tonight, shown as live panels">
+        <div class="phone panel-rise" style="--pi: 0">
+          <div class="phone-screen">
+            <div class="phone-status"><span>{hero.frame_screen.clock}</span><span class="phone-cam" aria-hidden="true"></span><span>on call</span></div>
+            <p class="screen-title">{hero.frame_screen.shield_line}</p>
+            <p class="screen-sub">{hero.frame_screen.watched_line}</p>
+            <ul class="screen-list">
+              {hero.frame_screen.held.map((h) => (
+                <li><span class="sev">{h.sev}</span>{h.line}</li>
+              ))}
+            </ul>
+            <p class="screen-foot">held for the 07:00 digest</p>
+          </div>
+        </div>
+
+        <div class="panel panel-stat panel-rise" style="--pi: 1">
+          <p class="microlabel">{hero_panels.stat.label}</p>
+          <p class="stat"><span class="stat-num" data-count={hero_panels.stat.value}>4,182</span></p>
+          <p class="delta mono">{hero_panels.stat.delta}</p>
+        </div>
+
+        <div class="panel panel-spark panel-rise" style="--pi: 2">
+          <p class="microlabel">{hero_panels.spark.label}</p>
+          <svg class="spark" viewBox="0 0 220 56" aria-hidden="true">
+            <polyline class="spark-line" points="4,18 30,26 56,22 82,40 108,34 134,44 160,38 186,48 216,44" fill="none" stroke-width="2"></polyline>
+          </svg>
+          <p class="mono note">{hero_panels.spark.note}</p>
+        </div>
+
+        <div class="panel panel-feed panel-rise" style="--pi: 3" id="feed" data-pool={JSON.stringify(hero_panels.feed_pool)}>
+          <p class="microlabel">{hero_panels.feed_label} <span class="feed-paused mono" hidden>paused</span></p>
+          <ul class="log" id="feed-log">
+            {hero_panels.feed_seed.map((l) => <li class="mono">{l}</li>)}
+          </ul>
+        </div>
+
+        <div class="panel panel-detached panel-rise" style="--pi: 4" id="digest-tile">
+          <p class="microlabel">{hero_panels.detached.label} <span class="mono detached-note">{hero_panels.detached.note}</span></p>
+          <p class="digest-line mono">{hero_panels.detached.lines.join(' / ')}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="moments" id="moments" aria-labelledby="moments-title">
+      <h2 class="section-title" id="moments-title" data-reveal style="--ri: 0">{moments.title}</h2>
+      {moments.moments.map((m, i) => (
+        <article class:list={['moment', `moment-${i}`]}>
+          <div class="moment-copy" data-reveal style="--ri: 1">
+            <p class="microlabel time">{m.time_label}</p>
+            <h3>{m.situation}</h3>
+            <p>{m.body}</p>
+          </div>
+          <div class="phone phone-small" data-reveal style="--ri: 2">
+            <div class="phone-screen">
+              <div class="phone-status"><span>{m.time_label.slice(0, 5)}</span><span class="phone-cam" aria-hidden="true"></span><span>&nbsp;</span></div>
+              <p class="screen-title">{m.screen.title}</p>
+              <ul class="screen-list plain">
+                {m.screen.lines.map((l) => <li>{l}</li>)}
+              </ul>
+            </div>
+          </div>
+        </article>
+      ))}
+    </section>
+
+    <section class="walkthrough" id="walkthrough" aria-labelledby="walk-title">
+      <div class="walk-sticky">
+        <div class="walk-head">
+          <h2 class="section-title" id="walk-title">{walk.title}</h2>
+          <p class="walk-intro">{walk.intro}</p>
+        </div>
+        <div class="walk-bench" data-state="0" id="walk-bench">
+          <ol class="walk-railmap mono" aria-hidden="true">
+            {walk.states.map((s, i) => <li class:list={[{ 'is-lit': i === 0 }]}>{s.label}</li>)}
+          </ol>
+          <div class="phone phone-small">
+            <div class="phone-screen">
+              {walk.states.map((s, i) => (
+                <div class:list={['walk-screen', { 'is-active': i === 0 }]} data-i={i}>
+                  <p class="screen-title">{s.screen_title}</p>
+                  <ul class="screen-list plain">
+                    {s.screen_lines.map((l) => <li>{l}</li>)}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div class="panel walk-log">
+            <p class="microlabel">decision log <i class:list={['lamp', 'walk-lamp']} aria-hidden="true"></i></p>
+            {walk.states.map((s, i) => (
+              <ul class:list={['log', 'walk-loglines', { 'is-active': i === 0 }]} data-i={i}>
+                {s.log.map((l) => <li class="mono">{l}</li>)}
+              </ul>
+            ))}
+          </div>
+        </div>
+      </div>
+      <ol class="walk-static">
+        {walk.states.map((s) => (
+          <li>
+            <strong class="mono">{s.label}</strong>
+            <span>{s.screen_title}: {s.screen_lines.join(', ')}</span>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="depth bench-open" id="depth" aria-labelledby="depth-title">
+      <div>
+        <h2 class="section-title" id="depth-title" data-reveal style="--ri: 0">{depth.title}</h2>
+        <p class="bench-prose" data-reveal style="--ri: 1">{depth.body}</p>
+        <p class="bench-prose soft" data-reveal style="--ri: 2">{depth.integrations_line}</p>
+      </div>
+      <div class="panel panel-policy" data-reveal style="--ri: 3">
+        <p class="microlabel">{depth.artifact_label}</p>
+        <ol class="log policy">
+          {depth.artifact_lines.map((l) => <li class="mono">{l}</li>)}
+        </ol>
+      </div>
+    </section>
+
+    <section class="proof" aria-labelledby="proof-title">
+      <h2 class="section-title" id="proof-title" data-reveal style="--ri: 0">From the store reviews</h2>
+      <p class="rating mono" data-reveal style="--ri: 1">{proof.rating_line}</p>
+      <div class="reviews">
+        {proof.reviews.map((r, i) => (
+          <blockquote class="panel review" data-reveal style={`--ri: ${i + 2}`}>
+            <p>{r.quote}</p>
+            <footer class="mono">@{r.handle}</footer>
+          </blockquote>
+        ))}
+      </div>
+      <p class="press" data-reveal style="--ri: 4">
+        <span>&ldquo;{proof.press[0].quote}&rdquo;</span>
+        <cite>{proof.press[0].outlet}</cite>
+      </p>
+    </section>
+
+    <section class="privacy bench-open" id="privacy" aria-labelledby="privacy-title">
+      <div>
+        <h2 class="section-title" id="privacy-title" data-reveal style="--ri: 0">{privacy.title}</h2>
+        <p class="bench-prose" data-reveal style="--ri: 1">{privacy.note}</p>
+      </div>
+      <div class="panel panel-privacy" data-reveal style="--ri: 2">
+        <div class="privacy-col">
+          <p class="microlabel">collected</p>
+          <ul class="log">
+            {privacy.collected.map((c) => <li class="mono"><i class="lamp lamp-accent" aria-hidden="true"></i>{c}</li>)}
+          </ul>
+        </div>
+        <div class="privacy-col">
+          <p class="microlabel">not collected</p>
+          <ul class="log">
+            {privacy.not_collected.map((c) => <li class="mono"><i class="lamp lamp-positive" aria-hidden="true"></i>{c}</li>)}
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <h2 class="section-title" id="faq-title" data-reveal style="--ri: 0">{faq.title}</h2>
+      {faq.items.map((item, i) => (
+        <details class="faq-item" data-reveal style={`--ri: ${i + 1}`}>
+          <summary>
+            <span>{item.q}</span>
+            <span class="faq-mark mono" aria-hidden="true">+</span>
+          </summary>
+          <p>{item.a}</p>
+        </details>
+      ))}
+    </section>
+
+    <section class="cta-final" aria-labelledby="cta-title">
+      <h2 class="cta-headline" id="cta-title" data-reveal style="--ri: 0">{cta_final.headline}</h2>
+      <div class="badges" data-reveal style="--ri: 1">
+        <a class="badge" href="#get" aria-label="Download Night Bell on the App Store">
+          <span class="badge-pre">Download on the</span>
+          <span class="badge-store">App Store</span>
+        </a>
+        <a class="badge" href="#get" aria-label="Get Night Bell on Google Play">
+          <span class="badge-pre">Get it on</span>
+          <span class="badge-store">Google Play</span>
+        </a>
+      </div>
+      <p class="reducer" data-reveal style="--ri: 2">{cta_final.risk_reducer}</p>
+    </section>
+  </main>
+
+  <footer class="bench-end">
+    <div class="panel footer-panel">
+      <span class="wordmark">{brand.logo_text}</span>
+      <nav class="footer-links" aria-label="Footer">
+        {footer.links.map((l) => <a href={l.href}>{l.label}</a>)}
+      </nav>
+      <p class="mono footer-req">{footer.requirement_line}</p>
+      <p class="mono footer-build"><i class="lamp lamp-positive" aria-hidden="true"></i>{footer.build_line}</p>
+    </div>
+  </footer>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

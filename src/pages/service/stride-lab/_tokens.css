@@ -1,0 +1,36 @@
+/* 09-porcelain-air tokens, base palette. Transcribed from
+   docs/design-languages/09-porcelain-air.md. Do not invent values here. */
+:root {
+  --color-bg: #f6f7f9;
+  --color-surface: #ffffff;
+  --color-ink: #232a33;
+  --color-ink-soft: #6b7683;
+  --color-accent: #2b59c3;
+  --color-accent-ink: #f6f7f9;
+  --color-line: #e1e5ea;
+
+  --font-display: 'Hanken Grotesk Variable', 'Helvetica Neue', sans-serif;
+  --font-body: 'Hanken Grotesk Variable', 'Helvetica Neue', sans-serif;
+  --font-mono: 'Spline Sans Mono', monospace;
+  --scale-hero: clamp(3rem, 8.5vw, 7.5rem);
+  --scale-h2: clamp(1.75rem, 3.4vw, 2.75rem);
+  --scale-h3: 1.1875rem;
+  --scale-body: 1.0625rem;
+  --scale-small: 0.8125rem;
+
+  --space-unit: 0.5rem;
+  --radius-interactive: 10px;
+  --radius-surface: 18px;
+  --line-weight: 0.5px;
+
+  --ease-signature: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-base: 380ms;
+  --dur-slow: 900ms;
+
+  /* Language recipes (from the doc, verbatim values) */
+  --shadow-ambient: 0 1px 2px rgba(35, 42, 51, 0.04), 0 8px 24px rgba(35, 42, 51, 0.06), 0 24px 64px rgba(35, 42, 51, 0.07);
+  --shadow-hairline: 0 0 0 0.5px var(--color-line);
+  --btn-hover: #3767d6;
+  --error: #b3452e;
+}

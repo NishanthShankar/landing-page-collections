@@ -1,0 +1,30 @@
+/* SWAP POINT 2: design tokens. Language: 10-riso-print (default inks: blue + fluo pink). */
+:root {
+  --color-bg: #F4EDDE;
+  --color-surface: #F4EDDE;
+  --color-ink: #1A1A1A;
+  --color-ink-soft: #55524A;
+  --color-accent: #0078BF;
+  --color-accent-ink: #F4EDDE;
+  --color-ink-2: #FF48B0;
+  --color-line: #1A1A1A;
+
+  --font-display: 'Anton', 'Impact', sans-serif;
+  --font-body: 'Karla', 'Helvetica Neue', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+  --scale-hero: clamp(3.4rem, 11vw, 9.5rem);
+  --scale-h2: clamp(2rem, 4.5vw, 3.5rem);
+  --scale-h3: 1.25rem;
+  --scale-body: 1.0625rem;
+  --scale-small: 0.8125rem;
+
+  --space-unit: 0.5rem;
+  --radius-interactive: 0;
+  --radius-surface: 0;
+  --line-weight: 2px;
+
+  --ease-signature: cubic-bezier(0.6, 0, 0.3, 1);
+  --dur-fast: 120ms;
+  --dur-base: 260ms;
+  --dur-slow: 650ms;
+}

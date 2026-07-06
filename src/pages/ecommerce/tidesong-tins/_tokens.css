@@ -1,0 +1,29 @@
+/* 15-archive-index tokens, base palette (docs/design-languages/15-archive-index.md) */
+:root {
+  --color-bg: #F5F5F3;
+  --color-surface: #FFFFFF;
+  --color-ink: #141414;
+  --color-ink-soft: #6E6E6A;
+  --color-accent: #002FA7;
+  --color-accent-ink: #F5F5F3;
+  --color-line: #DCDCD6;
+
+  --font-display: 'Bodoni Moda Variable', 'Bodoni Moda', serif;
+  --font-body: 'Albert Sans', sans-serif;
+  --font-mono: 'Martian Mono', monospace;
+  --scale-hero: clamp(3rem, 9vw, 8rem);
+  --scale-h2: clamp(1.7rem, 3.4vw, 2.9rem);
+  --scale-h3: 1.1875rem;
+  --scale-body: 1.0625rem;
+  --scale-small: 0.75rem;
+
+  --space-unit: 0.5rem;
+  --radius-interactive: 2px;
+  --radius-surface: 0;
+  --line-weight: 1px;
+
+  --ease-signature: cubic-bezier(0.19, 1, 0.22, 1);
+  --dur-fast: 150ms;
+  --dur-base: 340ms;
+  --dur-slow: 750ms;
+}

@@ -1,0 +1,181 @@
+---
+// PAGE: prelaunch-010 / broadsheet-daily
+// PRODUCT: The Level, a slow-news morning paper: five edited stories on one printed sheet a day.
+// MEMORABLE: the page IS a broadsheet front page, and you subscribe by filling in a cut-out subscription slip.
+// HERO ARCHETYPE: D (editorial masthead), checked against catalogue.json
+// MOTION: entrance=T02+rule-draw+T05 edition tick | scroll=T10 role reveals, T11 ink chart, T15 progress rule | micro=T21 ink-soak, T22 underline, T25 slip focus | signature=T31 ink spread on submit
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource-variable/fraunces';
+import '@fontsource/newsreader/400.css';
+import '@fontsource/newsreader/500.css';
+import '@fontsource/newsreader/400-italic.css';
+
+const { brand, masthead, hero, sections, launch_window, footer } = content;
+const capture = sections.find((s) => s.kind === 'capture');
+const intrigue = sections.find((s) => s.kind === 'intrigue');
+const proof = sections.find((s) => s.kind === 'proof_atom');
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: content.meta.title_tag,
+  description: content.meta.meta_description,
+  potentialAction: {
+    '@type': 'RegisterAction',
+    target: 'https://landing-pages.example.com/prelaunch/broadsheet-daily/#slip',
+    name: capture.cta_label,
+  },
+};
+---
+
+<Base title={content.meta.title_tag} description={content.meta.meta_description} jsonLd={jsonLd}>
+  <header class="masthead">
+    <div class="dateline">
+      <span class="furniture">{masthead.dateline_left}</span>
+      <span class="furniture">
+        Vol. 01 / No.
+        <span
+          class="edition-no"
+          id="edition-no"
+          data-start={masthead.edition_number_start}
+          data-final={masthead.edition_number_final}>014</span
+        >
+      </span>
+    </div>
+    <p class="nameplate">
+      <span class="mask"><span class="mask-inner">{brand.logo_text}</span></span>
+    </p>
+    <div class="nameplate-rule" data-rule></div>
+  </header>
+
+  <div class="strip" id="strip" aria-hidden="true">
+    <span class="strip-name">{brand.logo_text}</span>
+    <span class="furniture">{launch_window.statement}</span>
+    <a class="strip-link" href="#slip">{capture.cta_label}</a>
+    <span class="strip-progress" id="strip-progress"></span>
+  </div>
+
+  <main>
+    <section class="lead" aria-labelledby="lead-headline">
+      <p class="kicker furniture" data-reveal style="--ri: 0">{hero.eyebrow}</p>
+      <h1 class="headline" id="lead-headline">
+        <span class="mask"><span class="mask-inner">News once a day,</span></span>
+        <span class="mask"><span class="mask-inner">on one sheet.</span></span>
+      </h1>
+      <p class="deck" data-reveal style="--ri: 1">{hero.subhead}</p>
+      <p class="byline furniture" data-reveal style="--ri: 2">{hero.byline}</p>
+
+      <form class="slip" id="slip" data-reveal style="--ri: 3" novalidate>
+        <p class="slip-cutline furniture" aria-hidden="true">
+          <svg viewBox="0 0 18 12" class="slip-scissors" aria-hidden="true">
+            <path
+              d="M4 2.2a1.7 1.7 0 1 0 1.4 2.7L16 10.5M4 9.8a1.7 1.7 0 1 1 1.4-2.7L16 1.5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.1"
+              stroke-linecap="round"></path>
+          </svg>
+          {capture.cut_line}
+        </p>
+        <p class="slip-label furniture">{capture.slip_label}</p>
+        <div class="slip-row">
+          <label class="slip-field">
+            <span class="furniture">{capture.field_label}</span>
+            <input type="email" name="email" autocomplete="email" required placeholder={capture.placeholder} />
+          </label>
+          <button class="slip-btn" type="submit"><span>{capture.cta_label}</span></button>
+        </div>
+        <p class="slip-reducer">{capture.risk_reducer}</p>
+        <div class="slip-ink" aria-hidden="true"></div>
+        <div class="slip-success" role="status" hidden>
+          <p class="slip-success-head">{capture.success.headline}</p>
+          <p class="slip-success-body">{capture.success.body}</p>
+        </div>
+      </form>
+    </section>
+
+    <section class="story" aria-labelledby="story-headline">
+      <div class="double-rule" data-rule-block></div>
+      <p class="kicker furniture" data-reveal style="--ri: 0">{intrigue.kicker}</p>
+      <h2 class="story-headline" id="story-headline" data-reveal style="--ri: 1">{intrigue.title}</h2>
+      <p class="byline furniture" data-reveal style="--ri: 2">{intrigue.byline}</p>
+
+      <div class="story-flow">
+        <div class="story-copy" data-reveal style="--ri: 3">
+          <p class="has-dropcap"><span class="dropcap" aria-hidden="true">E</span>{intrigue.body_1}</p>
+          <blockquote class="pull-quote">
+            <span class="pull-mark" aria-hidden="true">&ldquo;</span>{intrigue.pull_quote}
+          </blockquote>
+          <p>{intrigue.body_2}</p>
+          <p class="withheld"><em>{intrigue.withheld}</em></p>
+        </div>
+
+        <figure class="sheet" data-reveal style="--ri: 4">
+          <div class="sheet-page" role="img" aria-label="A reduced preview of the printed sheet: five stories above the fold and one chart below it">
+            <p class="sheet-name">The Level</p>
+            <div class="sheet-rule"></div>
+            <div class="sheet-cols" aria-hidden="true">
+              <div class="sheet-story">
+                <span class="sheet-slug">Rates hold; three banks blink</span>
+                <span class="sheet-line"></span><span class="sheet-line"></span><span class="sheet-line short"></span>
+              </div>
+              <div class="sheet-story">
+                <span class="sheet-slug">The harbour bill, plainly</span>
+                <span class="sheet-line"></span><span class="sheet-line short"></span>
+              </div>
+              <div class="sheet-story">
+                <span class="sheet-slug">Wheat, water, and Wednesday</span>
+                <span class="sheet-line"></span><span class="sheet-line"></span><span class="sheet-line short"></span>
+              </div>
+              <div class="sheet-story">
+                <span class="sheet-slug">A very quiet election</span>
+                <span class="sheet-line"></span><span class="sheet-line short"></span>
+              </div>
+              <div class="sheet-story">
+                <span class="sheet-slug">Letters: on reading less</span>
+                <span class="sheet-line short"></span>
+              </div>
+            </div>
+            <div class="sheet-fold furniture" aria-hidden="true">the fold</div>
+            <div class="sheet-figures" aria-hidden="true">
+              <span class="sheet-slug">The number that moved</span>
+              <svg class="sheet-chart" viewBox="0 0 200 56">
+                <polyline
+                  class="sheet-chart-line"
+                  points="4,44 32,40 60,46 88,28 116,32 144,18 172,22 196,8"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"></polyline>
+                <circle cx="196" cy="8" r="2.5" fill="currentColor"></circle>
+              </svg>
+            </div>
+          </div>
+          <figcaption class="furniture">{intrigue.artifact_caption}</figcaption>
+        </figure>
+      </div>
+      <p class="folio furniture" data-reveal style="--ri: 5">continued below</p>
+    </section>
+
+    <section class="proof" aria-label="About the editor">
+      <p class="fleuron" aria-hidden="true">&#8258;</p>
+      <p class="proof-line" data-reveal style="--ri: 0">{proof.text}</p>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <p class="colophon-name">{brand.logo_text}</p>
+    <div class="double-rule" data-rule-block></div>
+    <p class="colophon-launch">{launch_window.statement}</p>
+    <p class="furniture">
+      {footer.contact_label}: <a href={`mailto:${footer.contact}`}>{footer.contact}</a>
+    </p>
+    <p class="furniture">{footer.colophon}</p>
+  </footer>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

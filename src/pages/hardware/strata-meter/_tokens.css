@@ -1,0 +1,33 @@
+/* 04-terra-workshop tokens, base palette. Transcribed from the language doc. */
+:root {
+  --color-bg: #EDE4D2;
+  --color-surface: #F6F0E3;
+  --color-ink: #33291A;
+  --color-ink-soft: #7A6B52;
+  --color-accent: #5C6B3B;
+  --color-accent-ink: #F6F0E3;
+  --color-accent-2: #B0532B;
+  --color-line: #C8B999;
+
+  --font-display: 'Erode', Georgia, serif;
+  --font-body: 'Atkinson Hyperlegible', Verdana, sans-serif;
+  --font-mono: 'Courier Prime', monospace;
+  --scale-hero: clamp(2.8rem, 7.5vw, 6.5rem);
+  --scale-h2: clamp(1.75rem, 3vw, 2.5rem);
+  --scale-h3: 1.25rem;
+  --scale-body: 1.0625rem;
+  --scale-small: 0.8125rem;
+
+  --space-unit: 0.5rem;
+  --radius-interactive: 3px;
+  --radius-surface: 6px;
+  --line-weight: 1px;
+
+  --shadow-soft: 0 2px 10px rgba(51, 41, 26, 0.10);
+  --shadow-lift: 0 6px 18px rgba(51, 41, 26, 0.06);
+
+  --ease-signature: cubic-bezier(0.36, 0.64, 0.28, 0.99);
+  --dur-fast: 180ms;
+  --dur-base: 420ms;
+  --dur-slow: 1000ms;
+}

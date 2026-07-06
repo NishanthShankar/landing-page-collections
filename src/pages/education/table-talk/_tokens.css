@@ -1,0 +1,31 @@
+/* 24-sketch-margin tokens. Source: docs/design-languages/24-sketch-margin.md */
+:root {
+  --color-bg: #FCFBF7;
+  --color-surface: #FFFFFF;
+  --color-ink: #33302C;
+  --color-ink-soft: #7A756C;
+  --color-accent: #2B50D9;
+  --color-accent-ink: #FCFBF7;
+  --color-line: #E5E1D6;
+
+  --color-marker: #FFE95C;
+
+  --font-display: 'Shantell Sans Variable', 'Comic Neue', cursive;
+  --font-body: 'Mulish', 'Verdana', sans-serif;
+  --font-mono: var(--font-body);
+  --scale-hero: clamp(2.6rem, 7.5vw, 5.5rem);
+  --scale-h2: clamp(1.6rem, 3.2vw, 2.5rem);
+  --scale-h3: 1.1875rem;
+  --scale-body: 1.0625rem;
+  --scale-small: 0.8125rem;
+
+  --space-unit: 0.5rem;
+  --radius-interactive: 8px;
+  --radius-surface: 10px;
+  --line-weight: 1.5px;
+
+  --ease-signature: cubic-bezier(0.3, 0.1, 0.25, 1);
+  --dur-fast: 150ms;
+  --dur-base: 350ms;
+  --dur-slow: 800ms;
+}

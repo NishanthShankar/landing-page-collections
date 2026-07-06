@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "product_name": "Tidesong Tins",
+    "product_category": "ecommerce",
+    "page_type": "ecommerce",
+    "design_language": "15-archive-index",
+    "title_tag": "Tidesong Tins: a library of six coastal fish recipes",
+    "meta_description": "Line-caught fish sealed the week of catch. Six recipes, six coasts, one library. $68 the set. Ships free, 60-day returns on unopened tins."
+  },
+  "brand": {
+    "logo_text": "Tidesong Tins",
+    "tagline": "Conservas, catalogued",
+    "ticker": "LIBRARY OF 6 / EST. 2021 / BATCH 41"
+  },
+  "hero": {
+    "eyebrow": "CAT. NO. 2026-041 / CONSERVAS / LIBRARY OF SIX",
+    "headline": "Tidesong",
+    "subhead": "Six tins, six coasts. Line-caught fish, sealed the week it left the water, numbered like a good archive.",
+    "stamp": "BATCH 41 / SEALED 03.2026"
+  },
+  "buy_box": {
+    "name": "The Library, six tins",
+    "what": "One of each recipe below, boxed in order.",
+    "price": "$68",
+    "unit_math": "$68 / 6 tins, about $11.30 a tin",
+    "subscription": {
+      "label": "The standing order",
+      "cadence": "A fresh library every 12 weeks",
+      "price": "$61",
+      "note": "Skip or cancel anytime, from your account, no email required."
+    },
+    "onetime_label": "Once",
+    "cta_label": "Add the library",
+    "risk_reducers": [
+      "Ships free in the lower 48. Arrives in 3 to 5 days.",
+      "60-day returns on unopened tins. We pay the label."
+    ]
+  },
+  "tins": [
+    { "no": "001", "name": "Mackerel, Oak Smoked", "meta": "CORNWALL / HANDLINE / CIDER VINEGAR", "note": "Smoked over oak the morning after landing.", "art": "waves" },
+    { "no": "002", "name": "Sardines, Lemon and Bay", "meta": "BRITTANY / PURSE SEINE / OLIVE OIL", "note": "Packed by hand, four to six fish a tin.", "art": "sun" },
+    { "no": "003", "name": "Trout, Juniper Brine", "meta": "HIGHLANDS / FARM RAISED / SPRING WATER", "note": "Brined 18 hours in juniper and bay.", "art": "diamond" },
+    { "no": "004", "name": "Mussels in Escabeche", "meta": "GALICIA / ROPE GROWN / PAPRIKA", "note": "The classic, unchanged since our first batch.", "art": "shell" },
+    { "no": "005", "name": "Anchovy, Salt Cured", "meta": "CANTABRIA / SPRING CATCH / 14 MONTHS", "note": "Cured 14 months before filleting by knife.", "art": "stripes" },
+    { "no": "006", "name": "Octopus, Olive Oil", "meta": "AZORES / POT CAUGHT / SWEET PAPRIKA", "note": "Tenderized the old way, no tumbler.", "art": "spiral" }
+  ],
+  "sections": [
+    {
+      "id": "sensory",
+      "kind": "sensory",
+      "title": "Minute one",
+      "body": "The lid peels back with a click. Brine first, then oak smoke, then lemon. The mackerel lifts out whole, spine and all, and the oil underneath wants bread more than it wants a fork. A tin weighs 115 grams and outlasts a bad week: month six tastes like day one."
+    },
+    {
+      "id": "provenance",
+      "kind": "transparency",
+      "title": "Provenance",
+      "note": "Every tin prints its catch date, boat, and cannery on the base. The current batch reads as follows.",
+      "rows": [
+        { "component": "001 Mackerel", "detail": "Handline, day boat Merle II", "origin": "Newlyn, Cornwall" },
+        { "component": "002 Sardines", "detail": "Purse seine, night catch", "origin": "Douarnenez, Brittany" },
+        { "component": "003 Trout", "detail": "Cold spring raceways", "origin": "Sutherland, Highlands" },
+        { "component": "004 Mussels", "detail": "Rope grown, 18 months", "origin": "Ria de Arousa, Galicia" },
+        { "component": "005 Anchovy", "detail": "Spring catch, salt cured 14 months", "origin": "Santona, Cantabria" },
+        { "component": "006 Octopus", "detail": "Pot caught, hand cleaned", "origin": "Sao Miguel, Azores" },
+        { "component": "Olive oil, all tins", "detail": "Single estate, early harvest", "origin": "Alentejo, Portugal" }
+      ]
+    },
+    {
+      "id": "comparison",
+      "kind": "comparison",
+      "title": "Against the supermarket tin",
+      "theirs": "Skipjack netted at scale, cooked twice, packed by machine into whatever oil was cheapest that quarter. Fine. Honest, even. But built for price, not for the plate.",
+      "ours": "One species per coast, caught the slow way, cooked once, packed by hand the same week. The tin is the cellar: these improve for three years."
+    },
+    {
+      "id": "proof",
+      "kind": "proof",
+      "aggregate": { "score": "4.8", "count": "1,417" },
+      "title": "From the register",
+      "reviews": [
+        { "quote": "I bought it as a gift and kept it. Ordered a second library the same night.", "name": "Elena R.", "city": "Chicago", "detail": "verified, 3rd reorder", "rating": "5" },
+        { "quote": "The anchovies ended a ten-year Cantabrica loyalty. I did not expect that.", "name": "Marcus T.", "city": "Seattle", "detail": "verified", "rating": "5" },
+        { "quote": "Wish the octopus came in a bigger tin. That is the whole complaint.", "name": "Priya D.", "city": "Austin", "detail": "verified, standing order", "rating": "4" }
+      ]
+    },
+    {
+      "id": "cadence",
+      "kind": "subscription_math",
+      "title": "Once, or on a standing order",
+      "onetime": { "label": "The library, once", "price": "$68", "line": "Six tins, boxed in order. Yours in 3 to 5 days." },
+      "standing": { "label": "The standing order", "price": "$61 every 12 weeks", "line": "Same six tins, 10 percent kept off, first in line for new recipes. Skip or cancel from your account, no email required." }
+    },
+    {
+      "id": "faq",
+      "kind": "faq",
+      "title": "Notes and queries",
+      "items": [
+        { "q": "How long do the tins keep?", "a": "Three years from the sealed date printed on the base. The anchovies and mussels genuinely improve for the first eighteen months." },
+        { "q": "Is the fish sustainably caught?", "a": "Handline, pot, and rope methods for four of six recipes; the sardine seine is MSC certified. Boats and methods print on every tin." },
+        { "q": "Allergens?", "a": "Fish and molluscs, obviously. The escabeche contains paprika and vinegar; nothing else contains anything beyond fish, salt, oil, and the named aromatics." },
+        { "q": "How do returns work?", "a": "Unopened tins within 60 days: email the register, a prepaid label arrives, refund lands when the box does. Opened tins: tell us what went wrong and we make it right." },
+        { "q": "Do you ship abroad?", "a": "Lower 48 free, Alaska and Hawaii at $12. International is on the list for batch 45." }
+      ]
+    },
+    {
+      "id": "cta_final",
+      "kind": "cta_final",
+      "line": "Sealed the week of catch. Numbered like an archive. Better in month eighteen.",
+      "row_label": "ADD THE LIBRARY / $68 / SHIPS FREE"
+    }
+  ],
+  "footer": {
+    "links": [
+      { "no": "01", "label": "The library", "href": "#library" },
+      { "no": "02", "label": "Provenance", "href": "#provenance" },
+      { "no": "03", "label": "Notes and queries", "href": "#faq" },
+      { "no": "04", "label": "Add the library", "href": "#buy" }
+    ],
+    "colophon": "CAT. NO. 2026-041 / TIDESONG TINS / SET IN BODONI MODA AND MARTIAN MONO"
+  }
+}

@@ -1,0 +1,290 @@
+---
+/*
+PAGE: education-009 / packet-school
+PRODUCT: Packet School, an 8-week live network engineering cohort where every student builds and routes a homelab from week one.
+MEMORABLE: the syllabus is a split-flap departure board that re-flaps its routes as you scroll through the four legs of the course.
+HERO ARCHETYPE: F (console frame: the hero is a departure board slab, tilted 2deg in perspective, hall headline behind it)
+MOTION: entrance=T36 hero board flaps rows in, hall headline T01 rise; scroll=re-flap syllabus board (T36+T12) + platform ticker (T15) + T10 role reveals; micro=chevron single-steps, row status re-flaps on hover; signature=the split-flap system
+REDUCED MOTION: all flaps render final characters instantly; the flap-cell midline keeps the board reading as split-flap at rest.
+*/
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource/overpass/400.css';
+import '@fontsource/overpass/600.css';
+import '@fontsource/overpass/700.css';
+import '@fontsource/b612-mono/400.css';
+import '@fontsource/b612-mono/700.css';
+
+const sec = (id: string) => content.sections.find((s) => s.id === id) as any;
+const outcomes = sec('outcomes');
+const syllabus = sec('syllabus');
+const instructor = sec('instructor');
+const format = sec('format');
+const proof = sec('proof');
+const pricing = sec('pricing');
+const faq = sec('faq');
+const ctaFinal = sec('cta_final');
+
+const DEST_W = 28;
+const cells = (text: string, width: number) =>
+  text.toUpperCase().padEnd(width).slice(0, width).split('');
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Course',
+  name: 'Network Engineering Fundamentals',
+  description: content.meta.meta_description,
+  provider: { '@type': 'Organization', name: content.meta.product_name },
+  hasCourseInstance: {
+    '@type': 'CourseInstance',
+    courseMode: 'Online',
+    startDate: content.logistics.start_date,
+    courseSchedule: {
+      '@type': 'Schedule',
+      repeatFrequency: 'Weekly',
+      repeatCount: 8,
+      byDay: 'https://schema.org/Tuesday',
+    },
+  },
+  offers: { '@type': 'Offer', price: '780', priceCurrency: 'USD', category: 'Paid' },
+};
+---
+
+<Base title={content.meta.title_tag} description={content.meta.meta_description} jsonLd={jsonLd}>
+  <header class="gantry">
+    <a class="gantry-mark" href="#top">{content.brand.logo_text}</a>
+    <nav class="gantry-links" aria-label="Page sections">
+      <a class="plate" href="#syllabus">Syllabus</a>
+      <a class="plate" href="#instructor">Instructor</a>
+      <a class="plate" href="#pricing">Fares</a>
+      <a class="plate" href="#faq">FAQ</a>
+      <a class="plate plate-amber" href="#pricing">Enroll<svg class="chev" viewBox="0 0 10 12" aria-hidden="true"><path d="M2 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO: archetype F, the departure board is the console frame -->
+    <section class="hero">
+      <p class="eyebrow" data-reveal style="--reveal-index:0">{content.hero.eyebrow}</p>
+      <h1 class="hero-headline" data-reveal style="--reveal-index:1">{content.hero.headline}</h1>
+      <p class="hero-subhead" data-reveal style="--reveal-index:2">{content.hero.subhead}</p>
+
+      <div class="board hero-board" data-flap-entrance>
+        <p class="board-caption plate">{content.hero.board_caption}</p>
+        <div class="board-head" aria-hidden="true">
+          <span>Week</span><span>Destination</span><span>Gate</span><span>Status</span>
+        </div>
+        {content.hero.board_rows.map((row: any) => (
+          <div class="board-row" role="text" aria-label={`${row.time}: ${row.destination}, ${row.gate}, ${row.status}`}>
+            <span class="cell-group group-time" aria-hidden="true">{cells(row.time, 5).map((ch) => <span class="cell">{ch === ' ' ? ' ' : ch}</span>)}</span>
+            <span class="cell-group group-dest" aria-hidden="true">{cells(row.destination, DEST_W).map((ch) => <span class="cell cell-ink">{ch === ' ' ? ' ' : ch}</span>)}</span>
+            <span class="cell-group group-gate" aria-hidden="true">{cells(row.gate, 6).map((ch) => <span class="cell">{ch === ' ' ? ' ' : ch}</span>)}</span>
+            <span class:list={['cell-group', 'group-status', { 'is-go': row.status === 'ON TIME' }]} aria-hidden="true">{cells(row.status, 8).map((ch) => <span class="cell">{ch === ' ' ? ' ' : ch}</span>)}</span>
+          </div>
+        ))}
+        <div class="safety-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="logistics" data-reveal style="--reveal-index:3">
+        <span class="plate">{content.logistics.start_label}</span>
+        <span class="plate">{content.logistics.duration}</span>
+        <span class="plate">{content.logistics.hours}</span>
+        <span class="plate">{content.logistics.live}</span>
+      </div>
+
+      <div class="actions" data-reveal style="--reveal-index:4">
+        <a class="btn" href={content.hero.cta_primary.href}>{content.hero.cta_primary.label}<svg class="chev" viewBox="0 0 10 12" aria-hidden="true"><path d="M2 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+        <a class="btn btn-quiet" href={content.hero.cta_secondary.href}>{content.hero.cta_secondary.label}</a>
+        <p class="risk">{content.hero.risk_reducer}</p>
+      </div>
+    </section>
+
+    <!-- OUTCOMES -->
+    <section class="hall" data-hall="01" aria-labelledby="outcomes-h">
+      <p class="plate section-plate" data-reveal style="--reveal-index:0">{outcomes.plate}</p>
+      <h2 class="h2" id="outcomes-h" data-reveal style="--reveal-index:1">{outcomes.heading}</h2>
+      <ul class="arrivals">
+        {outcomes.artifacts.map((a: any, i: number) => (
+          <li class="arrival" data-reveal style={`--reveal-index:${i + 2}`}>
+            <span class="platform-circle" aria-hidden="true">{a.num}</span>
+            <p>{a.text}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <!-- SYLLABUS: the re-flap board (T36 + T12) plus the printed timetable -->
+    <section class="hall syllabus" id="syllabus" data-hall="02" aria-labelledby="syllabus-h">
+      <p class="plate section-plate" data-reveal style="--reveal-index:0">{syllabus.plate}</p>
+      <h2 class="h2" id="syllabus-h" data-reveal style="--reveal-index:1">{syllabus.heading}</h2>
+      <p class="hall-note" data-reveal style="--reveal-index:2">{syllabus.note}</p>
+
+      <div class="reflap-wrap" data-chapters={JSON.stringify(syllabus.chapters)}>
+        <div class="reflap-sticky">
+          <div class="board reflap-board">
+            <p class="board-caption plate" data-chapter-label>{syllabus.chapters[0].label}</p>
+            <div class="board-head" aria-hidden="true">
+              <span>Train</span><span>Destination</span><span>Gate</span><span>Length</span>
+            </div>
+            {syllabus.chapters[0].rows.map((row: any) => (
+              <div class="board-row" data-reflap-row>
+                <span class="cell-group group-time" aria-hidden="true">{cells(row.time, 5).map((ch) => <span class="cell">{ch === ' ' ? ' ' : ch}</span>)}</span>
+                <span class="cell-group group-dest" aria-hidden="true">{cells(row.destination, DEST_W).map((ch) => <span class="cell cell-ink">{ch === ' ' ? ' ' : ch}</span>)}</span>
+                <span class="cell-group group-gate" aria-hidden="true">{cells(row.gate, 6).map((ch) => <span class="cell">{ch === ' ' ? ' ' : ch}</span>)}</span>
+                <span class="cell-group group-status" aria-hidden="true">{cells(row.status, 8).map((ch) => <span class="cell">{ch === ' ' ? ' ' : ch}</span>)}</span>
+              </div>
+            ))}
+            <div class="safety-line" aria-hidden="true"></div>
+          </div>
+        </div>
+        {syllabus.chapters.map((_: any, i: number) => <div class="reflap-stop" data-chapter-stop={i}></div>)}
+      </div>
+
+      <h3 class="h3 timetable-h" data-reveal style="--reveal-index:0">The full timetable</h3>
+      <table class="timetable">
+        <thead>
+          <tr><th>Week</th><th>Lessons</th><th>Workload</th></tr>
+        </thead>
+        <tbody>
+          {syllabus.timetable.map((row: any) => (
+            <tr>
+              <td class="tt-week">{row.week}</td>
+              <td>{row.lessons}</td>
+              <td class="tt-load">{row.workload}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <div class="actions" data-reveal style="--reveal-index:1">
+        <a class="btn" href="#pricing">{pricing.cta.label}<svg class="chev" viewBox="0 0 10 12" aria-hidden="true"><path d="M2 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+        <p class="risk">{pricing.date_atom}</p>
+      </div>
+    </section>
+
+    <!-- INSTRUCTOR -->
+    <section class="hall" id="instructor" data-hall="03" aria-labelledby="instructor-h">
+      <p class="plate section-plate" data-reveal style="--reveal-index:0">{instructor.plate}</p>
+      <h2 class="h2" id="instructor-h" data-reveal style="--reveal-index:1">{instructor.heading}</h2>
+      <div class="instructor-grid">
+        <ul class="facts">
+          {instructor.facts.map((f: string, i: number) => (
+            <li data-reveal style={`--reveal-index:${i + 2}`}>{f}</li>
+          ))}
+        </ul>
+        <div class="candid" data-reveal style="--reveal-index:3">
+          <p>&ldquo;{instructor.candid}&rdquo;</p>
+          <p class="not-covered">{instructor.not_covered}</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMAT -->
+    <section class="hall" data-hall="04" aria-labelledby="format-h">
+      <p class="plate section-plate" data-reveal style="--reveal-index:0">{format.plate}</p>
+      <h2 class="h2" id="format-h" data-reveal style="--reveal-index:1">{format.heading}</h2>
+      <div class="board rhythm-board" data-reveal style="--reveal-index:2">
+        {format.rhythm.map((r: any) => (
+          <div class="rhythm-row">
+            <span class="rhythm-time">{r.time}</span>
+            <span class="rhythm-item">{r.item}</span>
+          </div>
+        ))}
+        <div class="safety-line" aria-hidden="true"></div>
+      </div>
+      <p class="hall-note" data-reveal style="--reveal-index:3">{format.tools}</p>
+    </section>
+
+    <!-- PROOF -->
+    <section class="hall" data-hall="05" aria-labelledby="proof-h">
+      <p class="plate section-plate" data-reveal style="--reveal-index:0">{proof.plate}</p>
+      <div class="story">
+        <div class="story-route" data-reveal style="--reveal-index:1">
+          <p class="story-leg"><span class="plate">FROM</span> {proof.story.before}</p>
+          <svg class="chev chev-triple" viewBox="0 0 34 12" aria-hidden="true"><path d="M2 1l6 5-6 5M13 1l6 5-6 5M24 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          <p class="story-leg"><span class="plate">TO</span> {proof.story.after}</p>
+        </div>
+        <blockquote class="story-quote" data-reveal style="--reveal-index:2">
+          <p>&ldquo;{proof.story.quote}&rdquo;</p>
+          <footer>
+            <p class="story-name">{proof.story.name}</p>
+            <p class="story-built">Built: {proof.story.built}</p>
+          </footer>
+        </blockquote>
+      </div>
+      <div class="actions" data-reveal style="--reveal-index:3">
+        <a class="btn" href="#pricing">{pricing.cta.label}<svg class="chev" viewBox="0 0 10 12" aria-hidden="true"><path d="M2 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+        <p class="risk">{content.hero.risk_reducer}</p>
+      </div>
+    </section>
+
+    <!-- PRICING: the ticket window -->
+    <section class="hall" id="pricing" data-hall="06" aria-labelledby="pricing-h">
+      <p class="plate section-plate" data-reveal style="--reveal-index:0">{pricing.plate}</p>
+      <h2 class="h2" id="pricing-h" data-reveal style="--reveal-index:1">{pricing.heading}</h2>
+      <div class="ticket board" data-reveal style="--reveal-index:2">
+        <div class="ticket-fare">
+          <p class="fare-price">{pricing.price}</p>
+          <p class="fare-plan">{pricing.plan}</p>
+        </div>
+        <ul class="ticket-included">
+          {pricing.included.map((item: string) => <li>{item}</li>)}
+        </ul>
+        <div class="ticket-foot">
+          <a class="btn" href={pricing.cta.href}>{pricing.cta.label}<svg class="chev" viewBox="0 0 10 12" aria-hidden="true"><path d="M2 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+          <p class="risk">{pricing.date_atom}</p>
+        </div>
+        <p class="ticket-refund">{pricing.refund}</p>
+        <div class="safety-line" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="hall" id="faq" data-hall="07" aria-labelledby="faq-h">
+      <p class="plate section-plate" id="faq-h" data-reveal style="--reveal-index:0">{faq.plate}</p>
+      <div class="faq-list">
+        {faq.items.map((item: any, i: number) => (
+          <details class="faq-item" data-reveal style={`--reveal-index:${i + 1}`}>
+            <summary><span>{item.q}</span><span class="faq-status" aria-hidden="true"></span></summary>
+            <p class="faq-a">{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="hall final" aria-labelledby="final-h">
+      <h2 class="h2" id="final-h" data-reveal style="--reveal-index:0">{ctaFinal.heading}</h2>
+      <p class="hall-note" data-reveal style="--reveal-index:1">{ctaFinal.body}</p>
+      <div class="actions" data-reveal style="--reveal-index:2">
+        <a class="btn" href={ctaFinal.cta.href}>{ctaFinal.cta.label}<svg class="chev" viewBox="0 0 10 12" aria-hidden="true"><path d="M2 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+        <p class="risk">{ctaFinal.risk_reducer}</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Platform ticker (T15): advances per hall -->
+  <div class="ticker" aria-hidden="true"><span class="plate">HALL <b data-ticker>01</b> / 07</span></div>
+
+  <footer class="footer board">
+    <p class="board-caption plate">{content.footer.board_caption}</p>
+    <div class="footer-links">
+      {content.footer.links.map((l: any) => (
+        <a class="footer-dest" href={l.href}>
+          <span class="footer-gate">{l.gate}</span>
+          <span>{l.label}</span>
+          <svg class="chev" viewBox="0 0 10 12" aria-hidden="true"><path d="M2 1l6 5-6 5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </a>
+      ))}
+    </div>
+    <div class="safety-line" aria-hidden="true"></div>
+    <div class="dotmatrix">
+      <div class="dotmatrix-track"><span>{content.footer.colophon} / </span><span>{content.footer.colophon} / </span></div>
+    </div>
+  </footer>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

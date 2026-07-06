@@ -53,14 +53,14 @@
     "slug": "tidesong-tins",
     "title": "Artisan tinned fish library, 6 coastal recipes",
     "design_language": "15-archive-index",
-    "status": "specced",
+    "status": "built",
     "route": "/ecommerce/tidesong-tins/",
-    "memorable_thing": null,
+    "memorable_thing": "A six-recipe index whose tin art exists only under your cursor, like a card catalogue with living drawers.",
     "mandate": "Recipe index rows; T19 cursor-follow tin-art previews; Klein blue rules",
     "distinctiveness": {
       "hero_archetype": "I",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Bodoni Moda",
+      "palette_key": "F5F5F3/141414/002FA7"
     }
   },
   {
@@ -69,14 +69,14 @@
     "slug": "veilleuse",
     "title": "Extrait de parfum in a refillable flacon",
     "design_language": "05-noir-atelier",
-    "status": "specced",
+    "status": "built",
     "route": "/ecommerce/veilleuse/",
-    "memorable_thing": null,
+    "memorable_thing": "A dark room where the light comes up on one bottle, and buying spreads brass ink from the click point.",
     "mandate": "Slow atmosphere entrance; T31 ink spread on buy",
     "distinctiveness": {
       "hero_archetype": "C",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Marcellus",
+      "palette_key": "0D0B08/EAE2D0/C6A15B"
     }
   },
   {
@@ -453,14 +453,14 @@
     "slug": "table-talk",
     "title": "Food writing workshop, 4 weekends",
     "design_language": "24-sketch-margin",
-    "status": "specced",
+    "status": "built",
     "route": "/education/table-talk/",
-    "memorable_thing": null,
+    "memorable_thing": "The page reads like the instructor's annotated copy: a hand-drawn tablescape breaks the split horizon and a second handwritten voice works the margin rail.",
     "mandate": "Split horizon: table above, notes below; marker highlights on tasting notes",
     "distinctiveness": {
       "hero_archetype": "J",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Shantell Sans",
+      "palette_key": "FCFBF7/33302C/2B50D9"
     }
   },
   {
@@ -533,14 +533,14 @@
     "slug": "packet-school",
     "title": "Network engineering fundamentals, homelab-first",
     "design_language": "22-terminus-board",
-    "status": "specced",
+    "status": "built",
     "route": "/education/packet-school/",
-    "memorable_thing": null,
+    "memorable_thing": "The syllabus is a split-flap departure board that re-flaps its routes through the four legs of the course as you scroll.",
     "mandate": "Routes flip on a departure board (T36); hop-count flaps; amber on black",
     "distinctiveness": {
       "hero_archetype": "F",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Overpass",
+      "palette_key": "22262B/F2EFE6/FFA51F"
     }
   },
   {
@@ -901,14 +901,14 @@
     "slug": "upstream-summit",
     "title": "Open source maintainers summit, invite + apply",
     "design_language": "13-brutalist-poster",
-    "status": "specced",
+    "status": "built",
     "route": "/event/upstream-summit/",
-    "memorable_thing": null,
+    "memorable_thing": "A stapled-manifesto poster where nothing tweens: sticky-stacked agenda flyers, a raw ruled index of maintainers, and one marching marquee.",
     "mandate": "Raw maintainer index; sticky-stack agenda (T18)",
     "distinctiveness": {
       "hero_archetype": "D",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Bebas Neue",
+      "palette_key": "FFFFFF/000000/0000EE"
     }
   },
   {
@@ -1077,14 +1077,14 @@
     "slug": "intermission-ball",
     "title": "New year masquerade at a restored picture palace",
     "design_language": "08-deco-marquee",
-    "status": "specced",
+    "status": "built",
     "route": "/event/intermission-ball/",
-    "memorable_thing": null,
+    "memorable_thing": "A brass sunburst fans open ray by ray behind the Limelight title while a theatre-board countdown rolls its numerals in stepped flips.",
     "mandate": "Deco fan fans open (T03 wipe); theatre-board flip countdown",
     "distinctiveness": {
       "hero_archetype": "C",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Limelight",
+      "palette_key": "0E2E26/F1E9D7/C9A961"
     }
   },
   {
@@ -1157,14 +1157,14 @@
     "slug": "staple-city",
     "title": "Zine fest and small press expo, free entry",
     "design_language": "10-riso-print",
-    "status": "specced",
+    "status": "built",
     "route": "/event/staple-city/",
-    "memorable_thing": null,
+    "memorable_thing": "The hero is a shingled poster wall whose top scrap is the actual table map, and misregistered ink offsets breathe with scroll velocity.",
     "mandate": "Table-map collage; T34 misregistration on exhibitor names",
     "distinctiveness": {
       "hero_archetype": "E",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Anton",
+      "palette_key": "F4EDDE/1A1A1A/0078BF"
     }
   },
   {
@@ -1205,14 +1205,14 @@
     "slug": "strata-meter",
     "title": "Pocket soil sensor for market gardeners",
     "design_language": "04-terra-workshop",
-    "status": "specced",
+    "status": "built",
     "route": "/hardware/strata-meter/",
-    "memorable_thing": null,
+    "memorable_thing": "The probe takes itself apart into labeled specimen layers while its root-system plate draws itself in walnut ink.",
     "mandate": "T32 exploded probe layers; seed-packet in-the-box art",
     "distinctiveness": {
       "hero_archetype": "G",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Erode",
+      "palette_key": "EDE4D2/33291A/5C6B3B"
     }
   },
   {
@@ -1221,14 +1221,14 @@
     "slug": "onyx-cell",
     "title": "Modular power station for off-grid cabins",
     "design_language": "07-industrial-spec",
-    "status": "specced",
+    "status": "built",
     "route": "/hardware/onyx-cell/",
-    "memorable_thing": null,
+    "memorable_thing": "The hero is a live datasheet: the power station sits inside a ruled spec table whose dimension lines draw themselves and count to their true measurements.",
     "mandate": "Spec-sheet hero; dimension lines draw on scroll (T11)",
     "distinctiveness": {
       "hero_archetype": "I",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Saira Condensed",
+      "palette_key": "E9E7E2/1D2024/FF6A13"
     }
   },
   {
@@ -1317,14 +1317,14 @@
     "slug": "ferro-press",
     "title": "Manual lever espresso machine",
     "design_language": "14-chrome-liquid",
-    "status": "specced",
+    "status": "built",
     "route": "/hardware/ferro-press/",
-    "memorable_thing": null,
+    "memorable_thing": "A chrome espresso machine on a pedestal whose lever catches a bead of light scrubbed by scroll.",
     "mandate": "Chrome pedestal; T37 sweep along the lever on scroll",
     "distinctiveness": {
       "hero_archetype": "G",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Unbounded",
+      "palette_key": "F2F3F5/0B0B0D/FF2E4D"
     }
   },
   {
@@ -1765,14 +1765,14 @@
     "slug": "evensplit",
     "title": "Trip expense splitting without accounts",
     "design_language": "21-soft-inflate",
-    "status": "specced",
+    "status": "built",
     "route": "/mobile-app/evensplit/",
-    "memorable_thing": null,
+    "memorable_thing": "Puffy receipt bubbles cascade down a tilted axis and the balance pill physically squashes to \"All square\".",
     "mandate": "Puffy receipt bubbles cascade on the diagonal; balance pill squashes on settle",
     "distinctiveness": {
       "hero_archetype": "H",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Baloo 2",
+      "palette_key": "F0F4F5/3A3A44/FF7AB6"
     }
   },
   {
@@ -1797,14 +1797,14 @@
     "slug": "starwheel",
     "title": "Stargazing guide with light pollution maps",
     "design_language": "12-depth-field",
-    "status": "specced",
+    "status": "built",
     "route": "/mobile-app/starwheel/",
-    "memorable_thing": null,
+    "memorable_thing": "The page is a slow descent into night: scene planes dolly apart, Lyra draws itself in glowing hairline, and a focus ring fills with your scroll.",
     "mandate": "Layered star planes dolly on scroll (T35); constellations glow-draw (T11)",
     "distinctiveness": {
       "hero_archetype": "C",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Clash Display",
+      "palette_key": "051820/E6F1F2/53E8D4"
     }
   },
   {
@@ -1989,14 +1989,14 @@
     "slug": "night-bell",
     "title": "On-call alerts with sleep-safe escalation",
     "design_language": "16-bento-console",
-    "status": "specced",
+    "status": "built",
     "route": "/mobile-app/night-bell/",
-    "memorable_thing": null,
+    "memorable_thing": "A live instrument bench quietly holds pages while you read, beside a phone that sleeps; a dashed morning-digest tile docks itself into the grid.",
     "mandate": "Status panels assemble beside the copy; escalation sparkline; T05 counters",
     "distinctiveness": {
       "hero_archetype": "A",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Familjen Grotesk",
+      "palette_key": "131519/E9EAEC/FFB454"
     }
   },
   {
@@ -2133,14 +2133,14 @@
     "slug": "granary-commons",
     "title": "Community grain bank and mill",
     "design_language": "23-midcentury-annual",
-    "status": "specced",
+    "status": "built",
     "route": "/nonprofit/granary-commons/",
-    "memorable_thing": null,
+    "memorable_thing": "A millstone-at-sunrise report plate assembles like a print run, then every chart on the page draws itself as a 1958 annual report coming off the press.",
     "mandate": "Harvest report plates; grain-flow chart wipes (T03)",
     "distinctiveness": {
       "hero_archetype": "G",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "League Spartan",
+      "palette_key": "F3EBDD/2B2A26/D9A514"
     }
   },
   {
@@ -2357,14 +2357,14 @@
     "slug": "net-positive",
     "title": "Fishing net recycling cooperative",
     "design_language": "17-scrolly-atlas",
-    "status": "specced",
+    "status": "built",
     "route": "/nonprofit/net-positive/",
-    "memorable_thing": null,
+    "memorable_thing": "One red route line travels the page, drawing a worn net's journey from quay bin to pellet as pinned coast panels evolve chapter by chapter.",
     "mandate": "Pinned coastline chapters (T12); tonnage counters (T05)",
     "distinctiveness": {
       "hero_archetype": "C",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Source Serif 4",
+      "palette_key": "F7F4ED/24221D/D64533"
     }
   },
   {
@@ -2389,14 +2389,14 @@
     "slug": "patch-notes",
     "title": "Video game preservation archive",
     "design_language": "25-pixel-arcade",
-    "status": "specced",
+    "status": "built",
     "route": "/nonprofit/patch-notes/",
-    "memorable_thing": null,
+    "memorable_thing": "An arcade cabinet screen browsing the save files of rescued games, where donating drops a pixel coin into a slot and the score ticks up.",
     "mandate": "Cabinet-frame savefile browser; pixel-step reveals (T40)",
     "distinctiveness": {
       "hero_archetype": "F",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Silkscreen",
+      "palette_key": "0A1220/EDF2F7/35D0E0"
     }
   },
   {
@@ -2597,14 +2597,14 @@
     "slug": "packet-ghost",
     "title": "Security research consultancy",
     "design_language": "20-acid-utility",
-    "status": "specced",
+    "status": "built",
     "route": "/portfolio/packet-ghost/",
-    "memorable_thing": null,
+    "memorable_thing": "The hero is a public vulnerability ledger dressed as a garment tag, barcode included, and every button glitches through three frames before inverting to acid.",
     "mandate": "Barcode findings ledger; glitch-step reveals (T39)",
     "distinctiveness": {
       "hero_archetype": "I",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Archivo Black",
+      "palette_key": "0C0C0C/F2F2EF/C8FF00"
     }
   },
   {
@@ -2949,14 +2949,14 @@
     "slug": "broadsheet-daily",
     "title": "Slow-news morning paper, one sheet a day",
     "design_language": "02-editorial-broadsheet",
-    "status": "specced",
+    "status": "built",
     "route": "/prelaunch/broadsheet-daily/",
-    "memorable_thing": null,
+    "memorable_thing": "The page is a broadsheet front page and you subscribe by filling in a dashed cut-out subscription slip that floods with oxblood ink on submit.",
     "mandate": "Masthead hero; edition number ticks; subscribe as subscription slip",
     "distinctiveness": {
       "hero_archetype": "D",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Fraunces",
+      "palette_key": "F8F3E8/191510/7A2121"
     }
   },
   {
@@ -3109,14 +3109,14 @@
     "slug": "wildtype",
     "title": "Variable font family, specimen preview",
     "design_language": "18-type-specimen",
-    "status": "specced",
+    "status": "built",
     "route": "/prelaunch/wildtype/",
-    "memorable_thing": null,
+    "memorable_thing": "A giant outlined W bleeds off the page and slowly rights itself as you scroll; joining the waitlist inks it solid.",
     "mandate": "Waterfall specimen monument; weight axis scrubs (T17)",
     "distinctiveness": {
       "hero_archetype": "B",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Instrument Serif",
+      "palette_key": "FBFAF8/101010/0B7A3E"
     }
   },
   {
@@ -3189,14 +3189,14 @@
     "slug": "gilded-reel",
     "title": "Restored single-screen cinema reopening",
     "design_language": "19-grain-cinema",
-    "status": "specced",
+    "status": "built",
     "route": "/prelaunch/gilded-reel/",
-    "memorable_thing": null,
+    "memorable_thing": "The page opens as a film: letterbox bars part over a corridor of silver frames while a reel timecode runs in the nav.",
     "mandate": "Corridor of frames; letterbox reveal (T38); reel timecode",
     "distinctiveness": {
       "hero_archetype": "K",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Cinzel",
+      "palette_key": "0A0A0B/E8E8EA/E0A458"
     }
   },
   {
@@ -3205,14 +3205,14 @@
     "slug": "ledger-close",
     "title": "Month-end close automation for accounting teams",
     "design_language": "01-swiss-ledger",
-    "status": "specced",
+    "status": "built",
     "route": "/saas/ledger-close/",
-    "memorable_thing": null,
+    "memorable_thing": "The hero is the close checklist itself, a ruled ledger that fills in pass by pass as you scroll the method.",
     "mandate": "T30 entrance; pinned ledger-fill walkthrough (T12)",
     "distinctiveness": {
       "hero_archetype": "I",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Archivo",
+      "palette_key": "F2EFE9/14150F/E2311D"
     }
   },
   {
@@ -3237,14 +3237,14 @@
     "slug": "oncall-relay",
     "title": "Incident response and paging for platform teams",
     "design_language": "03-terminal-phosphor",
-    "status": "specced",
+    "status": "built",
     "route": "/saas/oncall-relay/",
-    "memorable_thing": null,
+    "memorable_thing": "The hero is a live terminal that types a sev1, pages one phone, and gets an ack while you watch.",
     "mandate": "T04 typed incident feed; log-stream marquee (T16)",
     "distinctiveness": {
       "hero_archetype": "F",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "IBM Plex Mono",
+      "palette_key": "070B08/C7E8CF/3BFF6F"
     }
   },
   {
@@ -3333,14 +3333,14 @@
     "slug": "splitrun",
     "title": "Feature flagging and experiments for mobile teams",
     "design_language": "11-kinetic-editorial",
-    "status": "specced",
+    "status": "built",
     "route": "/saas/splitrun/",
-    "memorable_thing": null,
+    "memorable_thing": "The hero claim splits into Variant A and Variant B lines whose variable-font widths scrub apart as you scroll.",
     "mandate": "Variant halves scrub apart on scroll (T17); hypothesis marquee (T16)",
     "distinctiveness": {
       "hero_archetype": "E",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Anybody",
+      "palette_key": "F1F0EC/0E0E0C/2E22EE"
     }
   },
   {
@@ -3605,14 +3605,14 @@
     "slug": "milk-tooth",
     "title": "Pediatric dental clinic",
     "design_language": "06-toybox-pop",
-    "status": "specced",
+    "status": "built",
     "route": "/service/milk-tooth/",
-    "memorable_thing": null,
+    "memorable_thing": "The booking form draws a tiny tooth with a checkmark as each field is completed.",
     "mandate": "Booking form T25 with tooth-check micro; mascot restraint",
     "distinctiveness": {
       "hero_archetype": "A",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Bricolage Grotesque",
+      "palette_key": "FFF4E4/2B2440/2F49D1"
     }
   },
   {
@@ -3669,14 +3669,14 @@
     "slug": "stride-lab",
     "title": "Physiotherapy clinic for runners",
     "design_language": "09-porcelain-air",
-    "status": "specced",
+    "status": "built",
     "route": "/service/stride-lab/",
-    "memorable_thing": null,
+    "memorable_thing": "The hero is a corridor of nested porcelain frames converging on the booking CTA while a 240fps gait line draws itself down the runway.",
     "mandate": "Gait corridor hero; pinned assessment step-through (T12)",
     "distinctiveness": {
       "hero_archetype": "K",
-      "display_face": null,
-      "palette_key": null
+      "display_face": "Hanken Grotesk",
+      "palette_key": "F6F7F9/232A33/2B59C3"
     }
   },
   {

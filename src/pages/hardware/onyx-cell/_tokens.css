@@ -1,0 +1,33 @@
+/* 07-industrial-spec tokens. Source: docs/design-languages/07-industrial-spec.md */
+:root {
+  --color-bg: #E9E7E2;
+  --color-surface: #F4F3EF;
+  --color-ink: #1D2024;
+  --color-ink-soft: #5B6066;
+  --color-accent: #FF6A13;
+  --color-accent-ink: #1D2024;
+  --color-line: #B9B6AE;
+
+  --color-panel: #24272C;
+  --color-panel-ink: #E9E7E2;
+  --color-hazard: #F5C518;
+
+  --font-display: 'Saira Condensed', 'Arial Narrow', sans-serif;
+  --font-body: 'Barlow', 'Helvetica', sans-serif;
+  --font-mono: 'Red Hat Mono', monospace;
+  --scale-hero: clamp(3.4rem, 10vw, 9rem);
+  --scale-h2: clamp(2rem, 4.5vw, 3.6rem);
+  --scale-h3: 1.25rem;
+  --scale-body: 1.0625rem;
+  --scale-small: 0.8125rem;
+
+  --space-unit: 0.5rem;
+  --radius-interactive: 0;
+  --radius-surface: 0;
+  --line-weight: 1px;
+
+  --ease-signature: cubic-bezier(0.2, 0, 0.1, 1);
+  --dur-fast: 130ms;
+  --dur-base: 300ms;
+  --dur-slow: 650ms;
+}

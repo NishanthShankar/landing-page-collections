@@ -1,0 +1,394 @@
+---
+/*
+PAGE: hardware-008 / ferro-press
+PRODUCT: Ferro Press, a manual lever espresso machine; small-batch run 03, reserve-goal at $1,180.
+MEMORABLE: A chrome machine standing on a pedestal whose lever catches a bead of light as you scroll.
+HERO ARCHETYPE: G (pedestal; the object on display, copy orbiting asymmetrically)
+MOTION: entrance=T01 rise + T37 headline shine + T03 pedestal wipe; scroll=T37 lever sweep scrub (mandate) + T12/T32 pinned exploded view + sweep-on-view h2s; micro=T37 button sweep, T22 crimson underline, T24 tilt cards with specular dot, capsule nav snap; signature=Laser sight on primary CTA hover
+*/
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import '@fontsource/unbounded/500.css';
+import '@fontsource/unbounded/700.css';
+import '@fontsource/chivo/400.css';
+import './_tokens.css';
+import './_style.css';
+
+const { meta, brand, nav, hero, sections, footer } = content;
+const byId = Object.fromEntries(sections.map((s) => [s.id, s]));
+const claim = byId.claim;
+const details = byId.details;
+const inside = byId.inside;
+const specs = byId.specs;
+const box = byId.box;
+const versus = byId.versus;
+const proof = byId.proof;
+const faq = byId.faq;
+const reserve = byId.reserve;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: 'Ferro Press',
+  description: meta.meta_description,
+  brand: { '@type': 'Brand', name: 'Ferro Machine Co.' },
+  material: '6061 aluminum, brass, 304 stainless steel',
+  offers: {
+    '@type': 'Offer',
+    price: '1180',
+    priceCurrency: 'USD',
+    availability: 'https://schema.org/PreOrder',
+  },
+};
+---
+
+<Base title={meta.title_tag} description={meta.meta_description} jsonLd={jsonLd}>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" data-nav>
+    <p class="nav-mark">{brand.logo_text}</p>
+    <nav aria-label="Page">
+      {nav.anchors.map((a) => <a class="nav-link" href={a.href}>{a.label}</a>)}
+    </nav>
+    <a class="btn btn-primary nav-cta" href={nav.cta.href}><span>{nav.cta.label}</span></a>
+  </header>
+
+  <main id="main">
+    <!-- HERO: archetype G, the machine on a pedestal -->
+    <section class="hero" aria-labelledby="hero-h" data-hero>
+      <div class="hero-orbit-left rise" style="--i:1">
+        <p class="eyebrow">{hero.eyebrow}</p>
+        <h1 id="hero-h" class="hero-headline">
+          <span class="hl-solid">{hero.headline_solid}</span>
+          <span class="hl-chrome">{hero.headline_chrome}<i class="shine" aria-hidden="true"></i></span>
+        </h1>
+        <p class="hero-subhead">{hero.subhead}</p>
+      </div>
+
+      <figure class="pedestal rise" style="--i:0">
+        <div class="pedestal-wipe" data-wipe>
+          <svg
+            class="machine"
+            viewBox="0 0 380 360"
+            role="img"
+            aria-label="Side elevation drawing of the Ferro Press lever espresso machine"
+          >
+            <defs>
+              <linearGradient id="chromeFill" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#FDFDFE" />
+                <stop offset="0.3" stop-color="#C9CFD6" />
+                <stop offset="0.48" stop-color="#8E969F" />
+                <stop offset="0.62" stop-color="#E8EBEE" />
+                <stop offset="0.8" stop-color="#A7AEB7" />
+                <stop offset="1" stop-color="#F4F5F7" />
+              </linearGradient>
+              <linearGradient id="leverShine" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#FFFFFF" stop-opacity="0" />
+                <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.95" />
+                <stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+              </linearGradient>
+              <clipPath id="leverClip">
+                <path d="M163 90 L328 24 L338 42 L173 108 Z" />
+              </clipPath>
+            </defs>
+            <!-- frame + plinth -->
+            <rect x="54" y="316" width="252" height="22" rx="8" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+            <rect x="64" y="110" width="52" height="206" rx="10" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+            <!-- boiler + sight glass -->
+            <rect x="104" y="168" width="140" height="112" rx="18" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+            <circle cx="176" cy="224" r="16" fill="#F2F3F5" stroke="#0B0B0D" stroke-width="1.5" />
+            <circle cx="176" cy="224" r="9" fill="#E4E7EB" stroke="#0B0B0D" stroke-width="1" />
+            <!-- group tower -->
+            <rect x="140" y="76" width="58" height="100" rx="10" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+            <!-- group head + portafilter -->
+            <rect x="132" y="272" width="74" height="26" rx="6" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+            <rect x="142" y="298" width="54" height="10" rx="4" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+            <rect x="196" y="300" width="62" height="7" rx="3.5" fill="#0B0B0D" />
+            <!-- lever + knob -->
+            <path d="M163 90 L328 24 L338 42 L173 108 Z" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+            <g clip-path="url(#leverClip)">
+              <rect class="lever-shine" x="120" y="0" width="70" height="130" fill="url(#leverShine)" />
+            </g>
+            <circle cx="334" cy="32" r="13" fill="#0B0B0D" />
+            <circle cx="169" cy="98" r="7" fill="#0B0B0D" />
+          </svg>
+        </div>
+        <div class="pedestal-base" aria-hidden="true"></div>
+        <figcaption class="micro-label">{hero.pedestal_caption}</figcaption>
+      </figure>
+
+      <div class="hero-orbit-right rise" style="--i:2">
+        <p class="hero-price">{hero.price}</p>
+        <p class="micro-label">{hero.ship_line}</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href={hero.cta_primary.href} data-laser><span>{hero.cta_primary.label}</span></a>
+          <a class="btn btn-chrome" href={hero.cta_secondary.href}><span>{hero.cta_secondary.label}</span></a>
+        </div>
+        <p class="risk">{hero.risk_reducers}</p>
+      </div>
+      <div class="laser" aria-hidden="true" data-laser-line></div>
+    </section>
+
+    <!-- Liquid blob divider (one per page) -->
+    <div class="blob-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 96" preserveAspectRatio="none">
+        <path
+          d="M0 64 C 220 20, 380 88, 640 56 S 1080 8, 1260 52 S 1400 80, 1440 60 L1440 96 L0 96 Z"
+          fill="url(#chromeDip)"
+        />
+        <defs>
+          <linearGradient id="chromeDip" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#C9CFD6" />
+            <stop offset="0.5" stop-color="#E8EBEE" />
+            <stop offset="1" stop-color="#A7AEB7" />
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+
+    <!-- THE ONE CLAIM: pressure plot -->
+    <section class="band panel" id="claim" aria-labelledby="claim-h">
+      <p class="eyebrow" data-reveal>{claim.eyebrow}</p>
+      <h2 id="claim-h" class="h2" data-reveal data-sweep>{claim.title}</h2>
+      <div class="claim-grid">
+        <p class="claim-body" data-reveal>{claim.body}</p>
+        <figure class="plot" data-reveal data-plot>
+          <figcaption class="micro-label">{claim.plot_caption}</figcaption>
+          <svg viewBox="0 0 420 220" role="img" aria-label="Line chart: Ferro spring pressure declines from 9.1 to 6 bar across a 28 second shot while a pump holds a flat 9 bar line">
+            <line x1="40" y1="10" x2="40" y2="190" stroke="#C4C9D1" stroke-width="1" />
+            <line x1="40" y1="190" x2="410" y2="190" stroke="#C4C9D1" stroke-width="1" />
+            <text x="14" y="34" font-size="11" fill="#5A5E66">9.1</text>
+            <text x="14" y="126" font-size="11" fill="#5A5E66">6.0</text>
+            <text x="380" y="208" font-size="11" fill="#5A5E66">28 s</text>
+            <path class="plot-line plot-pump" d="M40 30 L410 30" fill="none" stroke="#5A5E66" stroke-width="2" stroke-dasharray="6 5" />
+            <path class="plot-line plot-spring" d="M40 28 C 140 34, 240 70, 320 100 S 396 118, 410 122" fill="none" stroke="#FF2E4D" stroke-width="3" />
+          </svg>
+          <p class="plot-legend">
+            <span class="legend-a">{claim.legend_a}</span>
+            <span class="legend-b">{claim.legend_b}</span>
+          </p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- DETAIL GALLERY: four crops, varied placement -->
+    <section class="band" id="details" aria-labelledby="details-h">
+      <p class="eyebrow" data-reveal>{details.eyebrow}</p>
+      <h2 id="details-h" class="h2" data-reveal data-sweep>{details.title}</h2>
+      <div class="crops">
+        {details.crops.map((c, i) => (
+          <figure class:list={['crop', `crop-${c.key}`]} data-reveal data-tilt style={`--i:${i}`}>
+            <svg viewBox="0 0 200 140" role="img" aria-label={c.caption}>
+              {c.key === 'group' && (
+                <g>
+                  <rect x="40" y="30" width="120" height="44" rx="8" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+                  <rect x="56" y="74" width="88" height="16" rx="6" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+                  <rect x="66" y="90" width="68" height="9" rx="4" fill="#0B0B0D" />
+                  <text x="46" y="120" font-size="10" fill="#5A5E66">58 MM / ONE BILLET</text>
+                </g>
+              )}
+              {c.key === 'pivot' && (
+                <g>
+                  <path d="M30 96 L150 44 L158 60 L38 112 Z" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+                  <circle cx="44" cy="100" r="14" fill="#F2F3F5" stroke="#0B0B0D" stroke-width="1.5" />
+                  <circle cx="44" cy="100" r="5" fill="#0B0B0D" />
+                  <circle cx="44" cy="100" r="22" fill="none" stroke="#C4C9D1" stroke-width="1" stroke-dasharray="3 4" />
+                </g>
+              )}
+              {c.key === 'glass' && (
+                <g>
+                  <rect x="30" y="24" width="140" height="92" rx="14" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+                  <circle cx="100" cy="70" r="26" fill="#F2F3F5" stroke="#0B0B0D" stroke-width="1.5" />
+                  <circle cx="100" cy="70" r="16" fill="#E4E7EB" stroke="#0B0B0D" stroke-width="1" />
+                  <path d="M88 76 a14 14 0 0 0 24 0" fill="none" stroke="#0B0B0D" stroke-width="1.5" />
+                </g>
+              )}
+              {c.key === 'tray' && (
+                <g>
+                  <rect x="26" y="50" width="148" height="26" rx="7" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+                  <rect x="26" y="82" width="148" height="18" rx="6" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+                  <line x1="26" y1="79" x2="174" y2="79" stroke="#FF2E4D" stroke-width="2" />
+                  <text x="70" y="120" font-size="10" fill="#5A5E66">GAP 0.4 MM</text>
+                </g>
+              )}
+            </svg>
+            <figcaption>{c.caption}</figcaption>
+            <i class="specular" aria-hidden="true"></i>
+          </figure>
+        ))}
+      </div>
+    </section>
+
+    <!-- EXPLODED VIEW: T12 pinned, T32 -->
+    <section class="band exploded" id="inside" aria-labelledby="inside-h" data-exploded>
+      <div class="exploded-copy">
+        <p class="eyebrow" data-reveal>{inside.eyebrow}</p>
+        <h2 id="inside-h" class="h2" data-reveal data-sweep>{inside.title}</h2>
+        <p class="micro-label" data-reveal>{inside.note}</p>
+      </div>
+      <div class="exploded-stage">
+        <figure class="exploded-sticky">
+          <svg viewBox="0 0 560 420" role="img" aria-label="Exploded drawing of the Ferro Press separating into six labeled layers">
+            <g class="x-layer" style="--d:-3">
+              <path d="M163 130 L328 64 L338 82 L173 148 Z" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+              <circle cx="334" cy="72" r="13" fill="#0B0B0D" />
+            </g>
+            <g class="x-layer" style="--d:-2">
+              <path d="M158 150 q 12 -8 24 0 q -12 8 -24 0 M158 162 q 12 -8 24 0 q -12 8 -24 0 M158 174 q 12 -8 24 0 q -12 8 -24 0" fill="none" stroke="#0B0B0D" stroke-width="2" />
+            </g>
+            <g class="x-layer" style="--d:-1">
+              <rect x="162" y="186" width="16" height="60" rx="6" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+            </g>
+            <g class="x-layer" style="--d:0">
+              <rect x="132" y="252" width="74" height="24" rx="6" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+              <rect x="142" y="278" width="54" height="9" rx="4" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+            </g>
+            <g class="x-layer" style="--d:1">
+              <rect x="104" y="296" width="140" height="52" rx="14" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+              <circle cx="176" cy="322" r="12" fill="#F2F3F5" stroke="#0B0B0D" stroke-width="1.5" />
+            </g>
+            <g class="x-layer" style="--d:2">
+              <rect x="54" y="356" width="252" height="18" rx="7" fill="url(#chromeFill)" stroke="#0B0B0D" stroke-width="1.5" />
+            </g>
+            {inside.layers.map((l, i) => (
+              <g class="x-label" style={`--d:${i - 3}`}>
+                <line x1="352" y1={90 + i * 52} x2="392" y2={90 + i * 52} stroke="#C4C9D1" stroke-width="1" />
+                <text x="398" y={87 + i * 52} font-size="13" fill="#0B0B0D">{l.label}</text>
+                <text x="398" y={102 + i * 52} font-size="11" fill="#5A5E66">{l.note}</text>
+              </g>
+            ))}
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SPEC TABLE -->
+    <section class="band panel" id="specs" aria-labelledby="specs-h">
+      <p class="eyebrow" data-reveal>{specs.eyebrow}</p>
+      <h2 id="specs-h" class="h2" data-reveal data-sweep>{specs.title}</h2>
+      <div class="spec-groups">
+        {specs.groups.map((g) => (
+          <table class="spec-table" data-reveal>
+            <caption class="micro-label">{g.group}</caption>
+            <tbody>
+              {g.rows.map((r) => (
+                <tr>
+                  <th scope="row">{r.k}</th>
+                  <td>{r.v}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        ))}
+      </div>
+      <p class="post-spec-cta" data-reveal>
+        <a class="btn btn-primary" href="#reserve" data-laser><span>{hero.cta_primary.label}</span></a>
+        <span class="risk">{hero.risk_reducers}</span>
+      </p>
+    </section>
+
+    <!-- IN THE BOX -->
+    <section class="band" aria-labelledby="box-h">
+      <p class="eyebrow" data-reveal>{box.eyebrow}</p>
+      <h2 id="box-h" class="h2" data-reveal data-sweep>{box.title}</h2>
+      <ul class="box-list">
+        {box.items.map((it, i) => (
+          <li data-reveal style={`--i:${i}`}>
+            <svg class="box-art" viewBox="0 0 48 32" aria-hidden="true">
+              {i === 0 && <g><rect x="8" y="6" width="24" height="20" rx="4" fill="none" stroke="#0B0B0D" stroke-width="1.5"/><path d="M32 12 L42 8 M12 26 L28 26" stroke="#0B0B0D" stroke-width="1.5"/></g>}
+              {i === 1 && <g><rect x="10" y="12" width="20" height="6" rx="3" fill="none" stroke="#0B0B0D" stroke-width="1.5"/><line x1="30" y1="15" x2="44" y2="15" stroke="#0B0B0D" stroke-width="1.5"/><path d="M16 18 L16 24 M24 18 L24 24" stroke="#0B0B0D" stroke-width="1.5"/></g>}
+              {i === 2 && <g><rect x="16" y="16" width="16" height="8" rx="2" fill="none" stroke="#0B0B0D" stroke-width="1.5"/><rect x="20" y="6" width="8" height="10" rx="3" fill="none" stroke="#0B0B0D" stroke-width="1.5"/></g>}
+              {i === 3 && <g><circle cx="18" cy="16" r="8" fill="none" stroke="#0B0B0D" stroke-width="1.5"/><circle cx="32" cy="16" r="8" fill="none" stroke="#0B0B0D" stroke-width="1.5"/></g>}
+              {i === 4 && <g><path d="M12 10 h18 l-2 14 h-14 Z" fill="none" stroke="#0B0B0D" stroke-width="1.5"/><path d="M30 13 a5 5 0 1 1 0 8" fill="none" stroke="#0B0B0D" stroke-width="1.5"/></g>}
+              {i === 5 && <g><path d="M12 22 L24 10 M18 26 L32 12 M26 26 L38 14" stroke="#0B0B0D" stroke-width="1.5"/><path d="M10 24 l4 4 M16 28 l4 4" stroke="#0B0B0D" stroke-width="1.5"/></g>}
+            </svg>
+            <span class="box-qty">{it.qty}</span>
+            <span>{it.item}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <!-- VERSUS -->
+    <section class="band panel" aria-labelledby="versus-h">
+      <p class="eyebrow" data-reveal>{versus.eyebrow}</p>
+      <h2 id="versus-h" class="h2" data-reveal data-sweep>{versus.title}</h2>
+      <table class="versus-table" data-reveal>
+        <thead>
+          <tr>
+            <th scope="col"><span class="visually-hidden">Measure</span></th>
+            <th scope="col">{versus.col_a}</th>
+            <th scope="col">{versus.col_b}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {versus.rows.map((r) => (
+            <tr>
+              <th scope="row">{r.k}</th>
+              <td>{r.a}</td>
+              <td>{r.b}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+
+    <!-- PROOF -->
+    <section class="band" aria-labelledby="proof-h">
+      <p class="eyebrow" data-reveal>{proof.eyebrow}</p>
+      <h2 id="proof-h" class="visually-hidden">Proof</h2>
+      <figure class="press-quote" data-reveal>
+        <blockquote><p>{proof.press_quote}</p></blockquote>
+        <figcaption class="micro-label">{proof.press_source}</figcaption>
+      </figure>
+      <div class="owner-quotes">
+        {proof.quotes.map((q, i) => (
+          <figure class="owner-quote" data-reveal data-tilt style={`--i:${i}`}>
+            <blockquote><p>{q.quote}</p></blockquote>
+            <figcaption>{q.name}, {q.role}, {q.company}</figcaption>
+            <i class="specular" aria-hidden="true"></i>
+          </figure>
+        ))}
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="band panel" id="faq" aria-labelledby="faq-h">
+      <p class="eyebrow" data-reveal>{faq.eyebrow}</p>
+      <h2 id="faq-h" class="visually-hidden">Questions</h2>
+      <div class="faq-list">
+        {faq.items.map((item) => (
+          <details class="faq-item" data-reveal>
+            <summary>{item.q}</summary>
+            <p>{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="band cta-final" id="reserve" aria-labelledby="reserve-h">
+      <p class="eyebrow" data-reveal>{reserve.eyebrow}</p>
+      <h2 id="reserve-h" class="h2" data-reveal data-sweep>{reserve.title}</h2>
+      <p class="cta-body" data-reveal>{reserve.body}</p>
+      <p class="hero-actions" data-reveal>
+        <a class="btn btn-primary" href={reserve.cta_primary.href} data-laser><span>{reserve.cta_primary.label}</span></a>
+      </p>
+      <p class="risk" data-reveal>{reserve.risk_reducers}</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-mark" aria-hidden="true">{brand.logo_text}</p>
+    <div class="footer-row">
+      <nav aria-label="Footer">
+        {footer.links.map((l) => <a class="nav-link" href={l.href}>{l.label}</a>)}
+      </nav>
+      <p class="micro-label">{footer.colophon} <i class="year-dot" aria-hidden="true"></i></p>
+    </div>
+  </footer>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

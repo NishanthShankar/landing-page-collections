@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "product_name": "Starwheel",
+    "product_category": "mobile-app",
+    "page_type": "mobile-app",
+    "design_language": "12-depth-field",
+    "title_tag": "Starwheel: find real dark sky tonight",
+    "meta_description": "Starwheel reads tonight's cloud and light pollution maps, finds the nearest dark pocket, and names what is above you. Your location never leaves the phone."
+  },
+  "brand": {
+    "logo_text": "Starwheel",
+    "tagline": "Dark sky, found."
+  },
+  "hero": {
+    "eyebrow": "iOS + Android · Night sky guide",
+    "headline": "The sky is still up there.",
+    "subhead": "Starwheel reads tonight's cloud and light maps, finds the nearest genuinely dark pocket, and names what you are looking at once you arrive.",
+    "cta_primary": { "label": "App Store", "href": "#download" },
+    "cta_secondary": { "label": "Google Play", "href": "#download" },
+    "risk_reducer": "Free. Atlas Pro is $3.50 a month, no ads either way. Your location never leaves the phone.",
+    "proof_atom": "4.8 across 2,317 ratings",
+    "media": { "kind": "illustration", "src": "inline", "alt": "The Starwheel Tonight screen showing a clear window from 21:40 and a Bortle 4 pocket nearby" },
+    "frame_screen": {
+      "title": "Tonight in Harlow Fen",
+      "elements": ["Clear from 21:40 to 01:10", "Moon sets 22:12", "Bortle 4 pocket · 22 min east", "Lyra high in the east"]
+    },
+    "badges": { "mode": "store", "platforms": ["iOS", "Android"] }
+  },
+  "sections": [
+    {
+      "id": "moment-nudge",
+      "kind": "moment",
+      "time_label": "21:12 · kitchen window",
+      "situation": "The nudge",
+      "body": "Starwheel watches the cloud forecast so you do not have to. When a clear window opens after dark, it tells you once, then stays quiet.",
+      "screen": {
+        "title": "Clear window",
+        "elements": ["Clear from 21:40 to 01:10", "Moon sets 22:12", "Best hour: 23:00"]
+      }
+    },
+    {
+      "id": "moment-pocket",
+      "kind": "moment",
+      "time_label": "21:48 · passenger seat",
+      "situation": "The pocket",
+      "body": "The light atlas shades every road between you and real darkness. Tonight the nearest Bortle 4 pocket is a layby 22 minutes east, and the route avoids the greenhouse glow off the A11.",
+      "screen": {
+        "title": "Light atlas",
+        "elements": ["Bortle 4 · 22 min", "Harlow Fen layby", "Avoids A11 glow"]
+      }
+    },
+    {
+      "id": "moment-names",
+      "kind": "moment",
+      "time_label": "23:05 · hood of the car",
+      "situation": "The names",
+      "body": "Hold the phone up. The wheel turns with you, draws the lines between stars, and names them with no login and no signal. Red mode keeps your night vision intact.",
+      "screen": {
+        "title": "The wheel",
+        "elements": ["Lyra", "Vega · overhead", "Red mode on"]
+      }
+    },
+    {
+      "id": "walkthrough",
+      "kind": "rail",
+      "mode": "pinned",
+      "screens": [
+        { "caption": "Tonight: the go or no-go on one screen.", "screen": "tonight" },
+        { "caption": "Atlas: light pollution shaded street by street.", "screen": "atlas" },
+        { "caption": "Wheel: point up, get names, keep your night vision.", "screen": "wheel" }
+      ]
+    },
+    {
+      "id": "depth",
+      "kind": "depth",
+      "title": "Under the calm",
+      "body": "Light data comes from the 2025 world atlas at 750 m resolution; cloud cover blends three forecast models hourly. Every map tile you open stays cached for offline nights, and your sky journal exports as plain CSV.",
+      "artifact": {
+        "rows": [
+          ["Light atlas", "750 m resolution, 2025 survey"],
+          ["Cloud model", "3 sources, blended hourly"],
+          ["Offline", "Opened tiles cached, no signal needed"],
+          ["Journal", "CSV export, no account"]
+        ]
+      }
+    },
+    {
+      "id": "proof",
+      "kind": "proof",
+      "reviews": [
+        { "stars": "4.8", "count_line": "2,317 ratings across both stores", "quote": "Found a Bortle 4 field twenty minutes from a town I have lived in for a decade.", "handle": "M. Okafor" },
+        { "stars": "5.0", "count_line": "App Store review, March 2026", "quote": "The clear-window alert is the only notification I keep turned on.", "handle": "hillwalker_sara" }
+      ],
+      "press": [
+        { "quote": "The rare astronomy app that respects both your eyes and your data.", "outlet": "The Field Guide Review" }
+      ]
+    },
+    {
+      "id": "privacy",
+      "kind": "privacy",
+      "collected": [],
+      "on_device": ["Location, used on the phone only", "Your sky journal"],
+      "not_collected": ["Contacts", "Advertising identifiers", "Anything while you sleep"],
+      "note": "No account exists, so there is nothing to breach."
+    },
+    {
+      "id": "faq",
+      "kind": "faq",
+      "items": [
+        { "q": "Does it work with no signal?", "a": "Yes. Map tiles you have opened stay cached, and the wheel with all star names runs fully offline. Cloud forecasts need a connection before you leave the house." },
+        { "q": "What does a session cost in battery?", "a": "Red mode runs the screen dim and slow. A two-hour session costs about 6 percent on a recent phone." },
+        { "q": "Can my family use one purchase?", "a": "Yes. Atlas Pro covers family sharing on both stores." },
+        { "q": "What happens if I stop paying?", "a": "Pro map tiles stay cached for 30 days, then you keep the free tier. Your journal is yours either way." }
+      ]
+    },
+    {
+      "id": "cta-final",
+      "kind": "cta_final",
+      "headline": "Tonight might be clear.",
+      "body": "One tap now, one quiet alert later.",
+      "badges": { "mode": "store", "platforms": ["iOS", "Android"] },
+      "risk_reducer": "Free to start. Location stays on the phone."
+    }
+  ],
+  "footer": {
+    "platform_line": "Requires iOS 17+ or Android 13+.",
+    "links": [
+      { "label": "Support", "href": "#" },
+      { "label": "Privacy in full", "href": "#" },
+      { "label": "Press kit", "href": "#" }
+    ],
+    "signoff": "Starwheel · surface when ready",
+    "colophon": "Harlow Fen Instruments Ltd. Made for cold hands and dark laybys."
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "product_name": "Onyx Cell",
+    "product_category": "hardware",
+    "page_type": "hardware",
+    "design_language": "07-industrial-spec",
+    "title_tag": "Onyx Cell: 2,400 W modular power station | $1,289",
+    "meta_description": "Stackable 1,536 Wh LiFePO4 modules, 2,400 W continuous output. 8-year warranty, 45-day returns. Ships free in 3 days."
+  },
+  "brand": {
+    "logo_text": "ONYX CELL",
+    "tagline": "Modular power for off-grid cabins"
+  },
+  "nav": {
+    "doc_no": "DOC LP-07-002 / REV C",
+    "cert": "UL 2743 / UN 38.3",
+    "links": [
+      { "label": "STACKING", "href": "#stacking" },
+      { "label": "SPECS", "href": "#specs" },
+      { "label": "IN THE BOX", "href": "#box" },
+      { "label": "FAQ", "href": "#faq" }
+    ],
+    "cta": { "label": "ADD TO CART $1,289", "href": "#order" }
+  },
+  "hero": {
+    "eyebrow": "MODULAR POWER STATION / BATCH 07",
+    "headline": "The cabin stays on.",
+    "subhead": "One base unit, 2,400 W continuous. Stack up to four 1,536 Wh LiFePO4 modules as the cabin grows. No cables between layers, no generator in the shed.",
+    "price": "$1,289",
+    "ship_line": "In stock. Ships free in 3 days from Reno, NV.",
+    "cta_primary": { "label": "ADD TO CART, $1,289", "href": "#order" },
+    "cta_secondary": { "label": "SEE FULL SPECS", "href": "#specs" },
+    "risk_reducers": ["8-year warranty", "45-day return window"],
+    "media": { "kind": "illustration", "alt": "Onyx Cell power station, front elevation with dimension lines" },
+    "spec_cells": [
+      { "k": "CAPACITY / MODULE", "v": 1536, "unit": "Wh" },
+      { "k": "CONTINUOUS OUTPUT", "v": 2400, "unit": "W" },
+      { "k": "SURGE 10 s", "v": 4800, "unit": "W" },
+      { "k": "RATED CYCLES", "v": 4000, "unit": "" },
+      { "k": "RECHARGE TO 80%", "v": 68, "unit": "min" },
+      { "k": "BASE WEIGHT", "v": 11.8, "unit": "kg" }
+    ]
+  },
+  "sections": [
+    {
+      "id": "stacking",
+      "kind": "claim_proof",
+      "index": "02/10",
+      "stamp": "TESTED",
+      "title": "Capacity that stacks",
+      "body": "Modules blind-mate through a 48 V bus bar in the chassis. Drop a new module on, close both cam-locks, and the stack rebalances itself in under 90 seconds. A base unit runs a weekend cabin; a full stack of four runs a well pump, a fridge, and the lights for days.",
+      "artifact_caption": "Stack path: 48 V bus bar, highlighted. One module to four, 1,536 Wh to 6,144 Wh."
+    },
+    {
+      "id": "details",
+      "kind": "gallery",
+      "index": "03/10",
+      "title": "Details, measured",
+      "crops": [
+        { "caption": "Port panel. 2x AC, 2x 100 W USB-C, 12 V socket, 30 A RV outlet." },
+        { "caption": "Cam-lock latch. Die-cast zinc, rated 5,000 open-close cycles." },
+        { "caption": "Fold-flat handles. Glass-filled nylon, rated 40 kg per pair." },
+        { "caption": "Display. Sunlight-readable: watts in, watts out, hours remaining." }
+      ]
+    },
+    {
+      "id": "construction",
+      "kind": "exploded",
+      "index": "04/10",
+      "stamp": "SPEC 04",
+      "title": "How it is built",
+      "body": "No potting compound, no glued seams. Every layer unbolts with a T10 driver, and every part below carries an order number.",
+      "layers": [
+        { "ref": "REF 01-A", "label": "Outer shell", "note": "1.2 mm steel, powder-coated, 14 fasteners" },
+        { "ref": "REF 02-A", "label": "Inverter + MPPT board", "note": "2,400 W pure sine, conformal-coated" },
+        { "ref": "REF 03-B", "label": "48 V bus bar", "note": "Nickel-plated copper, blind-mate" },
+        { "ref": "REF 04-A", "label": "Cell cage", "note": "Extruded aluminum, isolates each cell pair" },
+        { "ref": "REF 05-C", "label": "LiFePO4 cells", "note": "32x 3.2 V prismatic, matched to 1%" }
+      ]
+    },
+    {
+      "id": "specs",
+      "kind": "spec_table",
+      "index": "05/10",
+      "stamp": "SPEC 05",
+      "title": "Full specification",
+      "groups": [
+        { "group": "POWER", "rows": [
+          { "k": "Continuous output", "v": "2,400 W" },
+          { "k": "Surge output, 10 s", "v": "4,800 W" },
+          { "k": "Capacity per module", "v": "1,536 Wh" },
+          { "k": "Maximum stack, 4 modules", "v": "6,144 Wh" },
+          { "k": "AC input", "v": "1,800 W" },
+          { "k": "Solar input, MPPT", "v": "1,200 W / 12-150 V" },
+          { "k": "Recharge 0-80%, AC", "v": "68 min" }
+        ]},
+        { "group": "PHYSICAL", "rows": [
+          { "k": "Module dimensions", "v": "412 x 288 x 186 mm" },
+          { "k": "Base unit weight", "v": "11.8 kg" },
+          { "k": "Add-on module weight", "v": "9.6 kg" },
+          { "k": "Shell", "v": "1.2 mm powder-coated steel" },
+          { "k": "Ingress rating", "v": "IP32" }
+        ]},
+        { "group": "ENDURANCE", "rows": [
+          { "k": "Rated cycles to 80% capacity", "v": "4,000" },
+          { "k": "Operating temperature", "v": "-10 C to 45 C" },
+          { "k": "Storage temperature", "v": "-20 C to 45 C" },
+          { "k": "Idle draw, display on", "v": "6 W" }
+        ]},
+        { "group": "COMPLIANCE", "rows": [
+          { "k": "Safety", "v": "UL 2743" },
+          { "k": "Emissions", "v": "FCC Part 15B" },
+          { "k": "Transport", "v": "UN 38.3" }
+        ]}
+      ]
+    },
+    {
+      "id": "box",
+      "kind": "in_the_box",
+      "index": "06/10",
+      "title": "In the box",
+      "items": [
+        { "qty": "1x", "item": "Onyx Cell base unit, module one installed" },
+        { "qty": "1x", "item": "AC charge cable, 1.8 m" },
+        { "qty": "1x", "item": "MC4 to XT90 solar cable, 3 m" },
+        { "qty": "1x", "item": "12 V car charge cable, 1.5 m" },
+        { "qty": "2x", "item": "Spare latch keys" },
+        { "qty": "1x", "item": "Printed field manual, 34 pages" }
+      ]
+    },
+    {
+      "id": "versus",
+      "kind": "versus",
+      "index": "07/10",
+      "title": "Versus the generator in the shed",
+      "columns": ["ONYX CELL", "2 kW GAS GENERATOR"],
+      "rows": [
+        { "k": "Noise at 7 m", "a": "0 dB", "b": "67 dB" },
+        { "k": "Cost per kWh", "a": "$0.04 grid / $0 solar", "b": "$0.91 gasoline" },
+        { "k": "Runs indoors", "a": "Yes", "b": "Never" },
+        { "k": "Scheduled maintenance", "a": "None", "b": "Oil every 50 hours" },
+        { "k": "Start at -10 C", "a": "2 seconds", "b": "Pull cord and choke" }
+      ]
+    },
+    {
+      "id": "proof",
+      "kind": "proof",
+      "index": "08/10",
+      "stamp": "LOGGED",
+      "title": "Field reports",
+      "quotes": [
+        {
+          "quote": "Ran the well pump, the fridge, and a chest freezer through a 3-day outage. The display said 41 hours left when the grid came back.",
+          "name": "Dana Whitcomb",
+          "role": "Cabin owner, Mendocino County",
+          "metric": "3-day outage, 41 h reserve remaining"
+        },
+        {
+          "quote": "The stacking bus is the cleanest modular design we have tested. Nothing to plug in, nothing to get wrong.",
+          "name": "Field Current",
+          "role": "Issue 18, bench review",
+          "metric": "Bench-tested at full stack"
+        },
+        {
+          "quote": "Two modules ride in the survey truck all season. Four years in, the capacity meter reads 91%.",
+          "name": "Marcus Oyelaran",
+          "role": "Wildlife survey lead, Owyhee basin",
+          "metric": "91% capacity after 4 years"
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "kind": "faq",
+      "index": "09/10",
+      "title": "Questions, answered plainly",
+      "items": [
+        { "q": "How fast does it ship?", "a": "Free freight in 3 business days to the lower 48 from Reno, NV. Alaska and Hawaii quoted at checkout, typically $85." },
+        { "q": "How do warranty claims work?", "a": "8 years, transferable. Email the serial number and the fault code from the display; a replacement module cross-ships within 5 business days. You return the old one in the same crate." },
+        { "q": "Can I repair it myself?", "a": "Yes. Every layer unbolts with a T10 driver and spare parts are stocked: latch $14, fan $22, display $48. Repair guides ship in the field manual and stay published for 10 years." },
+        { "q": "Which solar panels work?", "a": "Any panel or array between 12 and 150 V open circuit, up to 1,200 W, over standard MC4. The MPPT tracker handles the rest." },
+        { "q": "What happens in the cold?", "a": "It discharges to -10 C. Charging locks below 0 C to protect the cells, so park it above freezing to refill. No self-heater; that honesty costs you a winter charge plan and saves 4% idle drain." },
+        { "q": "Does it need an app?", "a": "No. Every function works from the front panel. Firmware updates load over USB-C if you ever want them; none are required for core operation." }
+      ]
+    }
+  ],
+  "cta_final": {
+    "index": "10/10",
+    "title": "Rated for the long quiet",
+    "body": "2,400 W continuous. Stackable to 6,144 Wh. Warrantied for 8 years. The generator can stay in town.",
+    "price": "$1,289",
+    "cta": { "label": "ADD TO CART, $1,289", "href": "#" },
+    "risk_reducers": ["8-year warranty", "45-day return window", "Ships free in 3 days"]
+  },
+  "footer": {
+    "drawing_no": "DWG LP-07-002",
+    "rev": "REV C",
+    "scale": "SCALE 1:1",
+    "date": "2026-07",
+    "columns": [
+      { "header": "PRODUCT", "links": ["Specifications", "Field manual", "Spare parts"] },
+      { "header": "SUPPORT", "links": ["Warranty", "Repair guides", "Contact"] },
+      { "header": "COMPANY", "links": ["About", "Dealers", "Privacy"] }
+    ],
+    "colophon": "ONYX CELL / RENO, NV / EST. 2021"
+  }
+}

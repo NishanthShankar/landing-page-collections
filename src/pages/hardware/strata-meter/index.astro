@@ -1,0 +1,351 @@
+---
+/*
+PAGE: hardware-001 / strata-meter
+PRODUCT: Strata Meter, a $119 pocket probe reading soil moisture, warmth, and feed at 5/15/30 cm for market gardeners
+MEMORABLE: the probe takes itself apart into labeled specimen layers while root drawings and depth rules sketch themselves in
+HERO ARCHETYPE: G (pedestal; object on a specimen board, copy orbiting asymmetrically; 04+G+Erode unused in catalogue)
+MOTION: entrance=T01 settle + hero plate stroke draw; scroll=T10 role reveals, T12+T32 pinned exploded probe, T11 moisture curve draw; micro=squiggle links, stem-nudge button, card lift + tape tilt, row hover; signature=Field sketch (the exploded probe drawing itself apart)
+*/
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource/atkinson-hyperlegible/400.css';
+import '@fontsource/atkinson-hyperlegible/700.css';
+import '@fontsource/courier-prime/400.css';
+
+const { meta, brand, hero, sections, footer } = content;
+const sec = (id) => sections.find((s) => s.id === id);
+const claim = sec('claim');
+const gallery = sec('gallery');
+const exploded = sec('exploded');
+const specs = sec('specs');
+const box = sec('box');
+const versus = sec('versus');
+const proof = sec('proof');
+const faq = sec('faq');
+const buy = sec('buy');
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: meta.product_name,
+  description: meta.meta_description,
+  brand: { '@type': 'Brand', name: brand.logo_text },
+  material: 'beech, brass, steel, ash',
+  offers: {
+    '@type': 'Offer',
+    price: '119',
+    priceCurrency: 'USD',
+    availability: 'https://schema.org/InStock',
+  },
+};
+---
+
+<Base title={meta.title_tag} description={meta.meta_description} jsonLd={jsonLd}>
+  <header class="nav" data-nav>
+    <a class="wordmark" href="#top">{brand.logo_text}</a>
+    <nav aria-label="Page sections">
+      <a class="squiggle" href="#specs">Specs</a>
+      <a class="squiggle" href="#gallery">Details</a>
+      <a class="squiggle" href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="#buy">{hero.price} <span class="stem" aria-hidden="true">&rarr;</span></a>
+  </header>
+
+  <main id="top">
+    <!-- HERO: archetype G, pedestal -->
+    <section class="hero">
+      <div class="hero-orbit hero-orbit-left" data-entrance>
+        <p class="tag">{hero.eyebrow}</p>
+        <h1>{hero.headline}</h1>
+        <p class="hero-subhead">{hero.subhead}</p>
+      </div>
+
+      <figure class="hero-plate" data-entrance role="img" aria-label={hero.media.alt}>
+        <svg class="plate-svg" viewBox="0 0 560 640" fill="none" aria-hidden="true">
+          <!-- depth rules -->
+          <g class="draw draw-rules" stroke="var(--color-line)" stroke-width="1" stroke-dasharray="5 6">
+            <path d="M40 300 H520" />
+            <path d="M40 420 H520" />
+            <path d="M40 560 H520" />
+          </g>
+          <!-- soil line -->
+          <path class="draw" d="M30 238 C 120 232, 200 244, 300 238 S 480 230, 535 240" stroke="var(--color-ink)" stroke-width="1.5" />
+          <!-- probe: head, shaft, bands, tip -->
+          <g class="draw draw-probe" stroke="var(--color-ink)" stroke-width="1.5">
+            <rect x="242" y="60" width="76" height="108" rx="8" />
+            <rect x="256" y="78" width="48" height="52" rx="2" />
+            <path d="M262 146 H298 M262 156 H286" />
+            <path d="M272 60 V44 a8 8 0 0 1 16 0 V60" />
+            <path d="M266 168 h28 v70 h-28 z" />
+            <path d="M270 238 h20 v300 h-20 z" />
+            <path d="M270 292 h20 v18 h-20 z M270 412 h20 v18 h-20 z M270 552 h20 v18 h-20 z" />
+            <path d="M270 570 L280 606 L290 570" />
+          </g>
+          <!-- companion root profile: carrot -->
+          <g class="draw draw-roots" stroke="var(--color-ink)" stroke-width="1.5">
+            <path d="M420 238 C 416 300, 414 360, 418 420 C 420 470, 424 480, 428 500 C 432 480, 436 470, 438 420 C 442 360, 440 300, 436 238" />
+            <path d="M418 320 c -14 6, -22 14, -30 26 M438 360 c 12 6, 18 12, 26 24 M420 430 c -10 8, -14 16, -18 28" />
+            <path d="M428 238 C 420 210, 400 196, 384 192 M428 238 C 430 204, 444 190, 462 184 M428 238 C 424 214, 428 196, 428 182" />
+          </g>
+          <!-- band ticks to rules -->
+          <g class="draw" stroke="var(--color-accent-2)" stroke-width="1">
+            <path d="M290 301 H360 M290 421 H360 M290 561 H360" />
+          </g>
+        </svg>
+        <figcaption class="tag plate-caption">Fig. 0  probe and root profile, drawn to shared depth rules</figcaption>
+        <!-- marginalia annotations with connector lines -->
+        <ul class="annotations" aria-hidden="true">
+          {hero.annotations.map((a, i) => (
+            <li class={`annot annot-${i}`} data-entrance><span class="annot-line"></span>{a.label}</li>
+          ))}
+        </ul>
+      </figure>
+
+      <div class="hero-orbit hero-orbit-right" data-entrance>
+        <p class="price"><span class="price-num">{hero.price}</span> <span class="tag">{hero.ship_line}</span></p>
+        <a class="btn btn-primary" href="#buy">{hero.cta_primary.label} <span class="stem" aria-hidden="true">&rarr;</span></a>
+        <a class="squiggle hero-secondary" href={hero.cta_secondary.href}>{hero.cta_secondary.label}</a>
+        <ul class="reducers">
+          {hero.risk_reducers.map((r) => <li class="tag">{r}</li>)}
+        </ul>
+      </div>
+    </section>
+
+    <div class="drawn-rule" aria-hidden="true"><svg viewBox="0 0 1200 8" preserveAspectRatio="none"><path d="M0 4 C 150 2, 300 6, 450 4 S 750 2, 900 5 S 1100 6, 1200 3" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+
+    <!-- THE ONE CLAIM -->
+    <section class="claim section" id="claim">
+      <div class="section-head" data-reveal>
+        <p class="tag">{claim.eyebrow}</p>
+        <h2>{claim.title}</h2>
+      </div>
+      <div class="claim-body">
+        <p data-reveal>{claim.body}</p>
+        <figure class="claim-chart" data-reveal>
+          <svg viewBox="0 0 520 240" fill="none" aria-label="Chart: moisture at 5 centimeters swings daily while 30 centimeters stays steady">
+            <g stroke="var(--color-line)" stroke-width="1">
+              <path d="M50 20 V200 H500" />
+              <path d="M50 65 H500 M50 110 H500 M50 155 H500" stroke-dasharray="4 6" />
+            </g>
+            <path class="curve curve-a" d="M50 90 C 90 170, 120 60, 160 150 C 200 190, 230 80, 270 160 C 310 195, 340 100, 380 170 C 420 195, 460 120, 500 180" stroke="var(--color-accent-2)" stroke-width="1.5" />
+            <path class="curve curve-b" d="M50 96 C 130 100, 210 108, 290 116 C 370 124, 440 130, 500 136" stroke="var(--color-accent)" stroke-width="2" />
+            <g class="chart-labels" font-family="var(--font-mono)" font-size="12" fill="var(--color-ink-soft)">
+              <text x="56" y="36">VWC %</text>
+              <text x="380" y="150" fill="var(--color-accent-2)">band A, 5 cm</text>
+              <text x="330" y="112" fill="var(--color-accent)">band B, 15 cm</text>
+              <text x="440" y="216">June 2 to 8</text>
+            </g>
+          </svg>
+          <figcaption class="tag">{claim.artifact_caption}</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- DETAIL GALLERY -->
+    <section class="gallery section" id="gallery">
+      <div class="section-head" data-reveal>
+        <p class="tag">{gallery.eyebrow}</p>
+        <h2>{gallery.title}</h2>
+      </div>
+      <div class="gallery-row">
+        <figure class="specimen-card card-a" data-reveal role="img" aria-label={gallery.crops[0].alt}>
+          <span class="tape" aria-hidden="true"></span>
+          <svg viewBox="0 0 200 140" fill="none" stroke="var(--color-ink)" stroke-width="1.5" aria-hidden="true">
+            <path d="M30 30 h140 v80 h-140 z" />
+            <path d="M30 55 h140 M30 85 h140" />
+            <circle cx="60" cy="70" r="2" fill="var(--color-ink)" /><circle cx="100" cy="70" r="2" fill="var(--color-ink)" /><circle cx="140" cy="70" r="2" fill="var(--color-ink)" />
+          </svg>
+          <figcaption class="tag">{gallery.crops[0].caption}</figcaption>
+        </figure>
+        <figure class="specimen-card card-b" data-reveal role="img" aria-label={gallery.crops[1].alt}>
+          <span class="tape" aria-hidden="true"></span>
+          <svg viewBox="0 0 200 140" fill="none" stroke="var(--color-ink)" stroke-width="1.5" aria-hidden="true">
+            <rect x="55" y="18" width="90" height="104" rx="8" />
+            <rect x="68" y="32" width="64" height="48" rx="2" />
+            <path d="M74 44 h34 M74 56 h48 M74 68 h26" stroke-width="1" />
+            <circle cx="84" cy="102" r="7" /><circle cx="116" cy="102" r="7" />
+          </svg>
+          <figcaption class="tag">{gallery.crops[1].caption}</figcaption>
+        </figure>
+        <figure class="specimen-card card-c" data-reveal role="img" aria-label={gallery.crops[2].alt}>
+          <span class="tape" aria-hidden="true"></span>
+          <svg viewBox="0 0 200 140" fill="none" stroke="var(--color-ink)" stroke-width="1.5" aria-hidden="true">
+            <path d="M70 110 a30 18 0 1 1 60 0 a30 18 0 1 1 -60 0" />
+            <path d="M84 96 v-40 a16 16 0 0 1 32 0 v40" />
+            <path d="M100 40 v-14 a7 7 0 0 1 14 0" />
+          </svg>
+          <figcaption class="tag">{gallery.crops[2].caption}</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="drawn-rule" aria-hidden="true"><svg viewBox="0 0 1200 8" preserveAspectRatio="none"><path d="M0 5 C 180 7, 340 2, 520 5 S 860 7, 1040 3 S 1160 4, 1200 5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+
+    <!-- EXPLODED VIEW: T32 in a T12 pin. The signature. -->
+    <section class="exploded" id="exploded" data-exploded>
+      <div class="exploded-pin">
+        <div class="section-head" data-reveal>
+          <p class="tag">{exploded.eyebrow}</p>
+          <h2>{exploded.title}</h2>
+          <p class="exploded-lede">{exploded.body}</p>
+        </div>
+        <div class="exploded-scene">
+          <svg class="exploded-svg" viewBox="0 0 300 640" fill="none" stroke="var(--color-ink)" stroke-width="1.5" aria-label="Exploded drawing of the probe separating into five labeled parts">
+            <g class="xl xl-0"><path d="M132 40 v-14 a18 18 0 0 1 36 0 v14" /><rect x="122" y="40" width="56" height="18" rx="4" /></g>
+            <g class="xl xl-1"><rect x="112" y="86" width="76" height="96" rx="8" /><rect x="126" y="102" width="48" height="44" rx="2" /><path d="M132 160 h36 M132 170 h22" /></g>
+            <g class="xl xl-2"><path d="M136 216 h28 v160 h-28 z" /><path d="M140 236 h20 M140 256 h20" stroke-width="1" /></g>
+            <g class="xl xl-3"><path d="M134 410 h32 v16 h-32 z M134 452 h32 v16 h-32 z M134 494 h32 v16 h-32 z" stroke="var(--color-accent-2)" /></g>
+            <g class="xl xl-4"><path d="M138 546 h24 l-12 44 z" /></g>
+          </svg>
+          <ol class="exploded-labels">
+            {exploded.layers.map((l, i) => (
+              <li class={`xlabel xlabel-${i}`}><span class="xlabel-title">{l.label}</span><span class="tag">{l.note}</span></li>
+            ))}
+          </ol>
+        </div>
+      </div>
+      <div class="exploded-steps" aria-hidden="true">
+        <div class="xstep" data-step="0"></div>
+        <div class="xstep" data-step="1"></div>
+        <div class="xstep" data-step="2"></div>
+        <div class="xstep" data-step="3"></div>
+        <div class="xstep" data-step="4"></div>
+      </div>
+    </section>
+
+    <!-- SPEC TABLE -->
+    <section class="specs section" id="specs">
+      <div class="section-head" data-reveal>
+        <p class="tag">{specs.eyebrow}</p>
+        <h2>{specs.title}</h2>
+      </div>
+      <table class="spec-table" data-reveal>
+        <tbody>
+          {specs.groups.map((g) => (
+            <>
+              <tr class="spec-group"><th colspan="2" scope="colgroup">{g.group}</th></tr>
+              {g.rows.map((r) => (
+                <tr><th scope="row">{r.k}</th><td>{r.v}</td></tr>
+              ))}
+            </>
+          ))}
+        </tbody>
+      </table>
+      <p class="specs-cta" data-reveal><a class="btn btn-primary" href="#buy">{hero.cta_primary.label} <span class="stem" aria-hidden="true">&rarr;</span></a> <span class="tag">3-year warranty. 30-day returns.</span></p>
+    </section>
+
+    <!-- IN THE BOX: seed packets -->
+    <section class="box section" id="box">
+      <div class="section-head" data-reveal>
+        <p class="tag">{box.eyebrow}</p>
+        <h2>{box.title}</h2>
+      </div>
+      <ul class="packets">
+        {box.items.map((it, i) => (
+          <li class={`packet packet-${i}`} data-reveal>
+            <svg viewBox="0 0 120 150" fill="none" stroke="var(--color-ink)" stroke-width="1.5" aria-hidden="true">
+              <path d="M14 26 L60 10 L106 26 V138 H14 Z" />
+              <path d="M14 26 L60 42 L106 26" />
+              <path d="M30 70 h60 M30 88 h44" stroke="var(--color-line)" stroke-width="1" />
+            </svg>
+            <span class="packet-qty tag">{it.qty}</span>
+            <span class="packet-name">{it.item}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <!-- VERSUS -->
+    <section class="versus section" id="versus">
+      <div class="section-head" data-reveal>
+        <p class="tag">{versus.eyebrow}</p>
+        <h2>{versus.title}</h2>
+      </div>
+      <table class="versus-table" data-reveal>
+        <thead>
+          <tr><td></td>{versus.columns.map((c) => <th scope="col">{c}</th>)}</tr>
+        </thead>
+        <tbody>
+          {versus.rows.map((r) => (
+            <tr><th scope="row">{r.k}</th><td>{r.a}</td><td class="versus-win">{r.b}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+
+    <div class="drawn-rule" aria-hidden="true"><svg viewBox="0 0 1200 8" preserveAspectRatio="none"><path d="M0 3 C 200 6, 380 2, 560 5 S 900 3, 1200 6" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+
+    <!-- PROOF -->
+    <section class="proof section" id="proof">
+      <div class="section-head" data-reveal>
+        <p class="tag">{proof.eyebrow}</p>
+        <h2>{proof.title}</h2>
+      </div>
+      <div class="proof-row">
+        {proof.quotes.map((q) => (
+          <figure class="specimen-card proof-card" data-reveal>
+            <span class="tape" aria-hidden="true"></span>
+            <blockquote>{q.quote}</blockquote>
+            <figcaption>
+              <span class="proof-name">{q.name}</span>, {q.role}, {q.company}
+              <span class="tag proof-metric">{q.metric}</span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+      <p class="press" data-reveal>&ldquo;{proof.press.quote}&rdquo; <span class="tag">{proof.press.source}</span></p>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq section" id="faq">
+      <div class="section-head" data-reveal>
+        <p class="tag">Common questions</p>
+        <h2>Asked at the market stall</h2>
+      </div>
+      <div class="faq-list" data-reveal>
+        {faq.items.map((item) => (
+          <details class="faq-item">
+            <summary>{item.q}</summary>
+            <p>{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final section" id="buy">
+      <div class="final-inner" data-reveal>
+        <p class="tag">{buy.eyebrow}</p>
+        <h2>{buy.title}</h2>
+        <p class="final-body">{buy.body}</p>
+        <a class="btn btn-primary btn-big" href={buy.cta.href}>{buy.cta.label} <span class="stem" aria-hidden="true">&rarr;</span></a>
+        <ul class="reducers reducers-center">
+          {buy.risk_reducers.map((r) => <li class="tag">{r}</li>)}
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="drawn-rule rule-footer" aria-hidden="true"><svg viewBox="0 0 1200 8" preserveAspectRatio="none"><path d="M0 4 C 160 6, 320 2, 480 5 S 800 6, 960 3 S 1120 5, 1200 4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+    <div class="footer-cols">
+      {footer.columns.map((c) => (
+        <div class="footer-col">
+          <p class="tag footer-header">{c.header}</p>
+          <ul>{c.links.map((l) => <li><a class="squiggle" href="#top">{l}</a></li>)}</ul>
+        </div>
+      ))}
+      <div class="footer-col footer-brand">
+        <p class="footer-wordmark">{brand.logo_text}</p>
+        <p class="footer-tagline">{brand.tagline}</p>
+      </div>
+    </div>
+    <p class="tag colophon">{footer.colophon}</p>
+  </footer>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

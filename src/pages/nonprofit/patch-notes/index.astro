@@ -1,0 +1,274 @@
+---
+// PAGE: nonprofit-025 / patch-notes
+// PRODUCT: Patch Notes, a video game preservation archive that buys at-risk games, images them at flux level, clears reading-room rights, and shelves them in public libraries.
+// MEMORABLE: An arcade cabinet screen browsing the save files of games rescued from deletion, with a donation flow that drops a real coin into a slot.
+// HERO ARCHETYPE: F (console frame: the cabinet-screen savefile browser), checked against catalogue.json (F + Silkscreen + 0A1220/EDF2F7/35D0E0 collides with nothing).
+// MOTION: entrance=boot sequence (HUD instant, headline 3-frame steps, score tally T05, sprite drop T40) scroll=T15 health-bar level progress + T11/T40 sprite walk on the theory rule + stepped T10 role reveals micro=button press drop, T39 glitch hover, tile sprite idles, blinking cursors signature=Insert coin (T05 +100) with the konami Player Two swap as the documented easter egg.
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource/silkscreen/400.css';
+import '@fontsource/silkscreen/700.css';
+import '@fontsource/ibm-plex-sans/400.css';
+import '@fontsource/ibm-plex-sans/500.css';
+
+const { meta, brand, nav, hero, sections, footer } = content;
+const stakes = sections.find((s) => s.id === 'stakes');
+const theory = sections.find((s) => s.id === 'theory');
+const equivalences = sections.find((s) => s.id === 'equivalences');
+const transparency = sections.find((s) => s.id === 'transparency');
+const voices = sections.find((s) => s.id === 'voices');
+const donate = sections.find((s) => s.id === 'donate');
+const ctaFinal = sections.find((s) => s.id === 'cta_final');
+const scorePadded = String(hero.score).padStart(6, '0');
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'NGO',
+  name: meta.product_name,
+  description: meta.meta_description,
+  foundingDate: '2017',
+  areaServed: 'United States',
+  identifier: 'EIN 82-4471938',
+  nonprofitStatus: 'Nonprofit501c3',
+  potentialAction: {
+    '@type': 'DonateAction',
+    target: new URL(Astro.url.pathname + '#donate', Astro.site ?? 'https://landing-pages.example.com').href,
+  },
+};
+---
+
+<Base title={meta.title_tag} description={meta.meta_description} jsonLd={jsonLd}>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <p class="nav-wordmark">{brand.logo_text}</p>
+    <nav class="nav-links" aria-label="Page sections">
+      {nav.anchors.map((a) => <a href={a.href}>{a.label}</a>)}
+    </nav>
+    <div class="nav-progress" aria-hidden="true" data-progress>
+      {Array.from({ length: 12 }).map(() => <i></i>)}
+    </div>
+    <a class="btn btn-primary nav-cta" href={nav.cta.href}>{nav.cta.label}</a>
+  </header>
+
+  <main id="main">
+    <!-- HERO: archetype F, the cabinet screen -->
+    <section class="hero" aria-labelledby="hero-h">
+      <p class="eyebrow">{hero.eyebrow}</p>
+      <div class="cabinet" data-boot>
+        <div class="hud">
+          <span class="hud-label">{hero.hud_world}</span>
+          <span class="hud-label hud-score">SCORE <b data-score={hero.score}>{scorePadded}</b></span>
+        </div>
+        <h1 id="hero-h" class="hero-headline" data-boot-headline>{hero.headline}</h1>
+        <p class="hero-subhead">{hero.subhead}</p>
+        <p class="hero-proof hud-label">{hero.proof_atom}</p>
+        <div class="hero-cta-row">
+          <a class="btn btn-primary" href={hero.cta_primary.href}>{hero.cta_primary.label}</a>
+          <p class="risk-reducer">{hero.risk_reducer}</p>
+        </div>
+
+        <div class="savefiles" role="list" aria-label="Recently rescued games">
+          <p class="hud-label savefiles-title">{hero.savefile_browser.title}</p>
+          {hero.savefile_browser.slots.map((s, i) => (
+            <div class="savefile" role="listitem" data-boot-slot style={`--slot:${i}`}>
+              <span class="hud-label sf-slot">{s.slot}</span>
+              <span class="sf-game">{s.game}</span>
+              <span class:list={['hud-label', 'sf-status', { 'is-waiting': s.status === 'AWAITING FUNDS' }]}>{s.status}</span>
+              <span class="sf-detail">{s.detail}</span>
+            </div>
+          ))}
+        </div>
+
+        <!-- Grid violation: the floppy sprite breaks out of the cabinet bezel. -->
+        <svg class="sprite sprite-floppy breakout" viewBox="0 0 8 8" width="64" height="64" shape-rendering="crispEdges" aria-hidden="true" data-boot-sprite>
+          <rect x="0" y="0" width="8" height="8" fill="#35D0E0"/>
+          <rect x="2" y="0" width="4" height="3" fill="#0A1220"/>
+          <rect x="4" y="1" width="1" height="2" fill="#35D0E0"/>
+          <rect x="1" y="4" width="6" height="3" fill="#FFD23F"/>
+          <rect x="2" y="5" width="4" height="1" fill="#0A1220"/>
+          <rect x="7" y="0" width="1" height="1" fill="#0A1220"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- STAKES -->
+    <section id="stakes" class="band" aria-labelledby="stakes-h">
+      <p class="hud-label band-world" data-reveal="head">{stakes.hud_world}</p>
+      <h2 id="stakes-h" class="band-heading" data-reveal="head">{stakes.heading}</h2>
+      <p class="band-body" data-reveal="body">{stakes.body}</p>
+      <table class="scoreboard" data-reveal="frame">
+        <caption class="visually-hidden">The scale of game loss, in numbers</caption>
+        <thead>
+          <tr><th class="hud-label" scope="col">COUNT</th><th class="hud-label" scope="col">WHAT IT MEANS</th><th class="hud-label" scope="col">SOURCE</th></tr>
+        </thead>
+        <tbody>
+          {stakes.numbers.map((n, i) => (
+            <tr data-reveal="body" style={`--reveal-index:${i}`}>
+              <td class="score-value">{n.value}</td>
+              <td class="score-label">{n.label}</td>
+              <td class="score-source">{n.source_line}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+
+    <!-- THEORY OF CHANGE: the spine. Walker sprite traverses the rule as you scroll. -->
+    <section id="theory" class="band band-theory" aria-labelledby="theory-h">
+      <p class="hud-label band-world" data-reveal="head">{theory.hud_world}</p>
+      <h2 id="theory-h" class="band-heading" data-reveal="head">{theory.heading}</h2>
+      <div class="walk-rule" aria-hidden="true">
+        <svg class="sprite sprite-walker" viewBox="0 0 8 8" width="32" height="32" shape-rendering="crispEdges" data-walker>
+          <rect x="1" y="0" width="6" height="5" fill="#35D0E0"/>
+          <rect x="2" y="1" width="2" height="2" fill="#0A1220"/>
+          <rect x="5" y="1" width="1" height="2" fill="#FF3B3B"/>
+          <g class="legs-a"><rect x="1" y="5" width="2" height="3" fill="#35D0E0"/><rect x="5" y="5" width="2" height="3" fill="#35D0E0"/></g>
+          <g class="legs-b"><rect x="2" y="5" width="2" height="3" fill="#35D0E0"/><rect x="4" y="5" width="2" height="3" fill="#35D0E0"/></g>
+        </svg>
+      </div>
+      <ol class="stages">
+        {theory.steps.map((s, i) => (
+          <li class="stage" data-reveal="frame" style={`--reveal-index:${i}`}>
+            <p class="hud-label stage-no">STAGE {i + 1}</p>
+            <h3 class="stage-title">{s.title}</h3>
+            <p class="stage-body">{s.body}</p>
+            <p class="hud-label stage-artifact">{s.artifact}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <!-- EQUIVALENCES: power-up tiles feeding the donate presets -->
+    <section id="equivalences" class="band" aria-labelledby="equiv-h">
+      <p class="hud-label band-world" data-reveal="head">{equivalences.hud_world}</p>
+      <h2 id="equiv-h" class="band-heading" data-reveal="head">{equivalences.heading}</h2>
+      <ul class="powerups">
+        {equivalences.items.map((e, i) => (
+          <li class:list={['powerup', { 'is-anchor': i === 2 }]} data-reveal="sprite" style={`--reveal-index:${i}`}>
+            {i === 0 && (
+              <svg class="sprite" viewBox="0 0 8 8" width="40" height="40" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="0" y="0" width="8" height="8" fill="#35D0E0"/><rect x="2" y="0" width="4" height="3" fill="#0A1220"/><rect x="4" y="1" width="1" height="2" fill="#35D0E0"/><rect x="1" y="4" width="6" height="3" fill="#FFD23F"/><rect x="7" y="0" width="1" height="1" fill="#0A1220"/>
+              </svg>
+            )}
+            {i === 1 && (
+              <svg class="sprite" viewBox="0 0 8 8" width="40" height="40" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="1" y="0" width="6" height="8" fill="#FF3B3B"/><rect x="2" y="1" width="4" height="3" fill="#FFD23F"/><rect x="2" y="5" width="4" height="1" fill="#0A1220"/><rect x="2" y="7" width="4" height="1" fill="#0A1220"/>
+              </svg>
+            )}
+            {i === 2 && (
+              <svg class="sprite" viewBox="0 0 8 8" width="40" height="40" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="2" y="1" width="4" height="1" fill="#FFD23F"/><rect x="1" y="2" width="6" height="4" fill="#FFD23F"/><rect x="2" y="6" width="4" height="1" fill="#FFD23F"/><rect x="2" y="2" width="1" height="1" fill="#FFF3C4"/><rect x="5" y="5" width="1" height="1" fill="#B98F1E"/><rect x="4" y="6" width="2" height="1" fill="#B98F1E"/>
+              </svg>
+            )}
+            {i === 3 && (
+              <svg class="sprite" viewBox="0 0 8 8" width="40" height="40" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="0" y="2" width="8" height="6" fill="#35D0E0"/><rect x="1" y="3" width="6" height="4" fill="#0A1220"/><rect x="2" y="4" width="1" height="1" fill="#FFD23F"/><rect x="4" y="4" width="1" height="1" fill="#FFD23F"/><rect x="6" y="4" width="1" height="1" fill="#FFD23F"/><rect x="3" y="0" width="2" height="2" fill="#35D0E0"/>
+              </svg>
+            )}
+            <p class="powerup-amount">${e.amount}</p>
+            <p class="powerup-outcome">{e.outcome}</p>
+            <p class="hud-label powerup-basis">{e.basis}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <!-- TRANSPARENCY -->
+    <section id="transparency" class="band" aria-labelledby="transp-h">
+      <p class="hud-label band-world" data-reveal="head">{transparency.hud_world}</p>
+      <h2 id="transp-h" class="band-heading" data-reveal="head">{transparency.heading}</h2>
+      <p class="band-body" data-reveal="body">{transparency.body}</p>
+      <dl class="allocation">
+        {transparency.allocation.map((a, i) => (
+          <div class="alloc-row" data-reveal="body" style={`--reveal-index:${i}`}>
+            <dt class="alloc-label">{a.label}</dt>
+            <dd class="alloc-value"><b class="alloc-pct" data-count={a.pct}>{a.pct}</b>%</dd>
+            <dd class="alloc-bar" aria-hidden="true" style={`--cells:${Math.round(a.pct / 4)}`}>
+              {Array.from({ length: 25 }).map((_, c) => <i class:list={[{ 'is-fill': c < Math.round(a.pct / 4) }]}></i>)}
+            </dd>
+          </div>
+        ))}
+      </dl>
+      <ul class="artifacts">
+        {transparency.artifacts.map((a) => <li><a class="link" href={a.href}>{a.label}</a></li>)}
+      </ul>
+    </section>
+
+    <!-- VOICES -->
+    <section class="band band-voices" aria-labelledby="voices-h">
+      <p class="hud-label band-world" data-reveal="head">{voices.hud_world}</p>
+      <h2 id="voices-h" class="visually-hidden">Voices from the archive</h2>
+      {voices.quotes.map((q, i) => (
+        <figure class:list={['dialogue', i === 0 ? 'is-p1' : 'is-p2']} data-reveal="frame" style={`--reveal-index:${i}`}>
+          <figcaption class="hud-label dialogue-player">{i === 0 ? '1UP / COMMUNITY' : '2UP / DONOR'}</figcaption>
+          <blockquote class="dialogue-quote">{q.quote}</blockquote>
+          <p class="dialogue-name">{q.name}, <span class="dialogue-role">{q.role}</span></p>
+        </figure>
+      ))}
+    </section>
+
+    <!-- DONATE BOX -->
+    <section id="donate" class="band band-donate" aria-labelledby="donate-h">
+      <div class="donate-box" data-reveal="frame">
+        <p class="hud-label band-world">{donate.hud_world}</p>
+        <h2 id="donate-h" class="band-heading donate-heading">{donate.heading}</h2>
+
+        <fieldset class="cadence" data-cadence>
+          <legend class="visually-hidden">Gift frequency</legend>
+          <label class="cadence-opt"><input type="radio" name="cadence" value="once" checked /><span>One time</span></label>
+          <label class="cadence-opt"><input type="radio" name="cadence" value="monthly" /><span>Monthly</span></label>
+        </fieldset>
+        <p class="cadence-line hud-label" data-cadence-line hidden>{donate.cadence.monthly_line}</p>
+
+        <fieldset class="presets" data-presets>
+          <legend class="visually-hidden">Gift amount</legend>
+          {donate.presets.map((p, i) => (
+            <label class:list={['preset', { 'is-anchor': i === donate.anchor_index }]}>
+              <input type="radio" name="amount" value={p} checked={i === donate.anchor_index} />
+              <span>${p}</span>
+            </label>
+          ))}
+          <label class="preset preset-custom">
+            <span class="visually-hidden">Custom amount in dollars</span>
+            <input type="number" name="custom" min="1" placeholder="$___" data-custom />
+          </label>
+        </fieldset>
+
+        <p class="equivalence-line" data-equivalence aria-live="polite">{donate.equivalence_lines[String(donate.presets[donate.anchor_index])]}</p>
+
+        <div class="donate-action">
+          <button class="btn btn-primary btn-give" type="button" data-give>{donate.cta.label}</button>
+          <span class="coin-slot" aria-hidden="true" data-slot>
+            <svg class="sprite sprite-coin" viewBox="0 0 8 8" width="24" height="24" shape-rendering="crispEdges" data-coin>
+              <rect x="2" y="1" width="4" height="1" fill="#FFD23F"/><rect x="1" y="2" width="6" height="4" fill="#FFD23F"/><rect x="2" y="6" width="4" height="1" fill="#FFD23F"/><rect x="2" y="2" width="1" height="1" fill="#FFF3C4"/><rect x="5" y="5" width="1" height="1" fill="#B98F1E"/><rect x="4" y="6" width="2" height="1" fill="#B98F1E"/>
+            </svg>
+          </span>
+        </div>
+        <p class="risk-reducer">{donate.risk_reducer}</p>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="band band-final" aria-labelledby="final-h">
+      <h2 id="final-h" class="band-heading" data-reveal="head">{ctaFinal.heading}</h2>
+      <p class="band-body" data-reveal="body">{ctaFinal.line}</p>
+      <a class="btn btn-primary" href={ctaFinal.cta.href} data-reveal="body" style="--reveal-index:1">{ctaFinal.cta.label}</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-attract" data-blink>{footer.attract}</p>
+    <ul class="footer-links">
+      {footer.links.map((l) => <li><a class="link" href={l.href}>{l.label}</a></li>)}
+    </ul>
+    <p class="footer-note">{footer.note}</p>
+    <p class="hud-label footer-colophon">{footer.colophon}</p>
+  </footer>
+</Base>
+
+<script>
+  import './_page.js';
+</script>

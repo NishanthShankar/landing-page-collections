@@ -1,0 +1,164 @@
+{
+  "meta": {
+    "product_name": "Night Bell",
+    "product_category": "mobile-app",
+    "page_type": "mobile-app",
+    "design_language": "16-bento-console",
+    "title_tag": "Night Bell: on-call alerts that let you sleep",
+    "meta_description": "Sleep-safe escalation for on-call engineers. Low-severity pages wait for morning; real incidents ring through. Free for one service."
+  },
+  "brand": {
+    "logo_text": "Night Bell",
+    "tagline": "The pager that respects sleep.",
+    "status_chip": "on call: quiet"
+  },
+  "hero": {
+    "eyebrow": "iOS + Android / On-call",
+    "headline": "The pager that respects sleep.",
+    "subhead": "Night Bell holds low-severity pages until morning, rings through for the real ones, and logs every decision it made while you slept.",
+    "badges": { "mode": "store", "platforms": ["iOS", "Android"] },
+    "risk_reducer": "Free for one service. Team is $6.50 per responder, monthly. No ads either way.",
+    "frame_screen": {
+      "clock": "23:41",
+      "shield_line": "Quiet until 07:00",
+      "watched_line": "3 services watched",
+      "held": [
+        { "sev": "sev-3", "line": "edge-cache: hit ratio 91.2%, below 93% floor" },
+        { "sev": "sev-4", "line": "backup runner finished 11m late" },
+        { "sev": "sev-3", "line": "cert for staging.kestrel.dev renews in 6d" }
+      ]
+    }
+  },
+  "hero_panels": {
+    "stat": { "label": "pages held this month", "value": 4182, "delta": "+312 vs June", "unit": "" },
+    "spark": { "label": "escalations, 30 nights", "note": "9 rang through / 4,182 held" },
+    "feed_label": "tonight's feed",
+    "feed_seed": [
+      "23:08:12 hold sev-3 edge-cache hit-ratio",
+      "23:26:47 hold sev-4 backup-runner late",
+      "23:41:03 arm quiet-hours until 07:00"
+    ],
+    "feed_pool": [
+      "00:14:29 hold sev-3 queue depth 1,204",
+      "00:52:10 hold sev-4 disk 81% on ci-04",
+      "01:33:58 auto-ack flapping check edge-cache",
+      "02:07:41 hold sev-3 p95 412ms on /search",
+      "02:48:16 hold sev-4 cron drift 44s",
+      "03:11:52 dedupe 3 pages into 1 incident"
+    ],
+    "detached": { "label": "morning digest", "note": "07:00 daily", "lines": ["7 held", "1 auto-acked", "0 woke you"] }
+  },
+  "sections": [
+    {
+      "id": "moments",
+      "kind": "moment_group",
+      "title": "Three moments, one quiet night",
+      "moments": [
+        {
+          "time_label": "23:40, lights out",
+          "situation": "You plug in the phone. Night Bell arms itself.",
+          "body": "Quiet hours come from your actual sleep schedule, not a settings page you forgot. Anything below your wake threshold queues silently for the morning digest.",
+          "screen": { "title": "Quiet hours armed", "lines": ["Quiet until 07:00", "Wake threshold: sev-2", "3 services watched"] }
+        },
+        {
+          "time_label": "03:12, the real one",
+          "situation": "api-gateway throws a sev-1. This one matters.",
+          "body": "Critical pages ring through Do Not Disturb with rising volume and keep ringing until acknowledged, then escalate to your secondary at minute five. Every hold, ring, and handoff is logged with a timestamp you can defend.",
+          "screen": { "title": "sev-1 / api-gateway", "lines": ["5xx rate 8.4% for 4m", "Ringing: rising volume", "Slide to acknowledge"] }
+        },
+        {
+          "time_label": "07:05, kettle on",
+          "situation": "The digest is waiting with the kettle.",
+          "body": "Seven pages held, one auto-acknowledged flapper, zero times woken. Skim it in forty seconds, tap through to anything that still smells wrong.",
+          "screen": { "title": "Morning digest", "lines": ["7 held overnight", "1 auto-acked (flapping)", "Woke you: 0 times"] }
+        }
+      ]
+    },
+    {
+      "id": "walkthrough",
+      "kind": "rail",
+      "title": "One incident, start to finish",
+      "intro": "Scroll through the night of 12 June, exactly as Night Bell logged it.",
+      "states": [
+        {
+          "label": "03:12:07 detected",
+          "lamp": "negative",
+          "screen_title": "sev-1 / api-gateway",
+          "screen_lines": ["5xx rate 8.4%", "threshold: 2% for 3m", "classifying..."],
+          "log": ["03:12:07 page received sev-1", "03:12:07 class: wake (above threshold)"]
+        },
+        {
+          "label": "03:12:11 you are ringing",
+          "lamp": "accent",
+          "screen_title": "Ringing: Sam",
+          "screen_lines": ["volume 2 of 5, rising", "secondary in 04:49", "slide to acknowledge"],
+          "log": ["03:12:11 ring primary (sam)", "03:12:38 volume step 2/5"]
+        },
+        {
+          "label": "03:13:02 acknowledged",
+          "lamp": "positive",
+          "screen_title": "Acked by Sam",
+          "screen_lines": ["ring to ack: 51s", "runbook: gateway-5xx", "digest updated"],
+          "log": ["03:13:02 ack by sam, 51s", "03:13:02 escalation cancelled"]
+        }
+      ]
+    },
+    {
+      "id": "depth",
+      "kind": "depth",
+      "title": "The policy is yours to read",
+      "body": "Escalation is a five-line policy, not a wizard. Import your PagerDuty schedule or point a webhook at us; either way the policy ships with the app and works offline.",
+      "artifact_label": "escalation.policy",
+      "artifact_lines": [
+        "quiet_hours: from sleep_schedule",
+        "wake_at: sev <= 2",
+        "ring: rising, max 5 steps",
+        "escalate_after: 5m -> secondary",
+        "digest: 07:00 daily"
+      ],
+      "integrations_line": "Imports PagerDuty and Opsgenie schedules. Outbound webhooks for every event."
+    },
+    {
+      "id": "proof",
+      "kind": "proof",
+      "rating_line": "4.8, from 2,347 ratings",
+      "reviews": [
+        { "quote": "First week: it held 23 pages and woke me once, for the one that was actually on fire. My resting heart rate has opinions about this app.", "handle": "plat-eng-jules" },
+        { "quote": "The decision log saved a blameless postmortem. We could show exactly when it rang and who acked.", "handle": "sre_min" }
+      ],
+      "press": [{ "quote": "The first on-call tool built for the half of on-call that happens in bed.", "outlet": "Terminal Weekly" }]
+    },
+    {
+      "id": "privacy",
+      "kind": "privacy",
+      "title": "What leaves your phone",
+      "collected": ["Alert timestamps and severities", "Acknowledgement events", "Escalation handoffs"],
+      "not_collected": ["Alert payload bodies (parsed on device)", "Your sleep schedule (stays on device)", "Location, contacts, anything else"],
+      "note": "The decision log syncs end to end encrypted between your own devices. Delete the app, and the log goes with it."
+    },
+    {
+      "id": "faq",
+      "kind": "faq",
+      "title": "Asked at 3am",
+      "items": [
+        { "q": "Does it work offline?", "a": "Held pages queue on device and the policy runs locally. Ring-through needs a network path, so Night Bell falls back to SMS delivery if push fails for 90 seconds." },
+        { "q": "How does it ring through Do Not Disturb?", "a": "Critical alerts on iOS and full-screen intents on Android, both requested on first run with a plain explanation. You can test the loud path any time from settings." },
+        { "q": "Can two people share a rotation?", "a": "Team plans sync one rotation across devices. The primary and secondary swap on the schedule you import, and handoffs appear in both digests." },
+        { "q": "What happens if I stop paying?", "a": "Your first service keeps working free, forever. Extra services pause but their history and policies stay readable and exportable." }
+      ]
+    }
+  ],
+  "cta_final": {
+    "headline": "Tonight, sleep with the pager on.",
+    "risk_reducer": "Free for one service. Set up in four minutes, tested with a fake sev-1."
+  },
+  "footer": {
+    "requirement_line": "Requires iOS 17+ or Android 13+",
+    "build_line": "v2.4.1 / built 2026-07-04 04:12 UTC / all checks passing",
+    "links": [
+      { "label": "Decision log format", "href": "#depth" },
+      { "label": "Privacy", "href": "#privacy" },
+      { "label": "Support", "href": "#faq" }
+    ]
+  }
+}

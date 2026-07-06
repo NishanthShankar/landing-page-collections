@@ -13,6 +13,7 @@
   --color-ink: #3A3A44;        /* soft graphite, never pure black */
   --color-ink-soft: #7C7C88;
   --color-accent: #FF7AB6;     /* bubblegum. The only pressable color. */
+  --color-accent-deep: #E84D93; /* bubblegum for surfaces carrying white text: #FF7AB6 with white is 2.4:1 and fails AA large-text; the deep cut is 3.6:1. Buttons and filled pills use deep; rings, shapes, and outlines use the bright cut. */
   --color-accent-ink: #FFFFFF;
   --color-line: #E2E8EA;
   --color-sky: #6FC7E1;        /* EXTENSION: shapes and illustration only */

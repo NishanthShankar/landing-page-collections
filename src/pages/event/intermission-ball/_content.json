@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "product_name": "The Intermission Ball",
+    "product_category": "event",
+    "page_type": "event",
+    "design_language": "08-deco-marquee",
+    "title_tag": "The Intermission Ball: New Year masquerade | Hartford",
+    "meta_description": "A New Year masquerade at the restored Rialto Picture Palace. Orchestra, midnight toast, 400 guests. Dec 31, Hartford, from $95."
+  },
+  "brand": {
+    "logo_text": "The Intermission Ball",
+    "tagline": "At the Rialto Picture Palace"
+  },
+  "event": {
+    "name": "The Intermission Ball",
+    "start_date": "2026-12-31T20:00:00-05:00",
+    "end_date": "2027-01-01T01:00:00-05:00",
+    "city": "Hartford",
+    "venue": "The Rialto Picture Palace",
+    "price_from": "$95",
+    "atom": "Dec 31 / The Rialto, Hartford / from $95",
+    "atom_long": "Wednesday the thirty-first of December, eight until one. The Rialto Picture Palace, Hartford. Tickets from $95."
+  },
+  "hero": {
+    "eyebrow": "NEW YEAR'S EVE / MMXXVI",
+    "headline": "The Intermission Ball",
+    "deck": "A masquerade under the restored dome of the Rialto, where the picture never resumes and the intermission runs until one.",
+    "cta_primary": { "label": "Take a seat, from $95", "href": "#tickets" },
+    "risk_reducer": "Refundable until Dec 1. Tickets transfer freely.",
+    "countdown_label": "THE HOUSE OPENS IN"
+  },
+  "sections": [
+    {
+      "id": "premise",
+      "kind": "premise",
+      "eyebrow": "ACT I / THE OCCASION",
+      "body": [
+        "In 1927 the Rialto seated four hundred for the pictures. It went dark in 1974 and stayed dark for fifty years. This December the house lights come back up, and the first show is not a film.",
+        "One night, four hundred masks, an eleven-piece orchestra on the old stage, and a toast at midnight under a dome restored by hand. Come as your unfinished business. Leave in the new year."
+      ]
+    },
+    {
+      "id": "lineup",
+      "kind": "lineup",
+      "eyebrow": "ACT II / THE PROGRAMME",
+      "headliner": {
+        "name": "The Bijou Society Orchestra",
+        "credential": "Eleven pieces, two vocalists, one songbook that ends at 1962",
+        "session": "Two sets, nine o'clock and half past eleven"
+      },
+      "roster": [
+        { "name": "Mirelle Fontaine", "credential": "Chanteuse, sings the countdown in French", "session": "Midnight" },
+        { "name": "The Silhouette Cutter", "credential": "Your profile in black card, ninety seconds", "session": "Mezzanine, all night" },
+        { "name": "Salon of Small Fortunes", "credential": "Three card readers, no doom permitted", "session": "Projection booth, until 11" },
+        { "name": "The Saber Captain", "credential": "Opens the midnight magnum the loud way", "session": "11:58" }
+      ]
+    },
+    {
+      "id": "agenda",
+      "kind": "agenda",
+      "eyebrow": "ACT III / ORDER OF THE EVENING",
+      "days": [
+        {
+          "date": "2026-12-31",
+          "label": "The Thirty-First of December",
+          "sessions": [
+            { "time": "20:00", "title": "House opens, first pour", "room": "The lobby bar", "format": "reception", "highlight": false },
+            { "time": "21:00", "title": "Orchestra, first set", "room": "Main floor", "format": "dancing", "highlight": false },
+            { "time": "22:15", "title": "The masque parade and judging", "room": "Main floor", "format": "promenade", "highlight": true },
+            { "time": "23:30", "title": "Orchestra, second set", "room": "Main floor", "format": "dancing", "highlight": false },
+            { "time": "23:58", "title": "The saber, the countdown, the toast", "room": "Everywhere", "format": "midnight", "highlight": true },
+            { "time": "00:20", "title": "Late set, songbook requests", "room": "Main floor", "format": "dancing", "highlight": false },
+            { "time": "01:00", "title": "Carriages", "room": "Marquee Row", "format": "close", "highlight": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venue",
+      "kind": "venue",
+      "eyebrow": "ACT IV / THE HOUSE",
+      "name": "The Rialto Picture Palace",
+      "character": "A 1927 atmospheric theatre with a plaster sky, restored over six years by the people who refused to let it become parking.",
+      "address": "400 Marquee Row, Hartford, CT 06103",
+      "transit": "Four blocks from Union Station. The 66 bus stops at the door until 1:40.",
+      "hotels": "The Linden and Hotel Calder hold ball rates until Dec 12; mention the Rialto.",
+      "accessibility": "Step-free entry on Pearl Street, lift to the mezzanine, a quiet lounge in the old cry room, and seated tables on every level."
+    },
+    {
+      "id": "tickets",
+      "kind": "tickets",
+      "eyebrow": "ACT V / PRICES OF ADMISSION",
+      "atom": "Dec 31 / The Rialto, Hartford / from $95",
+      "tiers": [
+        {
+          "name": "The Stalls",
+          "price": 95,
+          "currency": "USD",
+          "deadline": "Priced $95 until Nov 14, then $120",
+          "valid_through": "2026-11-14",
+          "includes": ["Main floor, all night", "First pour on arrival", "The midnight toast", "Coat and mask check"],
+          "availability": "217 of 280 remaining",
+          "dominant": false
+        },
+        {
+          "name": "The Circle",
+          "price": 145,
+          "currency": "USD",
+          "deadline": "Priced $145 until Nov 14, then $175",
+          "valid_through": "2026-11-14",
+          "includes": ["Balcony seat with table service", "Everything in the Stalls", "A silhouette sitting", "Programme printed on heavy stock"],
+          "availability": "88 of 96 remaining",
+          "dominant": true
+        },
+        {
+          "name": "Proscenium Box",
+          "price": 240,
+          "currency": "USD",
+          "deadline": "Twenty-four box seats exist. No early price.",
+          "valid_through": "2026-12-31",
+          "includes": ["Box for the evening, seats four", "Sold by the seat", "A bottle at eleven", "The best view of the saber"],
+          "availability": "9 of 24 remaining",
+          "dominant": false
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "kind": "faq",
+      "eyebrow": "PARTICULARS",
+      "items": [
+        { "q": "What do I wear?", "a": "Black tie or its equivalent in your own tradition, plus a mask. The cloakroom lends masks in black card if you arrive bare-faced. The parade at 22:15 rewards ambition." },
+        { "q": "Can I get a refund?", "a": "Full refunds until December 1. After that, tickets transfer to any name freely; tell the box office by email and the new name is on the list." },
+        { "q": "Is there food?", "a": "Passed plates all night from Calder & Sons: enough to dance on, not a seated dinner. The kitchen marks everything for allergens, and there is a full vegetarian line." },
+        { "q": "Is the Rialto accessible?", "a": "Yes. Step-free entry on Pearl Street, a lift to every level, seated tables throughout, and a quiet lounge. Write to the box office and a steward will meet you at the door." },
+        { "q": "Who is allowed in?", "a": "Guests eighteen and over. The bar serves twenty-one and over, checked at the first pour, not at the door." }
+      ]
+    },
+    {
+      "id": "cta_final",
+      "kind": "cta_final",
+      "eyebrow": "CURTAIN",
+      "headline": "The house seats four hundred. It will not seat five.",
+      "states": {
+        "open": { "label": "Take a seat, from $95", "note": "Refundable until Dec 1. Tickets transfer freely." },
+        "deadline_passed": { "label": "Take a seat, from $120", "note": "Early prices ended Nov 14. Refundable until Dec 1." },
+        "sold_out": { "label": "Join the waitlist", "note": "Released seats go out in order, usually 3 to 8 per week." }
+      },
+      "state": "open"
+    }
+  ],
+  "footer": {
+    "organizer": "Presented by the Rialto Preservation Society",
+    "past": "The society's first ball. The Rialto's first night since 1974.",
+    "links": [
+      { "label": "Code of conduct", "href": "#" },
+      { "label": "Sponsor prospectus", "href": "#" },
+      { "label": "The restoration, 2020 to 2026", "href": "#" },
+      { "label": "Box office: ball@rialtohartford.org", "href": "mailto:ball@rialtohartford.org" }
+    ],
+    "colophon": "HOUSE OPENS 20:00 / PROGRAMME SUBJECT TO CHANGE / MASKS LENT FREELY"
+  }
+}

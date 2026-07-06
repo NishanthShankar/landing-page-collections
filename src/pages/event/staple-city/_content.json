@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "product_name": "Staple City",
+    "product_category": "event",
+    "page_type": "event",
+    "design_language": "10-riso-print",
+    "title_tag": "Staple City 2026: zine fest, free entry | Glasgow Oct 17-18",
+    "meta_description": "Two days, 96 tables, free entry. Small press expo, riso workshops, readings, and a zine swap at Fleet Works, Glasgow, Oct 17 and 18."
+  },
+  "brand": {
+    "logo_text": "STAPLE CITY",
+    "tagline": "zine fest and small press expo"
+  },
+  "event": {
+    "name": "Staple City 2026",
+    "start_date": "2026-10-17",
+    "end_date": "2026-10-18",
+    "city": "Glasgow",
+    "venue": "Fleet Works",
+    "address": "41 Carrier Street, Glasgow G1 4TB",
+    "price_from": "FREE",
+    "atom": "OCT 17-18 / FLEET WORKS, GLASGOW / FREE ENTRY"
+  },
+  "hero": {
+    "eyebrow": "A SMALL PRESS EXPO / FOURTH EDITION",
+    "headline": "STAPLE CITY",
+    "subhead": "96 tables of zines, comics, and prints from presses too small to stop.",
+    "cta_primary": { "label": "Register free", "href": "#tickets" },
+    "risk_reducer": "No ticket needed. Registering skips the door queue.",
+    "media": { "kind": "illustration", "src": "inline", "alt": "Collaged table map of the expo floor" }
+  },
+  "sections": [
+    {
+      "id": "premise",
+      "kind": "premise",
+      "body": "Staple City is two days of the small press doing what it does: selling work hand to hand, swapping editions, and arguing about staples versus thread. This year the whole parcel depot is ours, so the table count goes from 60 to 96 and the reading room finally gets doors. Come with a tote. Leave with somebody's whole heart, photocopied.",
+      "annotation": "EST. 2023, STILL FOLDING"
+    },
+    {
+      "id": "lineup",
+      "kind": "lineup",
+      "headliners": [
+        { "name": "GUTTER PRESS", "credential": "printed 41 issues of Damp Courses without missing a month", "session": "Full back catalogue at table A1, plus the last 9 copies of issue 1" },
+        { "name": "SOFT COPY", "credential": "runs the UK's only lending library of photocopier art", "session": "Bringing the library. Yes, you can borrow at a fest." },
+        { "name": "PEACH FUZZ RISO", "credential": "two drums, one garage, 300 editions and counting", "session": "Printing the fest poster live, one pass per hour" }
+      ],
+      "roster": [
+        { "name": "Bad Weather Books", "credential": "Leeds" },
+        { "name": "Crown and Staple", "credential": "Dundee" },
+        { "name": "The Long Stapler", "credential": "Belfast" },
+        { "name": "Margins", "credential": "Manchester" },
+        { "name": "Fold Here", "credential": "Bristol" },
+        { "name": "Papercut Choir", "credential": "Cork" },
+        { "name": "Night Post", "credential": "Newcastle" },
+        { "name": "Borrowed Ink", "credential": "Sheffield" },
+        { "name": "The Photocopy Club", "credential": "Brighton" },
+        { "name": "Dregs", "credential": "Liverpool" },
+        { "name": "Hot Metal", "credential": "Cardiff" },
+        { "name": "Small Hours Press", "credential": "Edinburgh" },
+        { "name": "Tape Hiss", "credential": "Aberdeen" },
+        { "name": "Wrong Answer Press", "credential": "London, sorry" }
+      ]
+    },
+    {
+      "id": "agenda",
+      "kind": "agenda",
+      "days": [
+        {
+          "date": "2026-10-17",
+          "label": "SATURDAY 17",
+          "sessions": [
+            { "time": "10:00", "title": "Doors open, table map at the door", "room": "Main Hall", "format": "expo", "highlight": false },
+            { "time": "11:30", "title": "Riso 101: two drums, no fear", "room": "Print Room", "format": "workshop", "highlight": true },
+            { "time": "13:00", "title": "Distribution for presses of one", "room": "Reading Room", "format": "panel", "highlight": false },
+            { "time": "15:00", "title": "The live collation race", "room": "Main Hall", "format": "spectacle", "highlight": true },
+            { "time": "17:00", "title": "Readings: six presses, ten minutes each", "room": "Reading Room", "format": "readings", "highlight": false }
+          ]
+        },
+        {
+          "date": "2026-10-18",
+          "label": "SUNDAY 18",
+          "sessions": [
+            { "time": "10:00", "title": "Doors open, quieter than Saturday", "room": "Main Hall", "format": "expo", "highlight": false },
+            { "time": "11:00", "title": "Binding by hand: pamphlet to coptic", "room": "Print Room", "format": "workshop", "highlight": true },
+            { "time": "13:30", "title": "Zine swap hour: bring one, take one", "room": "Main Hall", "format": "swap", "highlight": true },
+            { "time": "15:30", "title": "Archives want your zine", "room": "Reading Room", "format": "panel", "highlight": false },
+            { "time": "17:30", "title": "Closing and the edition stamp", "room": "Main Hall", "format": "ritual", "highlight": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venue",
+      "kind": "venue",
+      "name": "Fleet Works",
+      "character": "A former parcel depot with its sorting racks intact, which turns out to be exactly the right furniture for zines.",
+      "address": "41 Carrier Street, Glasgow G1 4TB",
+      "transit": "8 minutes on foot from Queen Street station. Buses 6 and 61 stop at the corner.",
+      "parking": "Car parking is scarce; the bike racks are inside the hall and watched.",
+      "hotels": "The Pigeon Loft hostel two streets over holds a fest rate until Oct 3.",
+      "accessibility": "Step-free throughout, quiet room on the mezzanine, live captions at all panels."
+    },
+    {
+      "id": "tickets",
+      "kind": "tickets",
+      "atom": "OCT 17-18 / FLEET WORKS, GLASGOW / FREE ENTRY",
+      "tiers": [
+        {
+          "name": "ENTRY",
+          "price": "0",
+          "currency": "GBP",
+          "display_price": "FREE",
+          "deadline": "Always. Both days.",
+          "includes": ["Both days, in and out as you like", "Table map zine at the door", "Readings and panels included"],
+          "availability": "Unlimited. Registering just skips the queue."
+        },
+        {
+          "name": "WORKSHOP SEAT",
+          "price": "8",
+          "currency": "GBP",
+          "display_price": "GBP 8",
+          "deadline": "Until full, no door sales",
+          "includes": ["One workshop seat", "Materials on the bench", "Your edition to take home"],
+          "availability": "Riso 101: 6 seats left. Binding: 11 left."
+        },
+        {
+          "name": "PRINT PASS",
+          "price": "24",
+          "currency": "GBP",
+          "display_price": "GBP 24",
+          "deadline": "Until Oct 10 or sold out",
+          "includes": ["Every workshop, both days", "The fest tote, printed on site", "Numbered riso print, edition of 150"],
+          "availability": "89 of 150 left."
+        }
+      ],
+      "risk_reducer": "Workshop seats refundable until Oct 10, transferable any time."
+    },
+    {
+      "id": "sponsors",
+      "kind": "sponsors",
+      "rows": [
+        { "name": "Drum and Stencil", "tier": "INK", "line": "Riso supplies and repairs, keeps both our drums alive" },
+        { "name": "Offcut Paper Co", "tier": "PAPER", "line": "Donates the ends of every run; the fest poster is printed on them" },
+        { "name": "Clyde Static 87.9", "tier": "NOISE", "line": "Community radio, broadcasting the readings live" },
+        { "name": "Glasgow Zine Library", "tier": "SHELF", "line": "Archiving one copy of everything sold this weekend" }
+      ]
+    },
+    {
+      "id": "faq",
+      "kind": "faq",
+      "items": [
+        { "q": "Do I need a ticket to get in?", "a": "No. Entry is free both days, no exceptions and no fine print. Registration exists only so we can guess the sandwich order and let you skip the door queue." },
+        { "q": "Are exhibitor tables still available?", "a": "The 96 tables sold out in March. The waitlist is real: cancellations go out in order, usually 3 to 5 tables in the final fortnight." },
+        { "q": "Cash or card?", "a": "Every table sets its own rule, so bring both. There is a cash machine in the hall and it charges nothing." },
+        { "q": "Can I bring kids?", "a": "Yes. Under 12s get the kids table map, which is a treasure hunt. Some zines on the floor are adult; tables mark them." },
+        { "q": "What about access?", "a": "Step-free from street to mezzanine, a quiet room upstairs, live captions at panels, and stewards in pink sashes who know the answers." },
+        { "q": "Can I trade instead of sell?", "a": "Swap hour on Sunday is exactly this. Outside that hour, trading at tables is between you and the press. Most say yes." }
+      ]
+    },
+    {
+      "id": "cta_final",
+      "kind": "cta_final",
+      "line": "Free entry. 96 tables. One very loud photocopier.",
+      "states": {
+        "open": { "cta": "Register free", "note": "No ticket needed. Registering skips the door queue." },
+        "deadline_passed": { "cta": "Register free", "note": "Print Pass sales closed Oct 10. Workshop seats: whatever is left is listed above, no door sales." },
+        "sold_out": { "cta": "Join the workshop waitlist", "note": "Released seats go out in order, usually 2 to 4 per week before the fest." }
+      }
+    }
+  ],
+  "footer": {
+    "organizer": "Staple City is organized by the Fleet Works Print Co-op, eleven people and two riso drums.",
+    "past_editions": ["2023: 41 tables", "2024: 58 tables", "2025: 60 tables and a flood warning"],
+    "links": [
+      { "label": "Code of conduct", "href": "#" },
+      { "label": "Exhibitor waitlist", "href": "#" },
+      { "label": "Sponsor prospectus", "href": "#" },
+      { "label": "Contact the co-op", "href": "#" }
+    ],
+    "colophon": "PRINTED IN AN EDITION OF 2,000 / 2-COLOR RISO: BLUE + FLUO PINK / SET IN ANTON, KARLA AND SPACE MONO"
+  }
+}

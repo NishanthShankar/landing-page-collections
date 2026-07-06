@@ -1,0 +1,243 @@
+{
+  "meta": {
+    "product_name": "LedgerClose",
+    "product_category": "saas",
+    "page_type": "saas",
+    "design_language": "01-swiss-ledger",
+    "title_tag": "Close the books in three days | LedgerClose",
+    "meta_description": "Month-end close automation for accounting teams. Transactions matched overnight, variances explained, every task checked twice. 14 days free, no card."
+  },
+  "brand": {
+    "logo_text": "LedgerClose",
+    "tagline": "Month-end, on rails."
+  },
+  "nav": {
+    "anchors": [
+      { "label": "Method", "href": "#walkthrough" },
+      { "label": "Capabilities", "href": "#capabilities" },
+      { "label": "Pricing", "href": "#pricing" },
+      { "label": "Questions", "href": "#faq" }
+    ],
+    "cta": { "label": "Start free", "href": "#cta" }
+  },
+  "hero": {
+    "eyebrow": "SECTION 01 / MONTH-END CLOSE",
+    "headline_pre": "The",
+    "headline_accent": "three-day",
+    "headline_post": "close. Checked twice.",
+    "subhead": "LedgerClose matches the transactions, drafts the flux notes, and walks your team down one ruled checklist. 214 loose tasks become 31 signed ones.",
+    "cta_primary": { "label": "Start the three-day close", "href": "#cta" },
+    "cta_secondary": { "label": "See the method", "href": "#walkthrough" },
+    "risk_reducer": "14 days free. No card. SOC 2 Type II.",
+    "proof_atom": "1,942 accounting teams closed January in 3.4 days, median.",
+    "ledger": {
+      "caption": "CLOSE CHECKLIST / PERIOD 2026-06",
+      "col_headers": ["NO.", "TASK", "OWNER", "STATUS", "FIGURE"],
+      "rows": [
+        { "idx": "01", "task": "Bank reconciliation", "owner": "R. Okafor", "status": "MATCHED", "figure": "$1,284,209.14" },
+        { "idx": "02", "task": "Accruals and prepaids", "owner": "T. Lindqvist", "status": "POSTED", "figure": "$86,410.00" },
+        { "idx": "03", "task": "Flux analysis, P&L", "owner": "M. Ito", "status": "EXPLAINED", "figure": "+4.2%" },
+        { "idx": "04", "task": "Intercompany elimination", "owner": "S. Adeyemi", "status": "TIED OUT", "figure": "$0.00" },
+        { "idx": "05", "task": "Sign-off and lock", "owner": "Controller", "status": "31 / 31", "figure": "LOCKED" }
+      ]
+    }
+  },
+  "sections": [
+    {
+      "id": "problem",
+      "kind": "problem",
+      "index": "02",
+      "label": "THE EIGHTH DAY",
+      "body": "Day eight of the close. Three spreadsheets disagree with the GL by $412.87. The flux commentary is a reply-all thread. Someone books a late journal and nobody reruns the tie-out. The checklist lives in a workbook named FINAL_v7. You will close on day thirteen and call it a good month."
+    },
+    {
+      "id": "walkthrough",
+      "kind": "how_it_works",
+      "index": "03",
+      "label": "METHOD",
+      "title": "One sheet. Three passes.",
+      "panel_caption": "LEDGER / FILLS AS YOU READ",
+      "steps": [
+        {
+          "no": "01",
+          "title": "Connect the ledger",
+          "body": "Read-only sync with NetSuite, Xero, or QuickBooks in 22 minutes. Every account maps to one ruled sheet, and every balance arrives with its history attached.",
+          "statuses": ["SYNCED", "SYNCED", "SYNCED", "SYNCED", "QUEUED"]
+        },
+        {
+          "no": "02",
+          "title": "Match and explain",
+          "body": "42,000 transactions matched overnight against bank feeds and subledgers. Variances above your threshold get a flux note drafted from the ledger itself, cited line by line.",
+          "statuses": ["MATCHED", "POSTED", "VAR +4.2%", "TIED OUT", "OPEN"]
+        },
+        {
+          "no": "03",
+          "title": "Sign and lock",
+          "body": "Every task initialed. Every exception filed with its evidence. The period locks with a stamp, and the audit trail writes itself while you go home on day three.",
+          "statuses": ["DONE", "DONE", "DONE", "DONE", "LOCKED"]
+        }
+      ]
+    },
+    {
+      "id": "capabilities",
+      "kind": "capability_group",
+      "index": "04",
+      "label": "CAPABILITIES",
+      "items": [
+        {
+          "no": "04.1",
+          "title": "Matching that shows its work",
+          "body": "Rules match 96.4% of lines without help. The rest queue with candidate pairs ranked by amount, date, and counterparty, so a human decides in seconds and the decision becomes a rule.",
+          "artifact_caption": "MATCH QUEUE / 2026-06-30",
+          "artifact_rows": [
+            { "left": "WIRE 06-28 GLENVIEW LLC", "right": "INV 4471 $18,240.00", "verdict": "PAIRED" },
+            { "left": "ACH 06-29 PAYROLL RUN 13", "right": "JE 2214 $221,406.88", "verdict": "PAIRED" },
+            { "left": "CHK 1088 $412.87", "right": "2 CANDIDATES", "verdict": "REVIEW" }
+          ]
+        },
+        {
+          "no": "04.2",
+          "title": "Flux notes before the meeting",
+          "body": "Month over month, budget over actual, entity over entity. Anything past threshold gets a drafted explanation with the driver lines cited. You edit sentences, not pivot tables.",
+          "figure_caption": "OPEX VARIANCE / JUN VS MAY",
+          "bars": [
+            { "label": "Payroll", "value": 62, "note": "+1.8%" },
+            { "label": "Cloud", "value": 88, "note": "+9.6%" },
+            { "label": "Travel", "value": 34, "note": "-3.1%" },
+            { "label": "Facilities", "value": 12, "note": "+0.4%" },
+            { "label": "Software", "value": 51, "note": "+4.9%" }
+          ]
+        },
+        {
+          "no": "04.3",
+          "title": "An audit trail auditors can read",
+          "body": "Who matched what, who approved which exception, what changed after lock. Exportable in one file that maps to your PBC list, so the walkthrough takes an afternoon, not a quarter.",
+          "artifact_caption": "TRAIL / PERIOD 2026-06",
+          "log": [
+            "06-30 18:42 R.OKAFOR MATCHED 214 LINES / RULE 88",
+            "07-01 09:15 M.ITO FILED FLUX NOTE / CLOUD +9.6%",
+            "07-02 11:03 CONTROLLER LOCKED PERIOD / 31 OF 31",
+            "07-02 11:04 EXPORT PBC-2026-06.ZIP / 41 FILES"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "kind": "proof",
+      "index": "05",
+      "label": "PROOF",
+      "quote": "We closed February in 2.9 days. Our auditors asked what changed, and I showed them the ledger. The PBC list answered itself.",
+      "name": "Ruth Okafor",
+      "role": "Controller",
+      "company": "Fernhollow Logistics",
+      "metric": "13.1 days to 2.9",
+      "stats": [
+        { "value": "1,942", "unit": "teams", "note": "run their close here" },
+        { "value": "3.4", "unit": "days", "note": "median close, Jan 2026" },
+        { "value": "96.4", "unit": "%", "note": "of lines matched by rule" },
+        { "value": "0", "unit": "restatements", "note": "traced to a matched line" }
+      ]
+    },
+    {
+      "id": "pricing",
+      "kind": "pricing",
+      "index": "06",
+      "label": "PRICING",
+      "title": "Priced like a line item.",
+      "risk_reducer": "Every tier: 14 days free, cancel in one click, export everything.",
+      "tiers": [
+        {
+          "name": "Ledger",
+          "price": "$74",
+          "unit": "per month, flat",
+          "dominant": false,
+          "features": ["3 entities", "10,000 matched lines a month", "Close checklist", "Drafted flux notes"]
+        },
+        {
+          "name": "Controller",
+          "price": "$9",
+          "unit": "per seat, per month",
+          "dominant": true,
+          "features": ["Unlimited entities", "Approval controls", "Audit trail export", "SOC 2 report access", "Priority support"]
+        },
+        {
+          "name": "Firm",
+          "price": "$560",
+          "unit": "per month",
+          "dominant": false,
+          "features": ["Multi-client workspaces", "White-label PBC portal", "Dedicated onboarding"]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "kind": "faq",
+      "index": "07",
+      "label": "QUESTIONS",
+      "items": [
+        {
+          "q": "Can we switch mid-year?",
+          "a": "Yes. LedgerClose backfills the current fiscal year from your GL history, so trend lines and flux baselines exist on day one. Most teams run their first close in parallel with the old process."
+        },
+        {
+          "q": "What can LedgerClose change in our GL?",
+          "a": "Nothing. The sync is read-only. Journal entries are drafted inside LedgerClose and posted only when a human with posting rights approves them in your accounting system."
+        },
+        {
+          "q": "How do you count entities?",
+          "a": "One entity is one set of books with its own close. Consolidation-only parents do not count. If you are between tiers, we bill the lower one for a quarter while you decide."
+        },
+        {
+          "q": "Our team is tired of new tools.",
+          "a": "The interface is one ruled sheet and a checklist. Preparers keep working in the GL if they prefer; LedgerClose reads the result. Median time to first matched period is one day."
+        },
+        {
+          "q": "Can auditors get their own access?",
+          "a": "Yes, a read-only auditor seat is free on every tier. It shows the trail, the evidence files, and nothing else, and it expires when you say so."
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "kind": "cta_final",
+      "index": "08",
+      "label": "OPEN AN ACCOUNT",
+      "title": "This month can close on day three.",
+      "body": "Open an account and run your next close in parallel with the old one. Nothing is at risk except day thirteen.",
+      "cta_primary": { "label": "Start the three-day close", "href": "#" },
+      "risk_reducer": "14 days free. No card. SOC 2 Type II.",
+      "form_label": "WORK EMAIL",
+      "form_button": "Open account"
+    }
+  ],
+  "footer": {
+    "columns": [
+      {
+        "title": "PRODUCT",
+        "links": [
+          { "label": "Method", "href": "#walkthrough" },
+          { "label": "Capabilities", "href": "#capabilities" },
+          { "label": "Pricing", "href": "#pricing" }
+        ]
+      },
+      {
+        "title": "COMPANY",
+        "links": [
+          { "label": "About", "href": "#" },
+          { "label": "Careers", "href": "#" },
+          { "label": "Contact", "href": "#" }
+        ]
+      },
+      {
+        "title": "COMPLIANCE",
+        "links": [
+          { "label": "SOC 2 Type II", "href": "#" },
+          { "label": "Security", "href": "#" },
+          { "label": "Terms", "href": "#" }
+        ]
+      }
+    ],
+    "colophon": "LEDGERCLOSE / 47.3769 N, 8.5417 E / SHEET 001-2026 / SET IN ARCHIVO AND FRAGMENT MONO"
+  }
+}

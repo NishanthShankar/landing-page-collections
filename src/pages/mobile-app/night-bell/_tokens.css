@@ -1,0 +1,60 @@
+/* SWAP POINT 2: design tokens. Language: 16-bento-console (base palette).
+   Values transcribed from docs/design-languages/16-bento-console.md. */
+:root {
+  /* Color */
+  --color-bg: #131519;
+  --color-surface: #1B1E24;
+  --color-ink: #E9EAEC;
+  --color-ink-soft: #8B909A;
+  --color-accent: #FFB454;
+  --color-accent-ink: #131519;
+  --color-line: #2A2E36;
+
+  /* Data semantics only, never decoration (language rule) */
+  --color-positive: #7FD08A;
+  --color-negative: #E5484D;
+
+  /* Language-specified auxiliary values */
+  --color-input-bg: #171A1F;
+  --color-accent-bright: #FFC170;
+  --color-row-alt: #171A1F;
+
+  /* Lamp glow and detent recipes from the language doc */
+  --glow-accent: 0 0 0 2px rgba(255, 180, 84, 0.4);
+  --glow-positive: 0 0 0 2px rgba(127, 208, 138, 0.4);
+  --glow-negative: 0 0 0 2px rgba(229, 72, 77, 0.4);
+  --shadow-detent: inset 0 2px 4px rgba(0, 0, 0, 0.35);
+
+  /* App micro-palette extension: the fictional app's own screen, one step
+     deeper than the bench so vignettes read as a lit device (page-type rule:
+     the app has its own micro-palette harmonized with the page). */
+  --app-screen-bg: #0E1014;
+  --app-screen-line: #23272F;
+
+  /* Type */
+  --font-display: 'Familjen Grotesk', sans-serif;
+  --font-body: 'Familjen Grotesk', sans-serif;
+  --font-mono: 'Fira Code', monospace;
+  --scale-hero: clamp(2.6rem, 7vw, 5.5rem);
+  --scale-h2: clamp(1.5rem, 3vw, 2.4rem);
+  --scale-h3: 1.125rem;
+  --scale-body: 1rem;
+  --scale-small: 0.78125rem;
+
+  /* Space and shape */
+  --space-unit: 0.5rem;
+  --radius-interactive: 8px;
+  --radius-surface: 14px;
+  --line-weight: 1px;
+
+  /* Motion */
+  --ease-signature: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 130ms;
+  --dur-base: 300ms;
+  --dur-slow: 650ms;
+
+  /* Texture: the single bench glow (language recipe) */
+  --texture-bench-glow: radial-gradient(ellipse 70% 50% at 50% 30%, rgba(255, 180, 84, 0.05), transparent 70%);
+  /* Grid dots for diagram panels only */
+  --texture-grid-dots: radial-gradient(circle, #2A2E36 1px, transparent 1px);
+}

@@ -1,0 +1,33 @@
+/* 05-noir-atelier tokens, base palette. Transcribed from docs/design-languages/05-noir-atelier.md */
+:root {
+  /* Color */
+  --color-bg: #0d0b08;
+  --color-surface: #16130e;
+  --color-ink: #eae2d0;
+  --color-ink-soft: #8f887a;
+  --color-accent: #c6a15b;
+  --color-accent-ink: #0d0b08;
+  --color-line: #2a251d;
+
+  /* Type */
+  --font-display: 'Marcellus', 'Times New Roman', serif;
+  --font-body: 'Jost', 'Futura', sans-serif;
+  --font-mono: 'Cormorant', serif; /* repurposed: italic deck face; never data */
+  --scale-hero: clamp(2.8rem, 7.5vw, 6.5rem);
+  --scale-h2: clamp(1.6rem, 3vw, 2.6rem);
+  --scale-h3: 1.1875rem;
+  --scale-body: 1.0625rem;
+  --scale-small: 0.75rem;
+
+  /* Space and shape */
+  --space-unit: 0.5rem;
+  --radius-interactive: 0;
+  --radius-surface: 2px;
+  --line-weight: 1px;
+
+  /* Motion */
+  --ease-signature: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --dur-fast: 200ms;
+  --dur-base: 450ms;
+  --dur-slow: 1200ms;
+}

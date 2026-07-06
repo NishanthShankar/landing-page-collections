@@ -1,0 +1,31 @@
+/* 19-grain-cinema tokens, base palette. Transcribed from the language doc. */
+:root {
+  --color-bg: #0A0A0B;
+  --color-surface: #131315;
+  --color-ink: #E8E8EA;
+  --color-ink-soft: #8A8A90;
+  --color-accent: #E0A458;
+  --color-accent-ink: #0A0A0B;
+  --color-line: #26262A;
+
+  --font-display: 'Cinzel', 'Times New Roman', serif;
+  --font-body: 'Epilogue', 'Helvetica Neue', sans-serif;
+  --font-mono: 'Azeret Mono', monospace;
+  --scale-hero: clamp(2.6rem, 7vw, 6.5rem);
+  --scale-h2: clamp(1.6rem, 3vw, 2.5rem);
+  --scale-h3: 1.1875rem;
+  --scale-body: 1.0625rem;
+  --scale-small: 0.8125rem;
+
+  --space-unit: 0.5rem;
+  --radius-interactive: 0;
+  --radius-surface: 2px;
+  --line-weight: 1px;
+
+  --color-bar: #000000;   /* letterbox bars, pure black per the language doc */
+
+  --ease-signature: cubic-bezier(0.33, 0, 0.2, 1);
+  --dur-fast: 160ms;
+  --dur-base: 400ms;
+  --dur-slow: 800ms;
+}

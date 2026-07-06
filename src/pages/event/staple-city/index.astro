@@ -1,0 +1,275 @@
+---
+// PAGE: event-023 / staple-city
+// PRODUCT: Staple City, a free two-day zine fest and small press expo at a former parcel depot in Glasgow.
+// MEMORABLE: the hero is a shingled poster wall whose top scrap is the actual table map, and exhibitor names misregister like a slipping riso drum as you scroll.
+// HERO ARCHETYPE: E (stacked collage), checked against catalogue.json
+// MOTION: entrance=press-pass plate layering; scroll=T10 scraps settle + T16 marquee at 3deg; micro=T34 overprint hovers, ink-flip links, stamp button, T26 ink-dot cursor; signature=T34 structural (offsets breathe with scroll velocity)
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource/anton/400.css';
+import '@fontsource/karla/400.css';
+import '@fontsource/karla/500.css';
+import '@fontsource/karla/700.css';
+import '@fontsource/space-mono/400.css';
+import '@fontsource/space-mono/400-italic.css';
+import '@fontsource/space-mono/700.css';
+
+const { event, hero, footer } = content;
+const sections = Object.fromEntries(content.sections.map((s) => [s.id, s]));
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Event',
+  name: event.name,
+  startDate: event.start_date,
+  endDate: event.end_date,
+  eventStatus: 'https://schema.org/EventScheduled',
+  eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+  location: {
+    '@type': 'Place',
+    name: event.venue,
+    address: { '@type': 'PostalAddress', streetAddress: '41 Carrier Street', addressLocality: 'Glasgow', postalCode: 'G1 4TB', addressCountry: 'GB' },
+  },
+  offers: sections.tickets.tiers.map((t) => ({
+    '@type': 'Offer',
+    name: t.name,
+    price: t.price,
+    priceCurrency: t.currency,
+    availability: 'https://schema.org/InStock',
+    validThrough: event.start_date,
+  })),
+  performer: sections.lineup.headliners.map((h) => ({ '@type': 'PerformingGroup', name: h.name })),
+  organizer: { '@type': 'Organization', name: 'Fleet Works Print Co-op' },
+};
+---
+
+<Base title={content.meta.title_tag} description={content.meta.meta_description} jsonLd={jsonLd}>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="nav-mark" href="#top">{content.brand.logo_text}</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#lineup">TABLES</a>
+      <a href="#agenda">AGENDA</a>
+      <a href="#venue">VENUE</a>
+      <a href="#tickets" class="nav-cta">GO FREE<span class="nav-atom">OCT 17-18</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO: archetype E, stacked collage -->
+    <section class="hero" aria-labelledby="hero-h">
+      <p class="hero-eyebrow plate-k" data-misreg>{hero.eyebrow}</p>
+      <h1 id="hero-h" class="hero-headline">
+        <span class="line line-blue" data-misreg>STAPLE</span>
+        <span class="line line-ink" data-misreg>CITY</span>
+      </h1>
+      <p class="hero-sub">{hero.subhead}</p>
+
+      <div class="hero-collage" aria-hidden="true">
+        <div class="scrap scrap-map rot-2">
+          <span class="tape"></span>
+          <svg viewBox="0 0 260 180" role="img" aria-label="Table map of the expo floor">
+            <g fill="none" stroke="#1A1A1A" stroke-width="2">
+              <rect x="6" y="6" width="248" height="168"></rect>
+            </g>
+            {Array.from({ length: 4 }).map((_, r) =>
+              Array.from({ length: 8 }).map((_, c) => (
+                <rect
+                  x={20 + c * 29}
+                  y={22 + r * 38}
+                  width="21"
+                  height="14"
+                  fill={(r * 8 + c) % 7 === 3 ? '#FF48B0' : '#0078BF'}
+                  opacity={(r * 8 + c) % 5 === 2 ? '0.45' : '0.9'}
+                ></rect>
+              ))
+            )}
+            <text x="20" y="172" font-family="Space Mono, monospace" font-size="10" fill="#1A1A1A">MAIN HALL / 96 TABLES</text>
+          </svg>
+          <p class="scrap-caption">the actual map. A1 is by the door.</p>
+        </div>
+        <div class="scrap scrap-halftone rot--3"></div>
+        <div class="stamp rot--6" data-countdown data-date={event.start_date}>
+          <span class="stamp-top">FREE</span>
+          <span class="stamp-num" data-countdown-num>ENTRY</span>
+          <span class="stamp-bottom" data-countdown-label>BOTH DAYS</span>
+        </div>
+      </div>
+
+      <div class="hero-foot">
+        <p class="atom" data-misreg>{event.atom}</p>
+        <a class="btn" href="#tickets">{hero.cta_primary.label}</a>
+        <p class="risk">{hero.risk_reducer}</p>
+      </div>
+      <p class="edge-note" aria-hidden="true">FOURTH EDITION / PRINTED WHILE YOU WAIT</p>
+    </section>
+
+    <!-- Grid violation: marquee runs at 3deg across the hero/premise boundary -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        {Array.from({ length: 2 }).map(() => (
+          <span>ZINES / COMICS / PRINTS / RISO / READINGS / SWAP HOUR / FREE ENTRY / GLASGOW / OCT 17-18 /&nbsp;</span>
+        ))}
+      </div>
+    </div>
+
+    <section class="premise" aria-labelledby="premise-h">
+      <h2 id="premise-h" class="sr-only">What Staple City is</h2>
+      <p class="premise-body" data-reveal>{sections.premise.body}</p>
+      <p class="annotation annotation-vert" aria-hidden="true">{sections.premise.annotation}</p>
+    </section>
+
+    <section class="lineup" id="lineup" aria-labelledby="lineup-h">
+      <h2 id="lineup-h" data-reveal><span data-misreg>WHO HAS A TABLE</span></h2>
+      <div class="headliners">
+        {sections.lineup.headliners.map((h, i) => (
+          <article class={`scrap head-scrap rot-${['2', '-2', '3'][i]}`} data-reveal data-reveal-role="scrap">
+            <span class="tape"></span>
+            <h3 data-misreg>{h.name}</h3>
+            <p class="cred">{h.credential}</p>
+            <p class="session">{h.session}</p>
+          </article>
+        ))}
+      </div>
+      <ul class="roster" data-reveal>
+        {sections.lineup.roster.map((r) => (
+          <li><span class="roster-name" data-misreg>{r.name}</span><span class="roster-cred">{r.credential}</span></li>
+        ))}
+      </ul>
+      <p class="roster-note">plus 79 more tables. The full map is the door zine.</p>
+      <div class="cta-strip" data-reveal>
+        <p class="atom">{event.atom}</p>
+        <a class="btn" href="#tickets">Register free</a>
+      </div>
+    </section>
+
+    <section class="agenda" id="agenda" aria-labelledby="agenda-h">
+      <h2 id="agenda-h" data-reveal><span data-misreg>TWO DAYS, LOOSELY SCHEDULED</span></h2>
+      <div class="days">
+        {sections.agenda.days.map((day) => (
+          <div class="day" data-reveal data-reveal-role="scrap">
+            <h3 class="day-label">{day.label}</h3>
+            <table class="sessions">
+              <tbody>
+                {day.sessions.map((s) => (
+                  <tr class:list={[{ 'is-highlight': s.highlight }]}>
+                    <td class="s-time"><time datetime={`${day.date}T${s.time}`}>{s.time}</time></td>
+                    <td class="s-title">{s.title}{s.highlight && <span class="hl-stamp" aria-label="highlight">SEE THIS</span>}</td>
+                    <td class="s-room">{s.room}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ))}
+      </div>
+      <div class="cta-strip" data-reveal>
+        <p class="atom">{event.atom}</p>
+        <a class="btn" href="#tickets">Get workshop seats</a>
+      </div>
+    </section>
+
+    <section class="venue" id="venue" aria-labelledby="venue-h">
+      <h2 id="venue-h" data-reveal><span data-misreg>THE BUILDING</span></h2>
+      <div class="venue-grid">
+        <div class="venue-main" data-reveal>
+          <h3>{sections.venue.name}</h3>
+          <p>{sections.venue.character}</p>
+          <p class="v-address">{sections.venue.address}</p>
+        </div>
+        <ul class="venue-facts" data-reveal>
+          <li><span class="fact-k">GETTING HERE</span>{sections.venue.transit}</li>
+          <li><span class="fact-k">PARKING</span>{sections.venue.parking}</li>
+          <li><span class="fact-k">STAYING</span>{sections.venue.hotels}</li>
+          <li><span class="fact-k">ACCESS</span>{sections.venue.accessibility}</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="tickets" id="tickets" aria-labelledby="tickets-h">
+      <h2 id="tickets-h" data-reveal><span data-misreg>GETTING IN</span></h2>
+      <p class="atom atom-big" data-reveal>{sections.tickets.atom}</p>
+      <div class="tiers">
+        {sections.tickets.tiers.map((t, i) => (
+          <article class={`scrap tier rot-${['-2', '2', '-3'][i]}`} data-reveal data-reveal-role="scrap">
+            <span class="tape"></span>
+            <h3>{t.name}</h3>
+            <p class="tier-price" data-misreg>{t.display_price}</p>
+            <ul>
+              {t.includes.map((line) => (
+                <li>{line}</li>
+              ))}
+            </ul>
+            <p class="tier-deadline">{t.deadline}</p>
+            <p class="tier-avail">{t.availability}</p>
+          </article>
+        ))}
+      </div>
+      <form class="coupon" data-reveal aria-label="Free registration">
+        <p class="coupon-head">CUT HERE / REGISTER FREE</p>
+        <div class="coupon-fields">
+          <label>NAME<input type="text" name="name" autocomplete="name" required /></label>
+          <label>EMAIL<input type="email" name="email" autocomplete="email" required /></label>
+        </div>
+        <button class="btn btn-stamp" type="submit">Register free</button>
+        <p class="risk">{sections.tickets.risk_reducer}</p>
+      </form>
+    </section>
+
+    <section class="sponsors" aria-labelledby="sponsors-h">
+      <h2 id="sponsors-h" data-reveal><span data-misreg>PAID FOR THE INK</span></h2>
+      <table class="ledger" data-reveal>
+        <tbody>
+          {sections.sponsors.rows.map((s) => (
+            <tr>
+              <td class="sp-name">{s.name}</td>
+              <td class="sp-tier">{s.tier}</td>
+              <td class="sp-line">{s.line}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-h">
+      <h2 id="faq-h" data-reveal><span data-misreg>ASKED EVERY YEAR</span></h2>
+      <div class="faq-list" data-reveal>
+        {sections.faq.items.map((f) => (
+          <details>
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <section class="final" aria-labelledby="final-h">
+      <h2 id="final-h" class="final-line" data-reveal><span class="line-blue" data-misreg>{sections.cta_final.line}</span></h2>
+      <p class="atom atom-big" data-reveal>{event.atom}</p>
+      <a class="btn btn-big" href="#tickets" data-reveal>{sections.cta_final.states.open.cta}</a>
+      <p class="risk" data-reveal>{sections.cta_final.states.open.note}</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="foot-org">{footer.organizer}</p>
+    <p class="foot-past">{footer.past_editions.join(' / ')}</p>
+    <p class="foot-links">
+      {footer.links.map((l, i) => (
+        <>
+          <a href={l.href}>{l.label}</a>
+          {i < footer.links.length - 1 && <span aria-hidden="true"> / </span>}
+        </>
+      ))}
+    </p>
+    <p class="foot-colophon">{footer.colophon}</p>
+  </footer>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

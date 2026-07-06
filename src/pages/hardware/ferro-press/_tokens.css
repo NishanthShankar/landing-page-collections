@@ -1,0 +1,42 @@
+/* Tokens: 14-chrome-liquid, base palette. Transcribed from docs/design-languages/14-chrome-liquid.md */
+:root {
+  --color-bg: #F2F3F5;
+  --color-surface: #E4E7EB;
+  --color-ink: #0B0B0D;
+  --color-ink-soft: #5A5E66;
+  --color-accent: #FF2E4D;
+  --color-accent-ink: #FFFFFF;
+  --color-line: #C4C9D1;
+
+  --font-display: 'Unbounded', sans-serif;
+  --font-body: 'Chivo', sans-serif;
+  --font-mono: var(--font-body); /* language has no mono voice */
+  --scale-hero: clamp(2.6rem, 7.5vw, 6.5rem);
+  --scale-h2: clamp(1.6rem, 3.2vw, 2.6rem);
+  --scale-h3: 1.1875rem;
+  --scale-body: 1.0625rem;
+  --scale-small: 0.8125rem;
+
+  --space-unit: 0.5rem;
+  --radius-interactive: 999px;
+  --radius-surface: 28px;
+  --line-weight: 1px;
+
+  --ease-signature: cubic-bezier(0.3, 0.9, 0.2, 1);
+  --dur-fast: 160ms;
+  --dur-base: 360ms;
+  --dur-slow: 850ms;
+
+  /* Extension tokens: the chrome recipe and emboss, from the language doc */
+  --chrome: linear-gradient(
+    165deg,
+    #FDFDFE 0%,
+    #C9CFD6 30%,
+    #8E969F 48%,
+    #E8EBEE 62%,
+    #A7AEB7 80%,
+    #F4F5F7 100%
+  );
+  --emboss-light: #FFFFFF;
+  --emboss-dark: #B7BCC4;
+}

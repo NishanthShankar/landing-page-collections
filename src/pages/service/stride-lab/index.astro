@@ -1,0 +1,289 @@
+---
+/*
+PAGE: service-005 / stride-lab
+PRODUCT: A Portland physiotherapy clinic exclusively for runners; 240fps gait lab, transparent prices, direct billing.
+MEMORABLE: The hero is a corridor of nested porcelain frames converging on the booking CTA, with a gait line drawing itself down the runway.
+HERO ARCHETYPE: K (corridor: nested frames pulling into the CTA)
+MOTION: entrance=blur-in T01 + gait line draw scroll=T10 porcelain + pinned T12 assessment step-through + T05 counters micro=full T25 form life, lift cards, T22 links signature=meniscus fill on submit + breathing contact shadow
+*/
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource-variable/hanken-grotesk';
+import '@fontsource/spline-sans-mono/400.css';
+
+const { meta, brand, hero, sections, footer } = content;
+const credentials = sections.find((s) => s.id === 'credentials');
+const situations = sections.find((s) => s.id === 'situations');
+const process = sections.find((s) => s.id === 'process');
+const faces = sections.find((s) => s.id === 'faces');
+const outcomes = sections.find((s) => s.id === 'outcomes');
+const pricing = sections.find((s) => s.id === 'pricing_list');
+const area = sections.find((s) => s.id === 'service_area');
+const faq = sections.find((s) => s.id === 'faq');
+const form = sections.find((s) => s.id === 'form');
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'MedicalClinic',
+    name: footer.nap.name,
+    medicalSpecialty: 'https://schema.org/Physiotherapy',
+    address: { '@type': 'PostalAddress', streetAddress: '1180 SE Ankeny St', addressLocality: 'Portland', addressRegion: 'OR', postalCode: '97214', addressCountry: 'US' },
+    geo: { '@type': 'GeoCoordinates', latitude: 45.5221, longitude: -122.6537 },
+    telephone: brand.phone,
+    openingHoursSpecification: [
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '07:00', closes: '19:00' },
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Saturday', opens: '08:00', closes: '13:00' },
+    ],
+    areaServed: area.areas.map((a) => ({ '@type': 'Place', name: `${a}, Portland OR` })),
+    description: meta.meta_description,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: 'Running gait assessment',
+    serviceType: 'Physical therapy assessment',
+    provider: { '@type': 'MedicalClinic', name: footer.nap.name },
+    offers: { '@type': 'Offer', price: 195, priceCurrency: 'USD' },
+  },
+];
+---
+
+<Base title={meta.title_tag} description={meta.meta_description} jsonLd={jsonLd}>
+  <a class="sl-skip" href="#main">Skip to content</a>
+
+  <header class="sl-nav" data-nav>
+    <a class="sl-wordmark" href="#top">{brand.logo_text}<span>{brand.tagline}</span></a>
+    <nav aria-label="Primary">
+      <a href="#process">The process</a>
+      <a href="#prices">Prices</a>
+      <a class="sl-nav-tel" href={`tel:${brand.phone.replace(/\s/g, '')}`}>{brand.phone_display}</a>
+      <a class="sl-nav-cta" href="#book">Book an assessment</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO: archetype K. Nested porcelain frames recede like the gait runway,
+         converging on the booking CTA at the corridor's end. -->
+    <section class="sl-hero" id="top">
+      <p class="sl-eyebrow sl-e1">{hero.eyebrow}</p>
+      <h1 class="sl-hero-h sl-e2">{hero.headline}</h1>
+      <p class="sl-sub sl-e3">{hero.subhead}</p>
+
+      <div class="sl-corridor sl-e4" aria-hidden="false">
+        <div class="sl-frame sl-f3"></div>
+        <div class="sl-frame sl-f2"></div>
+        <div class="sl-frame sl-f1">
+          <svg class="sl-gait" viewBox="0 0 520 80" aria-hidden="true">
+            <path class="sl-gait-path" d="M10 62 C 60 58, 80 30, 130 34 S 210 66, 260 40 S 350 18, 400 38 S 480 58, 510 30" fill="none" />
+            <circle class="sl-gait-dot" cx="510" cy="30" r="4" />
+          </svg>
+          <a class="sl-btn" href={hero.cta_primary.href} data-fill-btn>{hero.cta_primary.label}</a>
+          <p class="sl-risk">{hero.risk_reducer}</p>
+        </div>
+        <div class="sl-contact-shadow" aria-hidden="true"></div>
+      </div>
+      <p class="sl-trust sl-e5">{hero.trust_atom}</p>
+    </section>
+
+    <!-- Credentials strip: the corridor's last frame overlaps into this band
+         (the page's grid violation). -->
+    <section class="sl-credentials" aria-label="Credentials">
+      <dl>
+        {credentials.items.map((c) => (
+          <div class="sl-cred" data-reveal="body">
+            <dt>{c.k}</dt>
+            <dd>{c.v}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <!-- Situations -->
+    <section class="sl-section" aria-labelledby="situations-h">
+      <p class="sl-eyebrow" data-reveal="eyebrow">{situations.eyebrow}</p>
+      <h2 class="sl-h2" data-reveal="heading" id="situations-h">{situations.headline}</h2>
+      <div class="sl-situations">
+        {situations.items.map((s) => (
+          <div class="sl-situation" data-reveal="card">
+            <p class="sl-situation-q">{s.situation}</p>
+            <hr class="sl-hairline" data-reveal="line" />
+            <p class="sl-situation-a">{s.response}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <!-- Process: T12 pinned step-through (the page's one rich scroll section) -->
+    <section class="sl-section" id="process" aria-labelledby="process-h">
+      <p class="sl-eyebrow" data-reveal="eyebrow">{process.eyebrow}</p>
+      <h2 class="sl-h2" data-reveal="heading" id="process-h">{process.headline}</h2>
+
+      <div class="sl-process" data-process>
+        <div class="sl-process-pin">
+          <div class="sl-process-visual" data-process-visual>
+            {process.steps.map((s, i) => (
+              <div class:list={['sl-phase', { 'is-active': i === 0 }]} data-phase={i}>
+                <span class="sl-phase-num">{s.num}</span>
+                <span class="sl-phase-name">{s.title}</span>
+                <span class="sl-phase-duration">{s.duration}</span>
+              </div>
+            ))}
+            <div class="sl-phase-track" aria-hidden="true"><i data-phase-progress></i></div>
+          </div>
+        </div>
+        <div class="sl-process-steps">
+          {process.steps.map((s, i) => (
+            <article class="sl-step" data-step={i}>
+              <h3 class="sl-h3"><span class="sl-mono">{s.num}</span> {s.title} <span class="sl-step-duration">{s.duration}</span></h3>
+              <p>{s.body}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+      <p class="sl-center" data-reveal="body"><a class="sl-btn" href="#book" data-fill-btn>Book the assessment, $195</a> <span class="sl-risk">{hero.risk_reducer}</span></p>
+    </section>
+
+    <!-- Faces -->
+    <section class="sl-section" aria-labelledby="faces-h">
+      <p class="sl-eyebrow" data-reveal="eyebrow">{faces.eyebrow}</p>
+      <h2 class="sl-h2" data-reveal="heading" id="faces-h">{faces.headline}</h2>
+      <div class="sl-faces">
+        {faces.people.map((p) => (
+          <div class="sl-face" data-reveal="card">
+            <span class="sl-face-monogram" aria-hidden="true">{p.initials}</span>
+            <h3 class="sl-h3">{p.name}</h3>
+            <p class="sl-face-role">{p.role}</p>
+            <p class="sl-face-detail">{p.detail}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <!-- Outcomes: counters + cases + reviews -->
+    <section class="sl-section sl-outcomes" aria-labelledby="outcomes-h">
+      <p class="sl-eyebrow" data-reveal="eyebrow">{outcomes.eyebrow}</p>
+      <h2 class="sl-h2" data-reveal="heading" id="outcomes-h">{outcomes.headline}</h2>
+      <div class="sl-metrics">
+        {outcomes.metrics.map((m) => (
+          <div class="sl-metric" data-reveal="body">
+            <p class="sl-metric-num"><span data-count={m.value}>0</span><em>{m.suffix}</em></p>
+            <p class="sl-metric-label">{m.label}</p>
+          </div>
+        ))}
+      </div>
+      <div class="sl-cases">
+        {outcomes.cases.map((c) => (
+          <p class="sl-case" data-reveal="body"><strong>{c.summary}.</strong> {c.metric}. <span class="sl-mono">{c.timeframe}</span></p>
+        ))}
+      </div>
+      <div class="sl-reviews">
+        {outcomes.reviews.map((r) => (
+          <blockquote class="sl-review" data-reveal="card">
+            <p>{r.quote}</p>
+            <footer>{r.name} <span>{r.locality}</span></footer>
+          </blockquote>
+        ))}
+      </div>
+    </section>
+
+    <!-- Prices -->
+    <section class="sl-section" id="prices" aria-labelledby="prices-h">
+      <p class="sl-eyebrow" data-reveal="eyebrow">{pricing.eyebrow}</p>
+      <h2 class="sl-h2" data-reveal="heading" id="prices-h">{pricing.headline}</h2>
+      <table class="sl-prices">
+        <thead class="sl-visually-hidden"><tr><th scope="col">Service</th><th scope="col">Price</th></tr></thead>
+        <tbody>
+          {pricing.rows.map((r) => (
+            <tr data-reveal="row">
+              <td>{r.service}</td>
+              <td class="sl-mono">{r.price}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p class="sl-note" data-reveal="body">{pricing.note}</p>
+    </section>
+
+    <!-- Service area -->
+    <section class="sl-section" aria-labelledby="area-h">
+      <p class="sl-eyebrow" data-reveal="eyebrow">{area.eyebrow}</p>
+      <h2 class="sl-visually-hidden" id="area-h">Service area</h2>
+      <p class="sl-areas" data-reveal="body">
+        {area.areas.map((a, i) => (
+          <>
+            <span class="sl-area">{a}</span>
+            {i < area.areas.length - 1 && <span class="sl-area-dot" aria-hidden="true"></span>}
+          </>
+        ))}
+      </p>
+      <p class="sl-note" data-reveal="body">{area.note}</p>
+    </section>
+
+    <!-- FAQ -->
+    <section class="sl-section" aria-labelledby="faq-h">
+      <h2 class="sl-visually-hidden" id="faq-h">Questions</h2>
+      <div class="sl-faq">
+        {faq.items.map((item) => (
+          <details class="sl-faq-item" data-reveal="row">
+            <summary>{item.q}</summary>
+            <p>{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <!-- Final CTA IS the form (T25 showcase) -->
+    <section class="sl-section" id="book" aria-labelledby="book-h">
+      <div class="sl-form-card" data-reveal="card">
+        <p class="sl-eyebrow">{form.eyebrow}</p>
+        <h2 class="sl-h2" id="book-h">{form.headline}</h2>
+        <form class="sl-form" data-form novalidate>
+          {form.fields.map((f) => (
+            <div class:list={['sl-field', { 'sl-field-wide': f.type === 'textarea' }]}>
+              {f.type === 'textarea' ? (
+                <textarea id={`f-${f.name}`} name={f.name} rows="3" required={f.required} placeholder=" "></textarea>
+              ) : f.type === 'select' ? (
+                <select id={`f-${f.name}`} name={f.name} required={f.required}>
+                  <option value=""></option>
+                  {f.options.map((o) => <option value={o}>{o}</option>)}
+                </select>
+              ) : (
+                <input id={`f-${f.name}`} type={f.type} name={f.name} required={f.required} placeholder=" " />
+              )}
+              <label for={`f-${f.name}`}>{f.label}</label>
+              <svg class="sl-check" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5 L6.5 12.5 L13.5 4.5" fill="none" /></svg>
+            </div>
+          ))}
+          <button class="sl-btn sl-submit" type="submit" data-fill-btn>{form.submit}</button>
+          <p class="sl-promise">{form.promise}</p>
+          <p class="sl-confirmation" hidden data-confirmation>{form.confirmation}</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sl-footer">
+    <hr class="sl-hairline" />
+    <div class="sl-footer-cols">
+      <div>
+        <p class="sl-wordmark-sm">{footer.nap.name}</p>
+        <p class="sl-note">{footer.nap.address}</p>
+        <p class="sl-note"><a href={`tel:${footer.nap.phone.replace(/\s/g, '')}`}>{footer.nap.phone}</a></p>
+      </div>
+      <div>
+        <p class="sl-note">{footer.hours}</p>
+      </div>
+      <ul class="sl-footer-links">
+        {footer.links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+      </ul>
+    </div>
+    <p class="sl-mono sl-colophon">STRIDE LAB / PORTLAND / EST. 2016</p>
+  </footer>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

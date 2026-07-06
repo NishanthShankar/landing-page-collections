@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "product_name": "Evensplit",
+    "product_category": "mobile-app",
+    "page_type": "mobile-app",
+    "design_language": "21-soft-inflate",
+    "title_tag": "Evensplit: split the trip without accounts",
+    "meta_description": "Add what you paid as you go. Evensplit keeps the whole group square with no accounts, no server, no awkward reminders. Free for trips up to 6 people."
+  },
+  "brand": {
+    "logo_text": "Evensplit",
+    "tagline": "Trip money, settled softly"
+  },
+  "hero": {
+    "eyebrow": "IOS AND ANDROID / TRAVEL MONEY",
+    "headline": "Split the trip, skip the math.",
+    "subhead": "Add what you paid while you are still at the table. Evensplit keeps everyone square without accounts, logins, or that one spreadsheet nobody updates.",
+    "badges": { "mode": "store", "platforms": ["App Store", "Google Play"] },
+    "risk_reducer": "Free for trips up to 6 people. No accounts, ever. Your trip lives on your phones, not our servers.",
+    "media": { "kind": "illustration", "alt": "the Evensplit app showing a Lisbon trip with three expenses and a settled balance" },
+    "frame_screen": {
+      "app_title": "Lisbon, day 3",
+      "rows": [
+        { "who": "Priya", "what": "Airport taxi", "amount": "24.50" },
+        { "who": "Sam", "what": "Groceries", "amount": "61.80" },
+        { "who": "You", "what": "Tram tickets", "amount": "9.20" }
+      ],
+      "balance": "Sam is owed 18.37"
+    }
+  },
+  "sections": [
+    {
+      "id": "moments",
+      "kind": "moment",
+      "items": [
+        {
+          "time_label": "Friday, 6:15pm. The airport bar.",
+          "situation": "First round goes on Priya's card.",
+          "body": "She types 24.50, taps the three of you, done before the drinks arrive. Nobody says the word spreadsheet. The trip has officially started.",
+          "screen": { "title": "New expense", "big": "24.50", "sub": "Split 3 ways, Priya paid", "chips": ["You", "Sam", "Priya"] }
+        },
+        {
+          "time_label": "Day 3, 2pm. The mountain hut.",
+          "situation": "Cash only, no signal, no problem.",
+          "body": "Evensplit works fully offline. Add the cash lunch at the summit and it syncs to everyone's phone on the walk back down, when the bars come back.",
+          "screen": { "title": "Offline", "big": "34.00", "sub": "Cash, lunch at the hut", "chips": ["Syncs later"] }
+        },
+        {
+          "time_label": "Sunday, 9pm. Back home.",
+          "situation": "One glance, one transfer, everyone is square.",
+          "body": "The trip boils down to a single number per person, not a web of who-owes-who. Sam gets one transfer and the group chat stays friendly.",
+          "screen": { "title": "Settle up", "big": "18.37", "sub": "You to Sam, once", "chips": ["All square"] }
+        }
+      ]
+    },
+    {
+      "id": "rail",
+      "kind": "rail",
+      "title": "The whole trip in three screens",
+      "steps": [
+        { "caption": "Add as you go. Two taps per expense, offline is fine.", "state": "add" },
+        { "caption": "Balances stay boiled down to one number per person.", "state": "balances" },
+        { "caption": "Settle with the fewest transfers. Usually one.", "state": "settle" }
+      ]
+    },
+    {
+      "id": "proof",
+      "kind": "proof",
+      "rating_line": "4.8 out of 5, from 12,943 ratings",
+      "reviews": [
+        {
+          "quote": "Used it for a 9-day trip with five friends and two currencies. The settle screen said one transfer of 43 euros and it was just right.",
+          "handle": "hannelore_v"
+        },
+        {
+          "quote": "My dad refuses to install anything. He joined from a link in the group chat and could still see every expense. This is the whole app pitch.",
+          "handle": "tomas.rd"
+        }
+      ],
+      "press": { "quote": "The rare travel app that respects both your money and your battery.", "outlet": "The Packing List" }
+    },
+    {
+      "id": "privacy",
+      "kind": "privacy",
+      "title": "What Evensplit knows about you",
+      "collected": ["The expenses you type in", "Trip names and member nicknames"],
+      "not_collected": ["No account or email", "No contacts access", "No location", "No bank connection", "No ads, no trackers"],
+      "note": "Trips sync directly between phones through an invite link. There is no Evensplit server holding your data, which is why there is no account to create or breach."
+    },
+    {
+      "id": "faq",
+      "kind": "faq",
+      "items": [
+        {
+          "q": "How do friends join without accounts?",
+          "a": "You share an invite link from the trip. Anyone who opens it in the app joins instantly, and anyone without the app can view a read-only web copy of the trip."
+        },
+        {
+          "q": "Does it handle multiple currencies?",
+          "a": "Yes. Add expenses in whatever you paid in, pick a home currency for the trip, and Evensplit converts at the daily rate from the day you paid."
+        },
+        {
+          "q": "What if we are offline for days?",
+          "a": "Everything works offline. Phones exchange changes the next time any two of you share a network, and conflicts merge by timestamp, not by shouting."
+        },
+        {
+          "q": "Can one person keep the record for everyone?",
+          "a": "Yes. One phone can hold the whole trip and share the read-only link. Splitting the entry work is nicer, but never required."
+        },
+        {
+          "q": "Is it really free?",
+          "a": "Trips up to 6 people are free with everything included. Bigger groups need Evensplit Plus at 3.99 a year, which is our entire business model."
+        }
+      ]
+    },
+    {
+      "id": "cta_final",
+      "kind": "cta_final",
+      "title": "The next trip deserves a soft landing.",
+      "body": "Download Evensplit before you get to the airport bar.",
+      "risk_reducer": "Free for groups up to 6. No accounts. Requires iOS 17+ or Android 13+."
+    }
+  ],
+  "footer": {
+    "links": ["Support", "Privacy", "Press kit", "Changelog"],
+    "platform_line": "Requires iOS 17+ or Android 13+. 28 MB, works offline.",
+    "legal": "Evensplit is made by a team of four in Porto."
+  }
+}

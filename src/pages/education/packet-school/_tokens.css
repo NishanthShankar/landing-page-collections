@@ -1,0 +1,36 @@
+/* Tokens: 22-terminus-board, base palette (hall charcoal / board black / amber).
+   Transcribed from docs/design-languages/22-terminus-board.md. */
+:root {
+  --color-bg: #22262b;
+  --color-surface: #101214;
+  --color-ink: #f2efe6;
+  --color-ink-soft: #9ba1a8;
+  --color-accent: #ffa51f;
+  --color-accent-ink: #101214;
+  --color-line: #3a4048;
+  --color-go: #3fbf6f;
+
+  --font-display: 'Overpass', 'Helvetica Neue', sans-serif;
+  --font-body: 'Overpass', 'Helvetica Neue', sans-serif;
+  --font-mono: 'B612 Mono', monospace;
+  --scale-hero: clamp(2.6rem, 8.5vw, 7rem);
+  --scale-h2: clamp(1.6rem, 3.2vw, 2.6rem);
+  --scale-h3: 1.1875rem;
+  --scale-body: 1rem;
+  --scale-small: 0.8125rem;
+
+  --space-unit: 0.5rem;
+  --radius-interactive: 4px;
+  --radius-surface: 6px;
+  --line-weight: 1px;
+
+  --ease-signature: cubic-bezier(0.7, 0, 0.3, 1);
+  --dur-fast: 140ms;
+  --dur-base: 300ms;
+  --dur-slow: 800ms;
+
+  /* Extension tokens from the language doc's texture recipes */
+  --color-cell: #191c20;          /* flap cell plastic */
+  --color-ceiling: #1b1f23;       /* hall ceiling vignette */
+  --color-accent-bright: #ffb84a; /* plate hover state */
+}

@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "product_name": "Splitrun",
+    "product_category": "saas",
+    "page_type": "saas",
+    "design_language": "11-kinetic-editorial",
+    "title_tag": "Ship both answers | Splitrun flags for mobile teams",
+    "meta_description": "Feature flags and experiments for iOS and Android. Roll out to 1%, kill a bad build in 300ms, read results without another release. Free to 5,000 MAU."
+  },
+  "brand": {
+    "logo_text": "Splitrun",
+    "tagline": "Feature flags and experiments for mobile teams"
+  },
+  "hero": {
+    "eyebrow": "Feature flags + experiments for mobile teams",
+    "headline_line_a": "Ship both",
+    "headline_line_b": "answers.",
+    "variant_a_label": "Variant A / 50.2% of users",
+    "variant_b_label": "Variant B / 49.8% of users",
+    "subhead": "Splitrun evaluates flags on the device in under a millisecond, splits traffic where you say, and reads the verdict back to you. No release train, no app review, no guessing.",
+    "cta_primary": { "label": "Ship your first flag", "href": "#pricing" },
+    "cta_secondary": { "label": "See it work", "href": "#how" },
+    "risk_reducer": "Free to 5,000 MAU. No card.",
+    "proof_atom": "4,208 experiments shipped last quarter by 312 mobile teams.",
+    "media": { "kind": "none", "src": "", "alt": "" }
+  },
+  "sections": [
+    {
+      "id": "problem",
+      "kind": "problem",
+      "eyebrow": "The release train problem",
+      "body": "Your last experiment took a branch, a build, a review queue, and eleven days of waiting for enough users to update. By the time the numbers arrived, the roadmap had moved and nobody trusted them. Mobile punishes iteration. Splitrun gives it back."
+    },
+    {
+      "id": "how",
+      "kind": "how_it_works",
+      "eyebrow": "How it works",
+      "heading": "Three moves. No release.",
+      "steps": [
+        {
+          "title": "Define the split",
+          "body": "Create a flag, name the variants, set the audience: 1% of Android in Brazil, or every iOS user on version 4.2 and up. Rules ship to devices as a signed 9 KB config.",
+          "artifact": ["flag: paywall_headline_v2", "variants: control 50% / bold 50%", "audience: ios >= 4.2, locale pt-BR", "kill_switch: armed"]
+        },
+        {
+          "title": "Evaluate on device",
+          "body": "The SDK decides locally in under 1ms, works offline, and never blocks a frame. 41 KB on iOS, 38 KB on Android, zero third-party calls at runtime.",
+          "artifact": ["evaluate(paywall_headline_v2)", "-> variant: bold", "latency: 0.4ms, cached", "network calls: 0"]
+        },
+        {
+          "title": "Read the verdict",
+          "body": "Exposures stream back with your conversion events. The decision screen states the lift, the interval, and whether you can call it. One screen, one answer.",
+          "artifact": ["exposures: 182,440", "lift: +8.3% trial starts", "interval: 5.1 to 11.4%", "verdict: callable"]
+        }
+      ]
+    },
+    {
+      "id": "capabilities",
+      "kind": "capability",
+      "eyebrow": "What you get",
+      "posters": [
+        {
+          "title": "Kill switch",
+          "accent_word": "300ms",
+          "body": "A broken feature dies in 300ms, not in next week's hotfix. Every flag ships with a kill switch armed by default; flip it and every device obeys on its next foreground.",
+          "artifact": ["14:02:11 flag disabled by anaid", "14:02:11 config v841 signed", "14:02:12 fleet acknowledged 97.4%"]
+        },
+        {
+          "title": "Staged rollouts",
+          "accent_word": "1%",
+          "body": "Start at 1%, watch crash-free sessions, widen when you are sure. Rollouts pause themselves if the crash rate moves more than your threshold.",
+          "artifact": ["stage 1: 1% for 24h, clean", "stage 2: 10% for 24h, clean", "stage 3: 50%, holding: crash +0.4%"]
+        },
+        {
+          "title": "Experiments",
+          "accent_word": "verdicts",
+          "body": "Sequential testing tuned for mobile traffic, so you can peek without lying to yourself. Variance reduction cuts the wait by roughly a third on typical funnels.",
+          "artifact": ["method: sequential, CUPED", "peeking: safe at any time", "median time to verdict: 6.2 days"]
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "kind": "proof",
+      "eyebrow": "Proof",
+      "quote": "We shipped a checkout experiment on Tuesday and called it the following Monday. Before Splitrun that cycle was three weeks if review was kind. Trial starts are up 8.3% and nobody argues with the dashboard anymore.",
+      "name": "Harriet Ngui",
+      "role": "Head of Mobile",
+      "company": "Fernway, meal planning, 2.1M MAU",
+      "metric": "Experiment cycle: 21 days down to 6"
+    },
+    {
+      "id": "pricing",
+      "kind": "pricing",
+      "eyebrow": "Pricing",
+      "heading": "Priced by audience, not by seats.",
+      "tiers": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "unit": "up to 5,000 MAU",
+          "features": ["Unlimited flags", "2 environments", "1 experiment at a time", "Community support"],
+          "dominant": false
+        },
+        {
+          "name": "Team",
+          "price": "$249",
+          "unit": "per month, to 250,000 MAU",
+          "features": ["Unlimited experiments", "Staged rollouts with auto-pause", "Slack and webhook alerts", "12-month exposure history"],
+          "dominant": true
+        },
+        {
+          "name": "Scale",
+          "price": "$890",
+          "unit": "per month, to 5M MAU",
+          "features": ["SSO and audit log", "Data residency: EU or US", "Warehouse export, hourly", "Support with a 4h response floor"],
+          "dominant": false
+        }
+      ],
+      "risk_reducer": "Every tier starts free for 14 days. No card, cancel with one click."
+    },
+    {
+      "id": "faq",
+      "kind": "faq",
+      "eyebrow": "Questions",
+      "items": [
+        {
+          "q": "How big is the SDK?",
+          "a": "41 KB on iOS, 38 KB on Android, no transitive dependencies. It adds zero network calls at runtime; configs piggyback on your existing sessions."
+        },
+        {
+          "q": "What happens offline?",
+          "a": "Flags evaluate against the last signed config on the device, so decisions are instant and consistent offline. New rules apply on the next foreground with connectivity."
+        },
+        {
+          "q": "Will remote flags get my app rejected?",
+          "a": "Flags that gate features you already shipped through review are within policy on both stores. Splitrun blocks configs that inject executable code, which is the thing the stores actually prohibit."
+        },
+        {
+          "q": "Can we migrate from another flag vendor?",
+          "a": "The importer maps flags, segments, and rules from the two vendors people usually leave. Most teams run both SDKs for a week, compare decisions, then delete the old one. Median migration: 4 days."
+        },
+        {
+          "q": "How do you calculate a verdict?",
+          "a": "Sequential tests with variance reduction, computed on exposure-matched events. You can peek at any point without inflating the false positive rate, and the method is documented in full."
+        }
+      ]
+    },
+    {
+      "id": "cta_final",
+      "kind": "cta_final",
+      "heading_line_a": "Say the hypothesis.",
+      "heading_line_b": "Ship the answer.",
+      "body": "Your first flag is live ten minutes from now.",
+      "cta": { "label": "Start free", "href": "#pricing" },
+      "risk_reducer": "Free to 5,000 MAU. No card, no call."
+    }
+  ],
+  "marquees": {
+    "hypothesis": "Hypothesis: bolder paywall headline. Verdict: +12.4% trials. Shipped in 3 days.",
+    "rhythm": "Flag it. Split it. Read it. Ship it."
+  },
+  "footer": {
+    "sentence": "Ship both answers.",
+    "columns": [
+      { "title": "Product", "links": [{ "label": "How it works", "href": "#how" }, { "label": "Pricing", "href": "#pricing" }, { "label": "Questions", "href": "#faq" }] },
+      { "title": "Company", "links": [{ "label": "Method notes", "href": "#" }, { "label": "Status", "href": "#" }, { "label": "Contact", "href": "#" }] }
+    ],
+    "colophon": "Splitrun. Flags and experiments for mobile teams."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "product_name": "The Gilded Reel",
+    "product_category": "cinema",
+    "page_type": "prelaunch",
+    "design_language": "19-grain-cinema",
+    "title_tag": "The Gilded Reel: one screen returns to Whitstable",
+    "meta_description": "A 1938 single-screen cinema, restored to first light. 187 seats, carbon-arc lobby lamps, doors open March 14, 2027. One email when they do."
+  },
+  "brand": {
+    "logo_text": "The Gilded Reel",
+    "tagline": "Whitstable's single screen, 1938 to now"
+  },
+  "hero": {
+    "eyebrow": "SCENE 01 / THE REOPENING",
+    "launch_window": "Doors open March 14, 2027",
+    "headline_lines": ["ONE SCREEN.", "EVERY SEAT GOOD."],
+    "subhead": "The Gilded Reel, Whitstable's 1938 single-screen cinema, returns to first light after twenty-six months of restoration. 187 seats. No adverts before the feature.",
+    "capture": {
+      "label": "Your email",
+      "placeholder": "you@example.com",
+      "cta_label": "Get the first programme",
+      "risk_reducer": "One email when the doors open. Nothing else.",
+      "success": {
+        "headline": "SCENE SAVED",
+        "body": "You are number 313 in line. The first programme reaches you before the posters go up.",
+        "position_feedback": true
+      }
+    }
+  },
+  "sections": [
+    {
+      "id": "intrigue",
+      "kind": "intrigue",
+      "eyebrow": "SCENE 02 / THE AUDITORIUM",
+      "title": "RAKED, VELVET, AND LOUD ENOUGH",
+      "body": "The proscenium kept its 1938 plasterwork; the projection box kept its portholes. New rake, new springs under old velvet, and a mono-to-Atmos chain that still takes 35mm.",
+      "facts": [
+        { "k": "SEATS", "v": "187" },
+        { "k": "FORMATS", "v": "35MM / 4K DCP" },
+        { "k": "SCREEN", "v": "9.4 M, 1.66 NATIVE" },
+        { "k": "OPENING FILM", "v": "SEALED UNTIL THE FIRST EMAIL" }
+      ],
+      "artifact_alt": "Line drawing of the cinema auditorium: proscenium arch, curtain, raked seating, and projection beam"
+    },
+    {
+      "id": "proof",
+      "kind": "proof_atom",
+      "eyebrow": "SCENE 03 / THE CREW",
+      "kind_detail": "maker",
+      "role": "RESTORATION",
+      "text": "Twenty-six months, by the crew behind the Regent Margate's 2019 revival."
+    }
+  ],
+  "footer": {
+    "slate": "FIN / DOORS MARCH 14, 2027 / WHITSTABLE",
+    "contact": "programme@gildedreel.example",
+    "colophon": "The Gilded Reel Cinema Ltd. Harbour Street, Whitstable."
+  }
+}

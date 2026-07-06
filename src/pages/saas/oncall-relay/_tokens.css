@@ -1,0 +1,34 @@
+/* SWAP POINT 2: design tokens. Language: 03-terminal-phosphor (base green). */
+:root {
+  --color-bg: #070b08;
+  --color-surface: #0d1410;
+  --color-ink: #c7e8cf;
+  --color-ink-soft: #7ba98a;
+  --color-accent: #3bff6f;
+  --color-accent-ink: #04170b;
+  --color-line: #1e3327;
+
+  --font-display: 'IBM Plex Mono', monospace;
+  --font-body: 'IBM Plex Mono', monospace;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --scale-hero: clamp(2.5rem, 7vw, 5.75rem);
+  --scale-h2: clamp(1.5rem, 2.8vw, 2.25rem);
+  --scale-h3: 1.125rem;
+  --scale-body: 1rem;
+  --scale-small: 0.8125rem;
+
+  --space-unit: 0.5rem;
+  --radius-interactive: 0;
+  --radius-surface: 10px;
+  --line-weight: 1px;
+
+  --ease-signature: cubic-bezier(0.2, 0.9, 0.25, 1);
+  --ease-step: steps(4, end);
+  --dur-fast: 100ms;
+  --dur-base: 260ms;
+  --dur-slow: 900ms;
+
+  /* language recipe constants */
+  --glow-strong: 0 0 2px rgba(59, 255, 111, 0.8), 0 0 8px rgba(59, 255, 111, 0.35), 0 0 24px rgba(59, 255, 111, 0.15);
+  --pane-bloom: inset 0 0 40px rgba(59, 255, 111, 0.04);
+}

@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "product_name": "Stride Lab",
+    "product_category": "service",
+    "page_type": "service",
+    "design_language": "09-porcelain-air",
+    "title_tag": "Runner physiotherapy in Portland | Stride Lab",
+    "meta_description": "4.9 from 312 runner reviews. 240fps gait analysis, direct insurance billing, and a plan that keeps you running. Book a 45-minute assessment."
+  },
+  "brand": {
+    "logo_text": "Stride Lab",
+    "tagline": "Physiotherapy for runners",
+    "phone": "+1 503 555 0184",
+    "phone_display": "503 555 0184"
+  },
+  "hero": {
+    "eyebrow": "Portland / Runners only since 2016",
+    "headline": "Run without bargaining with your knee.",
+    "subhead": "Physiotherapy by clinicians who run. Led by Maya Chen, DPT, board-certified sports specialist and 3:02 marathoner.",
+    "cta_primary": { "label": "Book a 45-minute gait assessment", "href": "#book" },
+    "risk_reducer": "No referral needed. Direct billing to most insurers.",
+    "trust_atom": "4.9 from 312 runner reviews"
+  },
+  "sections": [
+    {
+      "id": "credentials",
+      "kind": "credentials",
+      "items": [
+        { "k": "Licensure", "v": "Oregon PT #8841, all clinicians" },
+        { "k": "Specialty", "v": "Board-certified sports clinical specialists" },
+        { "k": "The lab", "v": "240fps 3D gait capture, force-plate treadmill" },
+        { "k": "Since 2016", "v": "12,483 runner assessments" },
+        { "k": "Billing", "v": "Direct to most insurers, quotes before care" }
+      ]
+    },
+    {
+      "id": "situations",
+      "kind": "situations",
+      "eyebrow": "Sound familiar",
+      "headline": "Bring us the run you actually have.",
+      "items": [
+        { "situation": "Knee pain that arrives at mile 4, like clockwork.", "response": "We film your gait at 240 frames per second and find the load pattern behind the clock." },
+        { "situation": "Training for a first marathon with a history of shin splints.", "response": "You get a week-by-week load plan that respects the history without repeating it." },
+        { "situation": "An Achilles that is fine walking and angry running.", "response": "Tendons respond to dosage. We measure yours and prescribe load like medicine." },
+        { "situation": "You were told to just stop running.", "response": "We almost never say that. We adjust load, not identity." }
+      ]
+    },
+    {
+      "id": "process",
+      "kind": "process",
+      "eyebrow": "What working with us looks like",
+      "headline": "Three phases. Numbers at both ends.",
+      "steps": [
+        { "num": "01", "title": "Assess", "duration": "Day 1, 45 minutes", "body": "Treadmill capture at 240fps, force-plate readings, strength baseline, and a history that goes past the injury. You leave with the footage." },
+        { "num": "02", "title": "Rebuild", "duration": "Weeks 1 to 6, two 40-minute sessions a week", "body": "A load plan that keeps you running while we change what your stride asks of the sore tissue. Strength work, cueing, and a plan you can read." },
+        { "num": "03", "title": "Retest", "duration": "Week 7, 20 minutes", "body": "Same treadmill, same cameras, same tests. Your numbers next to your old numbers. If they have not moved, the next block is on us." }
+      ]
+    },
+    {
+      "id": "faces",
+      "kind": "faces",
+      "eyebrow": "The clinicians",
+      "headline": "Everyone here has a race calendar.",
+      "people": [
+        { "initials": "MC", "name": "Maya Chen, DPT, SCS", "role": "Founder, lead clinician", "detail": "3:02 marathoner. Reads gait footage the way other people read novels." },
+        { "initials": "TR", "name": "Tomas Reyes, DPT", "role": "Clinician", "detail": "Ultrarunner. DNF'd Western States at mile 78 and talks about it in intake, so you will too." },
+        { "initials": "PN", "name": "Priya Nair, CSCS", "role": "Strength coach", "detail": "Deadlifts twice her bodyweight and will settle for you lifting once yours." }
+      ]
+    },
+    {
+      "id": "outcomes",
+      "kind": "outcomes",
+      "eyebrow": "Measured, not promised",
+      "headline": "The retest is the review.",
+      "metrics": [
+        { "value": 87, "suffix": "%", "label": "of last year's patients ran pain-free at retest, n=1,046" },
+        { "value": 6, "suffix": " days", "label": "median wait for a first assessment" },
+        { "value": 12483, "suffix": "", "label": "runner assessments since 2016" }
+      ],
+      "cases": [
+        { "summary": "Postpartum runner back to 50k weeks", "metric": "14 weeks, zero missed sessions", "timeframe": "2025" },
+        { "summary": "Masters runner, chronic Achilles, first pain-free half in 4 years", "metric": "1:41:22 at Silver Falls", "timeframe": "2026" }
+      ],
+      "reviews": [
+        { "quote": "Maya found in 45 minutes what three clinics missed in two years. The footage does not argue.", "name": "Dana W.", "locality": "Montavilla" },
+        { "quote": "They never told me to stop running. They told me exactly how much to run. That is a different profession.", "name": "Colin B.", "locality": "St. Johns" }
+      ]
+    },
+    {
+      "id": "pricing_list",
+      "kind": "pricing_list",
+      "eyebrow": "Prices of care",
+      "headline": "Every price, before you book.",
+      "rows": [
+        { "service": "Gait assessment, 45 minutes, footage included", "price": "$195" },
+        { "service": "Follow-up session, 40 minutes", "price": "$135" },
+        { "service": "Six-session rebuild block", "price": "$690" },
+        { "service": "Retest, 20 minutes", "price": "$85" }
+      ],
+      "note": "Direct billing to most insurers; we quote your coverage before the first visit. HSA and FSA cards accepted."
+    },
+    {
+      "id": "service_area",
+      "kind": "service_area",
+      "eyebrow": "Where we are",
+      "areas": ["Buckman", "Laurelhurst", "Sellwood", "Montavilla", "St. Johns", "Richmond"],
+      "note": "1180 SE Ankeny St. Twelve minutes from downtown on the 15, bike parking at the door."
+    },
+    {
+      "id": "faq",
+      "kind": "faq",
+      "items": [
+        { "q": "Do I need a referral?", "a": "No. Oregon allows direct access to physical therapy. If your insurer wants a referral for reimbursement, we tell you before the first visit and help you get one." },
+        { "q": "Can I keep running during treatment?", "a": "Usually, yes. Most plans adjust your load rather than stopping it. When a true rest window is needed, it comes with a date on it." },
+        { "q": "What do I bring?", "a": "Your usual running shoes, shorts you can move in, and any footage or race data you want us to see. We supply the treadmill, cameras, and opinions." },
+        { "q": "What if it cannot be fixed?", "a": "Some things are managed, not cured. If that is your case we say so at the assessment, with a plan for the best running life the tissue allows." },
+        { "q": "How fast can I get in?", "a": "Median wait is 6 days. Tell us your race date and we triage accordingly." }
+      ]
+    },
+    {
+      "id": "form",
+      "kind": "form",
+      "eyebrow": "Book",
+      "headline": "Start with the assessment.",
+      "fields": [
+        { "name": "name", "label": "Your name", "type": "text", "required": true },
+        { "name": "email", "label": "Email", "type": "email", "required": true },
+        { "name": "situation", "label": "What hurts, and when", "type": "textarea", "required": true },
+        { "name": "time", "label": "Preferred time of day", "type": "select", "options": ["Early morning", "Midday", "After work", "Weekend"], "required": false }
+      ],
+      "submit": "Request the assessment",
+      "promise": "You hear from Maya or Tomas, not a call center, within one business day.",
+      "confirmation": "Received. Check your inbox within one business day; if your race is soon, say so and we triage."
+    }
+  ],
+  "footer": {
+    "nap": {
+      "name": "Stride Lab Physiotherapy LLC",
+      "address": "1180 SE Ankeny St, Portland, OR 97214",
+      "phone": "+1 503 555 0184"
+    },
+    "hours": "Mon to Fri 7:00 to 19:00, Sat 8:00 to 13:00",
+    "links": [
+      { "label": "Intake forms", "href": "#" },
+      { "label": "Insurance list", "href": "#" },
+      { "label": "For referring physicians", "href": "#" }
+    ]
+  }
+}

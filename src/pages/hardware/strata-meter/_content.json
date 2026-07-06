@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "product_name": "Strata Meter",
+    "product_category": "hardware",
+    "page_type": "hardware",
+    "design_language": "04-terra-workshop",
+    "title_tag": "Strata Meter: reads soil at 3 depths | $119",
+    "meta_description": "A pocket probe that reads moisture, warmth, and feed at 5, 15, and 30 cm. E-paper face, 6-month charge, IP67. In stock, ships in 2 days."
+  },
+  "brand": {
+    "logo_text": "Strata",
+    "tagline": "Field instruments for people who grow food"
+  },
+  "hero": {
+    "eyebrow": "No. 001 / Field instrument",
+    "headline": "Know your beds three depths down.",
+    "subhead": "Three sensor bands read moisture, warmth, and feed at 5, 15, and 30 centimeters. Push it in, read the whole profile on one e-paper face.",
+    "price": "$119",
+    "ship_line": "In stock. Ships in 2 days.",
+    "cta_primary": { "label": "Add to cart, $119", "href": "#buy" },
+    "cta_secondary": { "label": "See full specs", "href": "#specs" },
+    "risk_reducers": ["3-year warranty", "30-day returns, we pay the post"],
+    "media": { "kind": "illustration", "alt": "Line drawing of the Strata Meter probe beside a carrot root system, with depth rules at 5, 15, and 30 centimeters" },
+    "annotations": [
+      { "label": "e-paper face, sunlight legible", "target": "head" },
+      { "label": "band A / 5 cm", "target": "band-a" },
+      { "label": "band B / 15 cm", "target": "band-b" },
+      { "label": "band C / 30 cm", "target": "band-c" }
+    ]
+  },
+  "sections": [
+    {
+      "id": "claim",
+      "kind": "claim_proof",
+      "eyebrow": "Fig. 1 / why three depths",
+      "title": "Surface readings lie in dry weeks.",
+      "body": "The top 5 centimeters dry in an afternoon while the root zone holds water for days. A single-depth meter tells you to irrigate when your carrots are fine. The Strata Meter plots all three bands, so you water when band B says so, not when the crust does.",
+      "artifact_caption": "Fig. 1b  volumetric water content by depth, six dry days in June"
+    },
+    {
+      "id": "gallery",
+      "kind": "gallery",
+      "eyebrow": "Details",
+      "title": "Built like a hand tool, sealed like a dive light.",
+      "crops": [
+        { "caption": "Fig. 2a  sintered brass sensor band, rated 2,400 insertions", "alt": "Close crop of a brass sensor band on the probe shaft" },
+        { "caption": "Fig. 2b  e-paper face, readable at noon, glove-size buttons", "alt": "Close crop of the e-paper display head" },
+        { "caption": "Fig. 2c  ash-handle cap with lanyard loop, IP67 seal beneath", "alt": "Close crop of the cap and lanyard loop" }
+      ]
+    },
+    {
+      "id": "exploded",
+      "kind": "exploded",
+      "eyebrow": "Fig. 3 / the field sketch",
+      "title": "Five parts. Every one replaceable.",
+      "body": "Scroll to take it apart. Nothing inside is glued; the shaft opens with the tool in the box.",
+      "layers": [
+        { "label": "Ash cap and lanyard loop", "note": "unscrews by hand" },
+        { "label": "E-paper module", "note": "one ribbon, one clip" },
+        { "label": "Sealed beech-core shaft", "note": "IP67 to the collar" },
+        { "label": "Three sintered brass bands", "note": "5 / 15 / 30 cm" },
+        { "label": "Hardened steel tip", "note": "replace after ~3 seasons" }
+      ]
+    },
+    {
+      "id": "specs",
+      "kind": "spec_table",
+      "eyebrow": "Fig. 4 / the honest table",
+      "title": "Specifications",
+      "groups": [
+        { "group": "Sensing", "rows": [
+          { "k": "Depths read", "v": "5 cm, 15 cm, 30 cm, simultaneous" },
+          { "k": "Moisture (VWC)", "v": "0 to 60%, accuracy +/- 3%" },
+          { "k": "Soil temperature", "v": "-10 to 55 C, accuracy +/- 0.4 C" },
+          { "k": "Feed (EC)", "v": "0 to 5 mS/cm, accuracy +/- 4%" }
+        ] },
+        { "group": "Body", "rows": [
+          { "k": "Probe length", "v": "34 cm (30 cm below collar)" },
+          { "k": "Weight", "v": "212 g" },
+          { "k": "Sealing", "v": "IP67, collar to tip" },
+          { "k": "Materials", "v": "beech core, brass bands, steel tip, ash cap" }
+        ] },
+        { "group": "Power and memory", "rows": [
+          { "k": "Battery", "v": "rechargeable, USB-C, 6 months per charge" },
+          { "k": "Log", "v": "94 days, all bands, every 30 minutes" },
+          { "k": "Export", "v": "CSV over USB-C, no app, no account" }
+        ] },
+        { "group": "Certifications", "rows": [
+          { "k": "Compliance", "v": "CE, UKCA, RoHS" }
+        ] }
+      ]
+    },
+    {
+      "id": "box",
+      "kind": "in_the_box",
+      "eyebrow": "Fig. 5 / in the box",
+      "title": "Packed like seed.",
+      "items": [
+        { "qty": "1x", "item": "Strata Meter" },
+        { "qty": "1x", "item": "waxed cotton pouch" },
+        { "qty": "1x", "item": "1.5 m braided USB-C cable" },
+        { "qty": "1x", "item": "field notebook, 48 pages, ruled for bed logs" },
+        { "qty": "2x", "item": "spare tip seals with fitting tool" }
+      ]
+    },
+    {
+      "id": "versus",
+      "kind": "versus",
+      "eyebrow": "Fig. 6 / against the clipboard",
+      "title": "The Tuesday walk, timed.",
+      "columns": ["Clipboard and finger test", "Strata Meter"],
+      "rows": [
+        { "k": "Depths judged", "a": "one, the crust", "b": "three, to 30 cm" },
+        { "k": "Twenty beds walked", "a": "around 55 minutes", "b": "18 minutes" },
+        { "k": "Record kept", "a": "if the pencil survives", "b": "94-day log, every band" },
+        { "k": "Dry-June false alarms", "a": "weekly", "b": "band B decides" }
+      ]
+    },
+    {
+      "id": "proof",
+      "kind": "proof",
+      "eyebrow": "Field reports",
+      "title": "Carried in aprons since spring.",
+      "quotes": [
+        { "quote": "Cut our watering by roughly a third in the dry June. Band B kept saying wait, and band B was right.", "name": "Maren Holt", "role": "grower", "company": "Two Acre Rise, Devon", "metric": "31 beds on rotation" },
+        { "quote": "The e-paper face is the whole trick. I read it at noon with gloves on, then push it into the next bed.", "name": "Sefa Owusu", "role": "head grower", "company": "Wardle Lane Market Garden", "metric": "readings for 46 beds in under 20 minutes" }
+      ],
+      "press": { "quote": "The rare instrument that respects both the soil and the person holding it.", "source": "Grown & Gathered, issue 14" }
+    },
+    {
+      "id": "faq",
+      "kind": "faq",
+      "items": [
+        { "q": "Does it need calibrating?", "a": "It ships calibrated against three reference soils. A jar test with the included instructions re-checks it in about four minutes; most growers do this once a season." },
+        { "q": "What happens in winter?", "a": "Store it dry or leave it in the bed; the body is rated to -10 C. Frozen soil reads as frozen soil, which is honest of it." },
+        { "q": "Can I get my data out?", "a": "Yes, as CSV over USB-C. It mounts like a drive. There is no app, no account, and nothing phones home." },
+        { "q": "What does the warranty cover?", "a": "Three years on the body, electronics, and seals, including one tip replacement. Post a claim, we ship the part or the replacement first." },
+        { "q": "Are spare parts available?", "a": "Every part on the exploded drawing is stocked separately: tips, seals, bands, cap, and e-paper module. Nothing is glued." }
+      ]
+    },
+    {
+      "id": "buy",
+      "kind": "cta_final",
+      "eyebrow": "No. 001 / ready",
+      "title": "One probe, every bed by name.",
+      "body": "A soil lab callout costs about $180 a visit. The Strata Meter is $119, once, and it stays in your apron.",
+      "cta": { "label": "Add to cart, $119", "href": "#" },
+      "risk_reducers": ["3-year warranty", "30-day returns, we pay the post"]
+    }
+  ],
+  "footer": {
+    "colophon": "Printed on unbleached paper. Instrument No. 001.",
+    "columns": [
+      { "header": "Instrument", "links": ["Specifications", "Field notes", "Spare parts"] },
+      { "header": "Growers", "links": ["Stockists", "Calibration guide", "Bed log templates"] },
+      { "header": "Strata", "links": ["About the workshop", "Contact", "Warranty"] }
+    ]
+  }
+}

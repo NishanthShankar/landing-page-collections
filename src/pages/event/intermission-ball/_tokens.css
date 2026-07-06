@@ -1,0 +1,34 @@
+/* 08-deco-marquee tokens, base palette (deep emerald). Transcribed from
+   docs/design-languages/08-deco-marquee.md. Do not invent values here. */
+:root {
+  --color-bg: #0e2e26;
+  --color-surface: #143830;
+  --color-ink: #f1e9d7;
+  --color-ink-soft: #a8b5a0;
+  --color-accent: #c9a961;
+  --color-accent-ink: #0e2e26;
+  --color-line: #24473c;
+
+  --font-display: 'Limelight', 'Georgia', serif;
+  --font-deck: 'Cormorant Garamond', 'Georgia', serif;
+  --font-body: 'Josefin Sans', 'Futura', sans-serif;
+  --scale-hero: clamp(2.8rem, 8vw, 7rem);
+  --scale-h2: clamp(1.6rem, 3.2vw, 2.6rem);
+  --scale-h3: 1.1875rem;
+  --scale-body: 1.0625rem;
+  --scale-small: 0.75rem;
+
+  --space-unit: 0.5rem;
+  --radius-interactive: 0;
+  --radius-surface: 0;
+  --line-weight: 1px;
+
+  --ease-signature: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --dur-fast: 180ms;
+  --dur-base: 400ms;
+  --dur-slow: 1100ms;
+
+  /* Derived, language-sanctioned */
+  --btn-hover: #d6b978;
+  --error: #c97961;
+}

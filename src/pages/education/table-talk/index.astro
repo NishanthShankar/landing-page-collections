@@ -1,0 +1,358 @@
+---
+// PAGE: education-004 / table-talk
+// PRODUCT: Food writing workshop over 4 weekends; live Saturday sessions plus written line edits between them.
+// MEMORABLE: The page reads like the instructor's own annotated copy: a drawn dinner table on the horizon line, and a second handwritten voice working the margins.
+// HERO ARCHETYPE: J (split horizon; the tablescape breaks across the band division)
+// MOTION: entrance=T01 rise + marker highlight draw + one doodle stroke; scroll=T10 with hand strokes drawing and margin notes writing in (clip reveal); micro=wobbly button outline redraw, wavy links, pen-stroke focus; signature=Marker pass (scrubbed highlight on the mid-page statement)
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import '@fontsource-variable/shantell-sans';
+import '@fontsource/mulish/400.css';
+import '@fontsource/mulish/600.css';
+import './_tokens.css';
+import './_style.css';
+
+const { meta, brand, nav, hero, outcomes, statement, curriculum, instructor, format, proof, pricing, faq, cta_final, footer } = content;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Course',
+  name: meta.product_name,
+  description: meta.meta_description,
+  provider: { '@type': 'Organization', name: meta.product_name },
+  hasCourseInstance: {
+    '@type': 'CourseInstance',
+    courseMode: 'Online',
+    startDate: '2026-10-03',
+    courseSchedule: {
+      '@type': 'Schedule',
+      repeatFrequency: 'Weekly',
+      repeatCount: 4,
+      byDay: 'https://schema.org/Saturday',
+    },
+  },
+  offers: { '@type': 'Offer', price: '780', priceCurrency: 'USD', category: 'Paid' },
+};
+
+const wobble = 'M2 5 C 40 2, 80 8, 120 4 S 200 7, 238 4';
+---
+
+<Base title={meta.title_tag} description={meta.meta_description} jsonLd={jsonLd}>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <span class="nav-mark">{brand.logo_text}</span>
+    <nav aria-label="Page">
+      {nav.links.map((l) => <a class="nav-link" href={l.href}>{l.label}</a>)}
+    </nav>
+    <span class="sketch-btn">
+      <a class="btn" href={nav.cta.href}>{nav.cta.label}</a>
+      <svg class="btn-outline" viewBox="0 0 240 48" preserveAspectRatio="none" aria-hidden="true">
+        <path pathLength="1" d="M6 3 C 80 1, 160 5, 236 3 C 239 18, 237 32, 235 45 C 160 47, 80 43, 5 46 C 2 30, 4 16, 6 3 Z" />
+      </svg>
+    </span>
+    <svg class="nav-rule" viewBox="0 0 1200 8" preserveAspectRatio="none" aria-hidden="true">
+      <path pathLength="1" d="M0 4 C 200 2, 400 6, 600 3 S 1000 5, 1200 4" />
+    </svg>
+  </header>
+
+  <main id="main">
+    <!-- HERO: archetype J, split horizon -->
+    <section class="hero" aria-labelledby="hero-h">
+      <div class="hero-top">
+        <p class="eyebrow" data-reveal="rise" style="--ri:0">{hero.eyebrow}</p>
+        <h1 id="hero-h" data-reveal="rise" style="--ri:1">
+          {hero.headline_pre}<br />
+          <span class="hl"><span class="hl-ink" id="hero-mark">{hero.headline_mark}</span></span>
+        </h1>
+      </div>
+      <!-- the horizon: a wobbly rule with the tablescape breaking across it -->
+      <div class="horizon" aria-hidden="true">
+        <svg class="horizon-rule" viewBox="0 0 1200 10" preserveAspectRatio="none">
+          <path pathLength="1" class="stroke" d="M0 5 C 150 2, 300 8, 450 4 S 750 7, 900 3 S 1100 6, 1200 5" />
+        </svg>
+        <svg class="tablescape" viewBox="0 0 560 190">
+          <g fill="none" class="stroke-group">
+            <path pathLength="1" class="stroke" d="M60 120 C 58 88, 96 70, 140 72 C 186 74, 208 96, 204 122 C 200 146, 156 158, 116 154 C 82 150, 62 140, 60 120 Z" />
+            <path pathLength="1" class="stroke" d="M92 116 C 92 98, 116 88, 138 90 C 162 92, 176 104, 174 118 C 172 132, 148 140, 124 138 C 104 136, 92 128, 92 116 Z" />
+            <path pathLength="1" class="stroke" d="M262 60 C 260 84, 262 108, 268 126 M296 58 C 298 84, 296 108, 290 126 M268 126 C 270 140, 286 140, 290 126 M279 140 L 278 164 M262 168 C 274 164, 286 164, 296 168" />
+            <path pathLength="1" class="stroke" d="M352 70 L 350 150 M366 70 L 366 150 M380 70 L 382 150 M350 70 C 348 92, 384 92, 380 70 M366 150 L 365 170" />
+            <path pathLength="1" class="stroke" d="M430 96 C 470 84, 512 88, 540 100" />
+            <circle cx="452" cy="120" r="5" class="dot" />
+            <circle cx="488" cy="114" r="5" class="dot" />
+          </g>
+        </svg>
+      </div>
+      <div class="hero-bottom">
+        <div class="hero-copy">
+          <p class="lead" data-reveal="rise" style="--ri:2">{hero.subhead}</p>
+          <dl class="logistics" data-reveal="rise" style="--ri:3">
+            <div><dt>Starts</dt><dd>{hero.logistics.start}</dd></div>
+            <div><dt>Length</dt><dd>{hero.logistics.duration}</dd></div>
+            <div><dt>Load</dt><dd>{hero.logistics.hours}</dd></div>
+            <div><dt>Format</dt><dd>{hero.logistics.format}</dd></div>
+          </dl>
+          <div class="cta-row" data-reveal="rise" style="--ri:4">
+            <span class="sketch-btn">
+              <a class="btn" href={hero.cta_primary.href}>{hero.cta_primary.label}</a>
+              <svg class="btn-outline" viewBox="0 0 240 48" preserveAspectRatio="none" aria-hidden="true">
+                <path pathLength="1" d="M6 3 C 80 1, 160 5, 236 3 C 239 18, 237 32, 235 45 C 160 47, 80 43, 5 46 C 2 30, 4 16, 6 3 Z" />
+              </svg>
+            </span>
+            <a class="link" href={hero.cta_secondary.href}>{hero.cta_secondary.label}</a>
+          </div>
+          <p class="risk" data-reveal="rise" style="--ri:5">{hero.risk_reducer}</p>
+        </div>
+        <aside class="margin-rail" aria-label="Margin note">
+          <p class="scrawl" data-reveal="write">
+            {hero.margin_note}
+            <svg class="doodle-arrow" viewBox="0 0 60 30" aria-hidden="true">
+              <path pathLength="1" class="stroke" d="M4 6 C 22 2, 38 14, 50 22 M42 22 l9 1 l-2 -9" />
+            </svg>
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- OUTCOMES -->
+    <section class="sec" aria-labelledby="outcomes-h">
+      <div class="sec-body">
+        <h2 id="outcomes-h" data-reveal="rise">{outcomes.title}</h2>
+        <p class="lead" data-reveal="rise">{outcomes.lead}</p>
+        <ul class="artifacts">
+          {outcomes.artifacts.map((a, i) => (
+            <li class="card" data-reveal="rise" style={`--ri:${i}`}>
+              <svg class="card-border" viewBox="0 0 240 120" preserveAspectRatio="none" aria-hidden="true">
+                <path pathLength="1" d="M8 4 C 80 2, 160 6, 234 4" />
+                <path pathLength="1" d="M237 8 C 239 44, 237 82, 238 114" />
+                <path pathLength="1" d="M233 117 C 160 115, 80 119, 6 116" />
+                <path pathLength="1" d="M3 112 C 1 80, 3 42, 2 10" />
+              </svg>
+              <strong>{a.name}</strong>
+              <span>{a.note}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <aside class="margin-rail">
+        <p class="scrawl" data-reveal="write">{outcomes.margin_note}</p>
+      </aside>
+    </section>
+
+    <!-- SIGNATURE: the marker pass statement (plus the page's single correction) -->
+    <section class="statement" aria-label="Course statement">
+      <p class="statement-line" data-reveal="rise">
+        {statement.pre}
+        <span class="struck">{statement.struck}</span>
+        <span class="scrawl correction">{statement.correction}</span>.
+        <span class="statement-post">{statement.post}</span>
+      </p>
+      <p class="statement-mark">
+        {statement.mark_line_pre}
+        <span class="hl hl-scrub"><span class="hl-ink">{statement.mark_line_mark}</span></span>
+      </p>
+    </section>
+
+    <!-- CURRICULUM -->
+    <section class="sec" id="syllabus" aria-labelledby="syllabus-h">
+      <div class="sec-body">
+        <h2 id="syllabus-h" data-reveal="rise">{curriculum.title}</h2>
+        <p class="lead" data-reveal="rise">{curriculum.lead}</p>
+        <div class="weekends">
+          {curriculum.weekends.map((w, i) => (
+            <article class="weekend" data-reveal="rise" style={`--ri:${i}`}>
+              <header class="weekend-head">
+                <span class="scrawl weekend-no">{w.week}</span>
+                <h3>{w.title}</h3>
+                <span class:list={['workload', { 'hl-cell': w.heavy }]}>{w.workload}{w.heavy ? ', the heavy one' : ''}</span>
+              </header>
+              <table>
+                <thead class="visually-hidden"><tr><th>Lesson</th><th>Minutes</th><th>Format</th></tr></thead>
+                <tbody>
+                  {w.lessons.map((l) => (
+                    <tr><td>{l.name}</td><td class="num">{l.minutes} min</td><td class="fmt">{l.format}</td></tr>
+                  ))}
+                </tbody>
+              </table>
+            </article>
+          ))}
+        </div>
+        <div class="cta-row" data-reveal="rise">
+          <span class="sketch-btn">
+            <a class="btn" href="#pricing">{hero.cta_primary.label}</a>
+            <svg class="btn-outline" viewBox="0 0 240 48" preserveAspectRatio="none" aria-hidden="true">
+              <path pathLength="1" d="M6 3 C 80 1, 160 5, 236 3 C 239 18, 237 32, 235 45 C 160 47, 80 43, 5 46 C 2 30, 4 16, 6 3 Z" />
+            </svg>
+          </span>
+          <p class="risk">{hero.risk_reducer}</p>
+        </div>
+      </div>
+      <aside class="margin-rail">
+        <p class="scrawl" data-reveal="write">
+          {curriculum.margin_note}
+          <svg class="doodle-arrow flip" viewBox="0 0 60 30" aria-hidden="true">
+            <path pathLength="1" class="stroke" d="M56 6 C 38 2, 22 14, 10 22 M18 22 l-9 1 l2 -9" />
+          </svg>
+        </p>
+      </aside>
+    </section>
+
+    <!-- INSTRUCTOR -->
+    <section class="sec ruled" id="instructor" aria-labelledby="instructor-h">
+      <div class="sec-body">
+        <h2 id="instructor-h" data-reveal="rise">{instructor.title}</h2>
+        <div class="instructor">
+          <div>
+            <p class="instructor-name" data-reveal="rise">{instructor.name}</p>
+            <ul class="facts">
+              {instructor.facts.map((f, i) => (
+                <li data-reveal="rise" style={`--ri:${i}`}>
+                  <svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path pathLength="1" class="stroke" d="M3 11 C 6 13, 8 16, 9 16 C 11 12, 14 6, 18 3" /></svg>
+                  {f}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <blockquote class="candid" data-reveal="rise">
+            <p>{instructor.candid}</p>
+            <p class="not-covered">{instructor.not_covered}</p>
+          </blockquote>
+        </div>
+      </div>
+      <aside class="margin-rail">
+        <p class="scrawl" data-reveal="write">{instructor.margin_note}</p>
+      </aside>
+    </section>
+
+    <!-- FORMAT -->
+    <section class="sec" aria-labelledby="format-h">
+      <div class="sec-body">
+        <h2 id="format-h" data-reveal="rise">{format.title}</h2>
+        <dl class="rhythm">
+          {format.rhythm.map((r, i) => (
+            <div data-reveal="rise" style={`--ri:${i}`}>
+              <dt class="scrawl">{r.day}</dt>
+              <dd>{r.what}</dd>
+            </div>
+          ))}
+        </dl>
+        <p class="tools" data-reveal="rise">{format.tools}</p>
+      </div>
+      <aside class="margin-rail"></aside>
+    </section>
+
+    <!-- PROOF -->
+    <section class="sec" aria-labelledby="proof-h">
+      <div class="sec-body">
+        <h2 id="proof-h" data-reveal="rise">{proof.title}</h2>
+        <article class="story card" data-reveal="rise">
+          <svg class="card-border" viewBox="0 0 240 120" preserveAspectRatio="none" aria-hidden="true">
+            <path pathLength="1" d="M8 4 C 80 2, 160 6, 234 4" />
+            <path pathLength="1" d="M237 8 C 239 44, 237 82, 238 114" />
+            <path pathLength="1" d="M233 117 C 160 115, 80 119, 6 116" />
+            <path pathLength="1" d="M3 112 C 1 80, 3 42, 2 10" />
+          </svg>
+          <p class="story-quote">"{proof.story.quote}"</p>
+          <p class="story-meta"><strong>{proof.story.name}.</strong> {proof.story.before}. Now: {proof.story.after}.</p>
+          <p class="story-built">Built here: {proof.story.built}.</p>
+        </article>
+        <ul class="shorts">
+          {proof.shorts.map((sh, i) => (
+            <li data-reveal="rise" style={`--ri:${i + 1}`}><strong>{sh.name}.</strong> {sh.line}</li>
+          ))}
+        </ul>
+      </div>
+      <aside class="margin-rail">
+        <p class="scrawl" data-reveal="write">{proof.margin_note}</p>
+      </aside>
+    </section>
+
+    <!-- PRICING -->
+    <section class="sec" id="pricing" aria-labelledby="pricing-h">
+      <div class="sec-body">
+        <h2 id="pricing-h" data-reveal="rise">{pricing.title}</h2>
+        <div class="price-block" data-reveal="rise">
+          <p class="price">{pricing.price}</p>
+          <p class="plan">{pricing.plan}</p>
+          <ul class="included">
+            {pricing.included.map((inc) => <li><svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path pathLength="1" class="stroke" d="M3 11 C 6 13, 8 16, 9 16 C 11 12, 14 6, 18 3" /></svg>{inc}</li>)}
+          </ul>
+          <p class="refund">{pricing.refund}</p>
+          <div class="cta-row">
+            <span class="sketch-btn">
+              <a class="btn" href="#pricing" aria-describedby="seats-note">{hero.cta_primary.label}</a>
+              <svg class="btn-outline" viewBox="0 0 240 48" preserveAspectRatio="none" aria-hidden="true">
+                <path pathLength="1" d="M6 3 C 80 1, 160 5, 236 3 C 239 18, 237 32, 235 45 C 160 47, 80 43, 5 46 C 2 30, 4 16, 6 3 Z" />
+              </svg>
+            </span>
+            <p class="date-atom">{pricing.date_atom}</p>
+          </div>
+          <!-- Grid violation: the seat count circled by hand, the circle escaping into the margin rail -->
+          <p class="seats" id="seats-note">
+            <span class="circled">
+              {pricing.seats}
+              <svg class="circle-svg" viewBox="0 0 220 70" preserveAspectRatio="none" aria-hidden="true">
+                <path pathLength="1" class="stroke" d="M30 12 C 90 0, 190 4, 208 26 C 222 46, 160 66, 84 64 C 26 62, 4 48, 12 30 C 18 16, 48 10, 96 8" />
+              </svg>
+            </span>
+          </p>
+        </div>
+      </div>
+      <aside class="margin-rail"></aside>
+    </section>
+
+    <!-- FAQ -->
+    <section class="sec" id="faq" aria-labelledby="faq-h">
+      <div class="sec-body">
+        <h2 id="faq-h" data-reveal="rise">{faq.title}</h2>
+        <div class="faq-list">
+          {faq.items.map((f, i) => (
+            <details class="faq-item" data-reveal="rise" style={`--ri:${i}`}>
+              <summary><span>{f.q}</span><span class="scrawl faq-mark" aria-hidden="true">?</span></summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+      <aside class="margin-rail"></aside>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="sec final" aria-labelledby="final-h">
+      <div class="sec-body">
+        <h2 id="final-h" data-reveal="rise">{cta_final.title}</h2>
+        <p class="lead" data-reveal="rise">{cta_final.body}</p>
+        <div class="cta-row" data-reveal="rise">
+          <span class="sketch-btn">
+            <a class="btn" href={cta_final.cta.href}>{cta_final.cta.label}</a>
+            <svg class="btn-outline" viewBox="0 0 240 48" preserveAspectRatio="none" aria-hidden="true">
+              <path pathLength="1" d="M6 3 C 80 1, 160 5, 236 3 C 239 18, 237 32, 235 45 C 160 47, 80 43, 5 46 C 2 30, 4 16, 6 3 Z" />
+            </svg>
+          </span>
+          <p class="date-atom">{cta_final.date_atom}</p>
+        </div>
+        <p class="risk">{cta_final.risk_reducer}</p>
+      </div>
+      <aside class="margin-rail">
+        <p class="scrawl" data-reveal="write">{cta_final.margin_note}</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="scrawl footer-note">{footer.note}</p>
+    <div class="footer-cols">
+      {footer.columns.map((c) => (
+        <div>
+          <h3 class="footer-h">{c.header}</h3>
+          <ul>{c.links.map((l) => <li><a class="link" href="#main">{l}</a></li>)}</ul>
+        </div>
+      ))}
+    </div>
+    <p class="colophon">{footer.colophon}</p>
+  </footer>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

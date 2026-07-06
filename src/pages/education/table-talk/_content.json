@@ -1,0 +1,189 @@
+{
+  "meta": {
+    "product_name": "Table Talk",
+    "product_category": "education",
+    "page_type": "education",
+    "design_language": "24-sketch-margin",
+    "title_tag": "Food writing in 4 weekends | Table Talk",
+    "meta_description": "A workshop for people who cook and want to write. Four Saturdays, live line edits, three finished pieces. Cohort 5 starts Oct 3."
+  },
+  "brand": {
+    "logo_text": "Table Talk",
+    "tagline": "A food writing workshop"
+  },
+  "nav": {
+    "links": [
+      { "label": "Syllabus", "href": "#syllabus" },
+      { "label": "Instructor", "href": "#instructor" },
+      { "label": "Pricing", "href": "#pricing" },
+      { "label": "FAQ", "href": "#faq" }
+    ],
+    "cta": { "label": "Enroll for Oct 3", "href": "#pricing" }
+  },
+  "hero": {
+    "eyebrow": "A 4-weekend workshop for people who cook",
+    "headline_pre": "Write about food",
+    "headline_mark": "people can taste.",
+    "subhead": "Four weekends of writing, tasting, and line edits from a working critic. You leave with three finished pieces, not notes about someday.",
+    "cta_primary": { "label": "Enroll for the Oct 3 cohort", "href": "#pricing" },
+    "cta_secondary": { "label": "See the full syllabus", "href": "#syllabus" },
+    "risk_reducer": "Full refund through the first weekend, one email.",
+    "logistics": {
+      "start": "Cohort 5 starts Sat, Oct 3",
+      "duration": "4 weekends",
+      "hours": "About 5 hours a week",
+      "format": "Live Saturdays, edits in between",
+      "seats": "18 seats, 7 left"
+    },
+    "margin_note": "yes, there is homework. the good kind."
+  },
+  "outcomes": {
+    "title": "What you leave with",
+    "lead": "Artifacts, not certificates. Every piece gets two rounds of line edits.",
+    "artifacts": [
+      { "name": "A restaurant review", "note": "1,900 words, second draft, verdict you can defend" },
+      { "name": "A pantry essay", "note": "The personal piece, ready to pitch" },
+      { "name": "A producer profile", "note": "Reported at a market, a farm, or a dock" },
+      { "name": "A pitch letter", "note": "Names its editor and says why them" }
+    ],
+    "margin_note": "* the pantry essay is the sleeper hit"
+  },
+  "statement": {
+    "struck": "delicious",
+    "correction": "say what it did",
+    "pre": "Stop writing",
+    "post": "Forty better verbs, weekend one.",
+    "mark_line_pre": "Anyone can say they liked it.",
+    "mark_line_mark": "You will say why."
+  },
+  "curriculum": {
+    "title": "The syllabus, all of it",
+    "lead": "Real lesson names, real minutes. If a weekend is heavy, it says so.",
+    "margin_note": "weekend 3 is the heavy one. worth it.",
+    "weekends": [
+      {
+        "week": "Weekend 1",
+        "title": "Taste on paper",
+        "workload": "4 hours",
+        "heavy": false,
+        "lessons": [
+          { "name": "The flavor lexicon: 40 words that do work", "minutes": 50, "format": "live" },
+          { "name": "Reading: three reviews that changed menus", "minutes": 35, "format": "async" },
+          { "name": "Write: 400 words on one bite", "minutes": 90, "format": "async" }
+        ]
+      },
+      {
+        "week": "Weekend 2",
+        "title": "The room and the plate",
+        "workload": "5 hours",
+        "heavy": false,
+        "lessons": [
+          { "name": "Structure of a review: scene, dish, verdict", "minutes": 50, "format": "live" },
+          { "name": "Interviewing a chef without flattery", "minutes": 40, "format": "live" },
+          { "name": "Write: first draft of your review", "minutes": 150, "format": "async" }
+        ]
+      },
+      {
+        "week": "Weekend 3",
+        "title": "Edit like an editor",
+        "workload": "6 hours",
+        "heavy": true,
+        "lessons": [
+          { "name": "Line edits, live: six drafts on screen", "minutes": 75, "format": "live" },
+          { "name": "Cutting your favorite sentence", "minutes": 30, "format": "async" },
+          { "name": "Rewrite: review draft two, pantry essay start", "minutes": 210, "format": "async" }
+        ]
+      },
+      {
+        "week": "Weekend 4",
+        "title": "Pitch and publish",
+        "workload": "4 hours",
+        "heavy": false,
+        "lessons": [
+          { "name": "Where food writing actually gets bought", "minutes": 45, "format": "live" },
+          { "name": "The pitch letter, line by line", "minutes": 40, "format": "live" },
+          { "name": "Final reads and what to do Monday", "minutes": 60, "format": "live" }
+        ]
+      }
+    ]
+  },
+  "instructor": {
+    "title": "Who teaches it",
+    "name": "Mara Quist",
+    "facts": [
+      "Restaurant critic, the Westgate Courier, 2015 to 2024",
+      "Four years on the line at two bistros before writing a word",
+      "Edited two cookbooks; 87 students across four cohorts"
+    ],
+    "candid": "I built this course because most food writing advice is about adjectives, and adjectives are the problem. You will write about heat, salt, time, and money, and I will cross out everything that sounds like a menu. If you want encouragement without edits, this will be an expensive way to get half of it.",
+    "not_covered": "Not covered: recipe development, food photography, growing an audience.",
+    "margin_note": "she will cross out your first paragraph."
+  },
+  "format": {
+    "title": "What a week looks like",
+    "rhythm": [
+      { "day": "Saturday", "what": "Live session, 10:00 to 12:30. Cameras optional, drafts on screen." },
+      { "day": "Wednesday", "what": "Your draft is due by midnight. Late drafts skip the live edit queue." },
+      { "day": "Friday", "what": "Line edits back in your document, in writing, before the next session." }
+    ],
+    "tools": "Tools: a document editor and your own kitchen. The forum is async; nobody pings you."
+  },
+  "proof": {
+    "title": "Students, and what they built",
+    "story": {
+      "name": "Renata Okafor",
+      "before": "Sous chef at a hotel brasserie",
+      "after": "Monthly market columnist, the Coastal Table, 7 months later",
+      "built": "A 2,100-word profile of an oyster farm, reported on weekend 3",
+      "quote": "The edits were surgical. Week one I wrote like a menu. Week four an editor asked if I had more."
+    },
+    "shorts": [
+      { "name": "Ben Halloran", "line": "Product manager. His pantry essay ran in Salt Bin, issue 12." },
+      { "name": "Priya Ramanathan", "line": "Home cook. Her chaat review became a regular city guide gig." }
+    ],
+    "margin_note": "real students, real bylines"
+  },
+  "pricing": {
+    "title": "Price, plainly",
+    "price": "$780",
+    "plan": "Or 3 payments of $270 ($810 total, the plan costs $30 more)",
+    "included": [
+      "All four Saturday sessions, recorded by next morning",
+      "Two rounds of line edits on every piece",
+      "The pitch database: 60 outlets that pay for food writing",
+      "Alumni forum, for good, no upsell waiting"
+    ],
+    "refund": "Full refund through the first weekend. One email, no call, no form.",
+    "seats": "18 seats, 7 left",
+    "date_atom": "Cohort 5 starts Sat, Oct 3"
+  },
+  "faq": {
+    "title": "Fair questions",
+    "items": [
+      { "q": "How much time does it really take?", "a": "About 5 hours a week: 2.5 live on Saturday, the rest writing. Weekend 3 runs closer to 6 hours because the rewrite is the course." },
+      { "q": "Do I need writing experience?", "a": "No. You need to cook or eat out at least weekly, because every assignment starts at a table. Two of the best pieces last cohort came from first-time writers." },
+      { "q": "What if I miss a Saturday?", "a": "Recordings post by Sunday morning. Live edit slots need attendance though, so tell us early and we move your draft to the next queue." },
+      { "q": "How does the refund actually work?", "a": "Email us any time before weekend 2 starts and the full $780 comes back to your card within 5 business days. About 1 in 20 students uses it; that is fine." },
+      { "q": "Why not just read free food writing advice?", "a": "The edits are the course. Advice tells you to avoid cliches; an editor circles yours, in your sentences, twice per piece. That loop is what you are paying for." },
+      { "q": "Is there a self-paced version?", "a": "No. The live edit sessions are the mechanism, and they need six drafts on screen and people who read each other. Cohorts only, four a year." },
+      { "q": "Can I write about home cooking instead of restaurants?", "a": "Yes. The review needs a real venue, but the essay and profile can live entirely in your kitchen and your market." }
+    ]
+  },
+  "cta_final": {
+    "title": "Cook. Taste. Write it down properly.",
+    "body": "Four weekends from now you will have three pieces you are not embarrassed to send. That is the whole promise.",
+    "date_atom": "Cohort 5 starts Sat, Oct 3",
+    "cta": { "label": "Enroll for the Oct 3 cohort", "href": "#pricing" },
+    "risk_reducer": "Full refund through the first weekend, one email.",
+    "margin_note": "see you at the table."
+  },
+  "footer": {
+    "note": "thanks for reading this far. the kettle is on.",
+    "columns": [
+      { "header": "Course", "links": ["Syllabus", "Pricing", "Refund policy"] },
+      { "header": "People", "links": ["Instructor", "Student work", "Contact"] },
+      { "header": "Small print", "links": ["Terms", "Privacy"] }
+    ],
+    "colophon": "Table Talk. Written, not generated. Est. 2024."
+  }
+}

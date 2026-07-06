@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "product_name": "Packet School",
+    "product_category": "education",
+    "page_type": "education",
+    "design_language": "22-terminus-board",
+    "title_tag": "Network engineering in 8 weeks | Packet School",
+    "meta_description": "A live, homelab-first cohort for career switchers and sysadmins. Build, route, and break real networks. Cohort 4 departs Sep 14. 30 seats."
+  },
+  "brand": {
+    "logo_text": "Packet School",
+    "tagline": "Network engineering fundamentals, homelab-first"
+  },
+  "logistics": {
+    "start_date": "2026-09-14",
+    "start_label": "Departs Sep 14",
+    "duration": "8 weeks",
+    "hours": "6-8 hrs/week",
+    "live": "Live labs Tue 19:00 UTC",
+    "seats_total": 30,
+    "seats_left": 11
+  },
+  "hero": {
+    "eyebrow": "An 8-week live cohort for career switchers and sysadmins",
+    "headline": "Learn networks the way packets travel them.",
+    "subhead": "You build a homelab in week one and route everything through it: frames, subnets, OSPF, BGP, DNS, firewalls. Every concept arrives as a departure you configure yourself, not a slide you watch.",
+    "cta_primary": { "label": "Enroll for the Sep 14 cohort", "href": "#pricing" },
+    "cta_secondary": { "label": "See the full syllabus", "href": "#syllabus" },
+    "risk_reducer": "Full refund through week 2, one email. 30 seats, 11 left.",
+    "board_caption": "Cohort 4 departures",
+    "board_rows": [
+      { "time": "WK 01", "destination": "A LAB OF YOUR OWN", "gate": "LAB 01", "status": "ON TIME" },
+      { "time": "WK 03", "destination": "SUBNETS THAT FIT", "gate": "LAB 05", "status": "ON TIME" },
+      { "time": "WK 05", "destination": "BGP AT THE KITCHEN TABLE", "gate": "LAB 09", "status": "BOARDING" },
+      { "time": "WK 08", "destination": "CAPSTONE: ROUTE THE OFFICE", "gate": "LAB 15", "status": "BOARDING" }
+    ]
+  },
+  "sections": [
+    {
+      "id": "outcomes",
+      "kind": "outcomes",
+      "plate": "HALL 01 / WHERE YOU ARRIVE",
+      "heading": "You leave with working things, not watched videos.",
+      "artifacts": [
+        { "num": "01", "text": "A routed, firewalled, monitored homelab you built from bare metal or containers, documented well enough to rebuild." },
+        { "num": "02", "text": "A subnet plan you wrote for a 4-site company, reviewed line by line in a live lab." },
+        { "num": "03", "text": "Packet captures you took and read to answer real questions: why is this slow, who is asking for that record, where did the route go." },
+        { "num": "04", "text": "The ability to sit in an interview and draw what happens between a browser and a server without skipping a hop." }
+      ]
+    },
+    {
+      "id": "syllabus",
+      "kind": "curriculum",
+      "plate": "HALL 02 / THE ROUTE",
+      "heading": "Eight weeks, sixteen labs, one board.",
+      "note": "Scroll: the board flips through the four legs of the journey. The full timetable is printed below it.",
+      "chapters": [
+        {
+          "label": "WEEKS 1-2 / FOUNDATIONS",
+          "rows": [
+            { "time": "T-101", "destination": "HOW A FRAME CROSSES A WIRE", "gate": "LAB 01", "status": "60 MIN" },
+            { "time": "T-102", "destination": "SWITCHING AND VLANS", "gate": "LAB 02", "status": "75 MIN" },
+            { "time": "T-103", "destination": "YOUR HOMELAB, ASSEMBLED", "gate": "LAB 03", "status": "90 MIN" }
+          ]
+        },
+        {
+          "label": "WEEKS 3-4 / ADDRESSING",
+          "rows": [
+            { "time": "T-201", "destination": "SUBNETTING WITHOUT THE SONG", "gate": "LAB 05", "status": "75 MIN" },
+            { "time": "T-202", "destination": "STATIC ROUTES AND FAILURE", "gate": "LAB 06", "status": "60 MIN" },
+            { "time": "T-203", "destination": "OSPF IN A WEEKEND", "gate": "LAB 07", "status": "90 MIN" }
+          ]
+        },
+        {
+          "label": "WEEKS 5-6 / THE WIDER WORLD",
+          "rows": [
+            { "time": "T-301", "destination": "NAT AND THE EDGE", "gate": "LAB 09", "status": "75 MIN" },
+            { "time": "T-302", "destination": "BGP AT THE KITCHEN TABLE", "gate": "LAB 10", "status": "90 MIN" },
+            { "time": "T-303", "destination": "DNS, END TO END", "gate": "LAB 11", "status": "60 MIN" }
+          ]
+        },
+        {
+          "label": "WEEKS 7-8 / RUNNING IT",
+          "rows": [
+            { "time": "T-401", "destination": "FIREWALLS AND SEGMENTATION", "gate": "LAB 13", "status": "75 MIN" },
+            { "time": "T-402", "destination": "CAPTURES THAT ANSWER", "gate": "LAB 14", "status": "60 MIN" },
+            { "time": "T-403", "destination": "CAPSTONE: ROUTE THE OFFICE", "gate": "LAB 15", "status": "120 MIN" }
+          ]
+        }
+      ],
+      "timetable": [
+        { "week": "1", "lessons": "How a frame crosses a wire (60 min, live lab) / Cables, NICs, and ARP (45 min, async)", "workload": "6 h" },
+        { "week": "2", "lessons": "Switching and VLANs (75 min, live lab) / Your homelab, assembled (90 min, guided build)", "workload": "7 h" },
+        { "week": "3", "lessons": "Subnetting without the song and dance (75 min, live lab) / CIDR drills with real address plans (60 min, async)", "workload": "6 h" },
+        { "week": "4", "lessons": "Static routes and failure (60 min, live lab) / OSPF in a weekend (90 min, live lab)", "workload": "7 h" },
+        { "week": "5", "lessons": "NAT and the edge (75 min, live lab) / BGP at the kitchen table (90 min, live lab). The heavy one.", "workload": "8 h" },
+        { "week": "6", "lessons": "DNS, end to end (60 min, live lab) / Resolvers, zones, and lies your router tells (45 min, async)", "workload": "6 h" },
+        { "week": "7", "lessons": "Firewalls and segmentation (75 min, live lab) / Packet captures that answer questions (60 min, live lab)", "workload": "7 h" },
+        { "week": "8", "lessons": "Capstone: route the office (120 min, live lab) / Documentation and the rebuild test (60 min, async)", "workload": "7 h" }
+      ]
+    },
+    {
+      "id": "instructor",
+      "kind": "instructor",
+      "plate": "HALL 03 / WHO DRIVES",
+      "heading": "Ines Kovar",
+      "facts": [
+        "11 years running the backbone at Velten Networks, a regional ISP with 41,800 subscribers",
+        "4 years in platform networking at a freight software company, where the new grads kept asking her the same questions",
+        "214 students taught across 3 cohorts; 176 finished the capstone",
+        "Wrote the subnet plan she still makes every cohort tear apart in week 3"
+      ],
+      "candid": "I built this course because every junior engineer I mentored had watched forty hours of videos and never once held a routing table they were responsible for. The videos are fine. The gap is a network of your own that breaks and stays broken until you fix it. That is the entire method: I give you the network, I break it on schedule, and you learn to be the person who fixes it.",
+      "not_covered": "What this is not: no CCNA voucher, no vendor exam dumps, no SDN buzzword tour. If you need a certificate for HR, take this first and the exam after; the exam gets easier when the network is real to you."
+    },
+    {
+      "id": "format",
+      "kind": "format",
+      "plate": "HALL 04 / THE TIMETABLE",
+      "heading": "What a Tuesday looks like.",
+      "rhythm": [
+        { "time": "19:00 UTC", "item": "Live lab, 60-120 min. Cameras optional, terminals mandatory. Recorded, posted within 2 hours." },
+        { "time": "ASYNC", "item": "3-5 hours of build time on your lab, on your schedule, with a written runbook per lesson." },
+        { "time": "FRI 17:00", "item": "Office hour drop-in, 30 min. Bring a broken thing." },
+        { "time": "48 H", "item": "Every submitted lab gets written feedback inside two days. Not a badge, sentences." }
+      ],
+      "tools": "Hardware track: a used-gear list that totals about $140. Virtual track: the same labs in containerlab on any 8 GB machine. Both tracks sit the same capstone."
+    },
+    {
+      "id": "proof",
+      "kind": "proof",
+      "plate": "HALL 05 / ARRIVALS",
+      "story": {
+        "name": "Mariel Duarte",
+        "before": "Help desk at a regional hospital group",
+        "after": "Junior network engineer at a freight forwarder, 5 months later",
+        "built": "A dual-WAN failover lab with monitored failback, which she drew on a whiteboard in the interview",
+        "quote": "I had watched every video on the internet and still froze when someone said show me. Eight weeks of breaking my own lab fixed that. In the interview they asked how failover works and I just drew my week 6 capstone. I got the offer the same week my cohort got recordings access forever, so I still go back."
+      }
+    },
+    {
+      "id": "pricing",
+      "kind": "pricing",
+      "plate": "HALL 06 / FARES",
+      "heading": "One fare, everything included.",
+      "price": "$780",
+      "plan": "or 3 payments of $270 ($810 total)",
+      "included": [
+        "16 live labs across 8 weeks, recorded",
+        "Written feedback on every lab within 48 hours",
+        "The homelab runbooks, yours to keep",
+        "8 office hours and the cohort channel",
+        "Alumni channel and recordings, no expiry",
+        "Employer invoice on request"
+      ],
+      "refund": "Full refund through week 2, one email, no call. If the method is not working for you, two weeks is enough to know.",
+      "cta": { "label": "Enroll for the Sep 14 cohort", "href": "#" },
+      "date_atom": "Cohort 4 departs Sep 14. 30 seats, 11 left."
+    },
+    {
+      "id": "faq",
+      "kind": "faq",
+      "plate": "HALL 07 / INFORMATION",
+      "items": [
+        { "q": "How much time does it really take?", "a": "Six to eight hours a week: one live lab, one office hour if you want it, and three to five hours of build time. Week 5 is the heavy one at eight hours. If you cannot give it six, wait for a cohort when you can." },
+        { "q": "What do I need to know first?", "a": "You can open a terminal, type commands, and edit a text file without fear. That is the whole prerequisite. Week 1 assumes no networking knowledge at all." },
+        { "q": "What if I miss a live lab?", "a": "Recordings post within 2 hours and the runbook covers every step. Miss two in a row and Ines will nudge you; the cohort works because people stay roughly together." },
+        { "q": "How does the refund actually work?", "a": "Email us any time before the week 3 lab starts and the full fare returns to your card within 5 business days. No form, no exit interview. After week 2 the seat is spent and we keep the fare." },
+        { "q": "What does the homelab cost?", "a": "The used-gear list totals about $140 and holds its resale value. The virtual track costs nothing beyond a machine with 8 GB of RAM. Both tracks do identical labs." },
+        { "q": "Why pay when videos are free?", "a": "The videos are genuinely good and you should watch them. What they cannot do is break your network on a schedule, review your subnet plan line by line, and answer the question you actually have on a Friday. That loop is the product." },
+        { "q": "Is there a self-paced version?", "a": "No. The deadlines, the cohort channel, and the feedback window are the mechanism, not packaging. Self-paced networking content already exists everywhere, free." }
+      ]
+    },
+    {
+      "id": "cta_final",
+      "kind": "cta_final",
+      "heading": "The next departure is Sep 14.",
+      "body": "Eight weeks from now you have a network of your own and the calm that comes from having fixed it a dozen times.",
+      "cta": { "label": "Enroll for the Sep 14 cohort", "href": "#pricing" },
+      "risk_reducer": "Full refund through week 2, one email. 30 seats, 11 left."
+    }
+  ],
+  "footer": {
+    "board_caption": "Last board of the night",
+    "links": [
+      { "label": "Syllabus", "href": "#syllabus", "gate": "H-02" },
+      { "label": "Instructor", "href": "#instructor", "gate": "H-03" },
+      { "label": "Fares", "href": "#pricing", "gate": "H-06" },
+      { "label": "Information", "href": "#faq", "gate": "H-07" }
+    ],
+    "colophon": "PACKET SCHOOL / NETWORK ENGINEERING FUNDAMENTALS / COHORT 4 DEPARTS SEP 14 / PLATFORM 9"
+  }
+}

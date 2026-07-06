@@ -1,0 +1,29 @@
+/* Tokens: 01-swiss-ledger, base palette. Transcribed from docs/design-languages/01-swiss-ledger.md */
+:root {
+  --color-bg: #F2EFE9;
+  --color-surface: #FAF8F4;
+  --color-ink: #14150F;
+  --color-ink-soft: #5C5A50;
+  --color-accent: #E2311D;
+  --color-accent-ink: #F2EFE9;
+  --color-line: #C9C4B6;
+
+  --font-display: 'Archivo Variable', 'Helvetica Neue', sans-serif;
+  --font-body: 'Archivo Variable', 'Helvetica Neue', sans-serif;
+  --font-mono: 'Fragment Mono', monospace;
+  --scale-hero: clamp(3.2rem, 9.5vw, 8.5rem);
+  --scale-h2: clamp(1.8rem, 3.5vw, 3rem);
+  --scale-h3: 1.25rem;
+  --scale-body: 1.0625rem;
+  --scale-small: 0.8125rem;
+
+  --space-unit: 0.5rem;
+  --radius-interactive: 0;
+  --radius-surface: 0;
+  --line-weight: 1px;
+
+  --ease-signature: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 140ms;
+  --dur-base: 320ms;
+  --dur-slow: 700ms;
+}

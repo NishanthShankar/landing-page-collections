@@ -1,0 +1,59 @@
+/* Starwheel · tokens transcribed from docs/design-languages/12-depth-field.md (default palette) */
+
+@font-face {
+  font-family: 'Clash Display';
+  src: url('/fonts/clash-display/clash-display-600.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Switzer';
+  src: url('/fonts/switzer/switzer-400.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Switzer';
+  src: url('/fonts/switzer/switzer-500.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+  font-style: normal;
+}
+
+:root {
+  --color-bg: #051820;
+  --color-surface: #0a2430;
+  --color-ink: #e6f1f2;
+  --color-ink-soft: #7fa3ab;
+  --color-accent: #53e8d4;
+  --color-accent-ink: #051820;
+  --color-line: #14323d;
+  --color-ember: #ff6b5a; /* warnings + the single warm counterpoint (red mode) */
+
+  --font-display: 'Clash Display', 'Archivo', sans-serif;
+  --font-body: 'Switzer', 'Helvetica Neue', sans-serif;
+  --scale-hero: clamp(2.8rem, 7.5vw, 6.5rem);
+  --scale-h2: clamp(1.8rem, 3.6vw, 3rem);
+  --scale-h3: 1.25rem;
+  --scale-body: 1.0625rem;
+  --scale-small: 0.8125rem;
+
+  --space-unit: 0.5rem;
+  --radius-interactive: 8px;
+  --radius-surface: 14px;
+  --line-weight: 1px;
+
+  --ease-signature: cubic-bezier(0.33, 1, 0.68, 1);
+  --dur-fast: 180ms;
+  --dur-base: 420ms;
+  --dur-slow: 1000ms;
+
+  /* Extension tokens (01-ARCHITECTURE: extend, never rename) */
+  --color-screen: #071c26; /* the app's own screen background, one step off the page abyss */
+  --rgb-accent: 83, 232, 212;
+  --rgb-ember: 255, 107, 90;
+  --rgb-bg: 5, 24, 32;
+  --rgb-black: 0, 0, 0;
+}

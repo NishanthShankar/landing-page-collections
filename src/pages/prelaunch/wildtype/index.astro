@@ -1,0 +1,132 @@
+---
+// PAGE: prelaunch-020 / wildtype
+// PRODUCT: Wildtype, a variable serif family with a weight axis and a "wild" axis, taking waitlist emails before its spring 2027 release.
+// MEMORABLE: A giant outlined W bleeds off the page and slowly rights itself as you scroll; when you join the list, it fills with ink.
+// HERO ARCHETYPE: B (type monument), checked against catalogue.json
+// MOTION: entrance=T02 line-mask + glyph fade 96-100 | scroll=T11 glyph slow-rotate, waterfall stepped reveal, table row stagger | micro=T21 sweep, T22 underline, T25 input draw, asterisk rotate | signature=T17 stepped weight play + ink-fill success state
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource/instrument-serif/400.css';
+import '@fontsource/instrument-serif/400-italic.css';
+import '@fontsource/schibsted-grotesk/400.css';
+import '@fontsource/schibsted-grotesk/500.css';
+import '@fontsource/schibsted-grotesk/600.css';
+import '@fontsource/schibsted-grotesk/700.css';
+
+const { hero, sections, footer, brand, meta } = content;
+const capture = sections.find((s) => s.kind === 'capture');
+const intrigue = sections.find((s) => s.kind === 'intrigue');
+const proof = sections.find((s) => s.kind === 'proof_atom');
+const launch = sections.find((s) => s.kind === 'launch_window');
+
+const [line1, line2] = hero.headline_lines;
+const line2Parts = line2.split(hero.headline_italic_word);
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: meta.title_tag,
+  description: meta.meta_description,
+  potentialAction: {
+    '@type': 'RegisterAction',
+    name: capture.cta_label,
+    target: '/prelaunch/wildtype/#capture',
+  },
+};
+---
+
+<Base title={meta.title_tag} description={meta.meta_description} jsonLd={jsonLd}>
+  <header class="nav">
+    <p class="nav-wordmark">{brand.logo_text}</p>
+    <p class="nav-window">{launch.statement}</p>
+  </header>
+
+  <main>
+    <!-- HERO · monument mode -->
+    <section class="hero" aria-labelledby="hero-h">
+      <span class="giant-glyph" data-glyph aria-hidden="true">{hero.glyph}</span>
+
+      <p class="eyebrow" data-apparatus style="--app: 0">{hero.eyebrow}</p>
+      <h1 id="hero-h">
+        <span class="mask-line"><span class="mask-inner" style="--line: 0">{line1}</span></span>
+        <span class="mask-line"><span class="mask-inner" style="--line: 1">{line2Parts[0]}<em>{hero.headline_italic_word}</em>{line2Parts[1]}</span></span>
+      </h1>
+      <p class="subhead" data-apparatus style="--app: 1">{hero.subhead}</p>
+
+      <form class="capture" id="capture" action="#capture" method="post" data-capture data-apparatus style="--app: 2">
+        <div class="capture-row">
+          <label class="capture-label" for="email">Electronic mail</label>
+          <input id="email" name="email" type="email" required placeholder={capture.placeholder} autocomplete="email" />
+          <button type="submit">{capture.cta_label}</button>
+        </div>
+        <p class="risk">{capture.risk_reducer}</p>
+        <p class="capture-error" data-error hidden>Set that again; the address did not parse.</p>
+      </form>
+      <div class="capture-success" data-success hidden aria-live="polite">
+        <p class="success-headline">{capture.success.headline}</p>
+        <p class="success-body">{capture.success.body}</p>
+      </div>
+    </section>
+
+    <!-- INTRIGUE · catalogue mode -->
+    <section class="catalogue" aria-labelledby="spec-h">
+      <span class="crop crop-tl" aria-hidden="true"></span><span class="crop crop-tr" aria-hidden="true"></span>
+      <span class="crop crop-bl" aria-hidden="true"></span><span class="crop crop-br" aria-hidden="true"></span>
+
+      <div class="catalogue-head" data-reveal>
+        <h2 id="spec-h">{intrigue.title}</h2>
+        <p class="body">{intrigue.body}</p>
+      </div>
+
+      <div class="waterfall" data-waterfall role="img" aria-label={`The sentence "${intrigue.waterfall_sentence}" set at six cascading sizes`}>
+        {intrigue.waterfall_sizes.map((size, i) => (
+          <p class="waterfall-row" style={`--wf-size: ${size}; --wf: ${i}`}>
+            <span class="waterfall-text">{intrigue.waterfall_sentence}</span>
+            <span class="waterfall-size">{size.replace('rem', '')} rem</span>
+          </p>
+        ))}
+      </div>
+
+      <div class="weight-play" data-reveal>
+        <p class="weight-headline" data-weight-play tabindex="0" aria-label={`${intrigue.weight_play.headline} Interactive: pointer position sets the weight.`}>{intrigue.weight_play.headline}</p>
+        <p class="weight-label"><span data-weight-label>{intrigue.weight_play.label}</span></p>
+        <p class="weight-caption">{intrigue.weight_play.caption}</p>
+      </div>
+
+      <table class="styles-table">
+        <caption class="visually-hidden">Planned styles of the Wildtype family</caption>
+        <thead>
+          <tr><th scope="col">Style</th><th scope="col">Axis</th><th scope="col">Note</th></tr>
+        </thead>
+        <tbody>
+          {intrigue.styles_table.map((row) => (
+            <tr data-row>
+              <th scope="row" class="style-sample">{row.style}</th>
+              <td>{row.axis}</td>
+              <td class="style-note">{row.note}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+
+    <!-- PROOF ATOM · monument-quiet -->
+    <section class="proof" aria-label="Who is cutting it">
+      <p class="proof-text" data-reveal>
+        {proof.text}<a class="footnote-mark" href="#fn-1" aria-label="Footnote 1">*</a>
+      </p>
+      <p class="footnote" id="fn-1" data-reveal><span class="footnote-star" aria-hidden="true">*</span>{proof.footnote}</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><a class="mail" href={`mailto:${footer.contact}`}>{footer.contact}</a></p>
+    <p class="colophon">{footer.colophon}</p>
+  </footer>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

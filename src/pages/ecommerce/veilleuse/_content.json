@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "product_name": "Veilleuse",
+    "product_category": "ecommerce",
+    "page_type": "ecommerce",
+    "design_language": "05-noir-atelier",
+    "title_tag": "Veilleuse: an extrait de parfum, refillable",
+    "meta_description": "Smoke, iris, and warm beeswax at 27 percent. A 50ml flacon made to be refilled, not replaced. Ships signed-for. 60-day returns."
+  },
+  "brand": {
+    "logo_text": "VEILLEUSE",
+    "tagline": "Extrait de parfum"
+  },
+  "hero": {
+    "eyebrow": "EXTRAIT DE PARFUM / No. 1",
+    "headline": "The lamp left burning.",
+    "subhead": "Smoke, iris, and warm beeswax. An extrait for the hours after midnight.",
+    "cta_primary": { "label": "Add to cart", "href": "#buy" },
+    "cta_secondary": { "label": "See the composition", "href": "#composition" },
+    "media": { "kind": "illustration", "src": "inline-svg", "alt": "A tall glass flacon with a brass collar, drawn in thin brass lines against the dark" }
+  },
+  "buy_box": {
+    "name": "Veilleuse, extrait de parfum",
+    "one_line": "A 27 percent extrait in a refillable 50ml flacon.",
+    "price": 148,
+    "currency": "USD",
+    "unit_math": "$148 / 50ml. Worn daily, about eight months.",
+    "variants": [
+      { "id": "flacon", "label": "The flacon", "detail": "50ml extrait, glass and brass", "price": 148 },
+      { "id": "refill", "label": "The refill", "detail": "50ml extrait, amber vessel", "price": 86 }
+    ],
+    "quantity": { "min": 1, "max": 3 },
+    "risk_reducers": [
+      "Ships in two days, signed for.",
+      "60-day returns. We pay the label."
+    ]
+  },
+  "sections": [
+    {
+      "id": "sensory",
+      "kind": "sensory",
+      "eyebrow": "MINUTE ONE",
+      "body": "It opens with cade smoke, the cold-fireplace kind, and a press of violet leaf. By the first hour the iris arrives: rooty, floured, close to the skin. What stays until morning is beeswax and a low amber hum. It does not project across a room. It waits for someone to lean in."
+    },
+    {
+      "id": "composition",
+      "kind": "transparency",
+      "eyebrow": "COMPOSITION",
+      "heading": "Three accords, disclosed.",
+      "deck": "The full material list, with origins. Nothing hides behind the word parfum.",
+      "accords": [
+        {
+          "name": "Top",
+          "note": "Cade smoke and violet leaf",
+          "body": "Cade wood, slow-distilled in the Cevennes, cut with violet leaf absolute from Grasse. Present for the first twenty minutes, then it steps back."
+        },
+        {
+          "name": "Heart",
+          "note": "Iris pallida",
+          "body": "Orris butter from Tuscan iris roots aged 36 months before extraction. It is 4.1 percent of the blend, which is why the bottle costs what it costs."
+        },
+        {
+          "name": "Base",
+          "note": "Beeswax and ambrette",
+          "body": "Beeswax absolute from Provencal hives and cold-pressed ambrette seed. The part people mean when they say it smells like you."
+        }
+      ],
+      "rows": [
+        { "component": "Concentration", "detail": "27 percent extrait", "origin": "House standard" },
+        { "component": "Orris butter", "detail": "4.1 percent of blend", "origin": "Tuscany" },
+        { "component": "Cade wood oil", "detail": "Slow distillation", "origin": "Cevennes" },
+        { "component": "Beeswax absolute", "detail": "Single apiary lot", "origin": "Provence" },
+        { "component": "Alcohol", "detail": "Organic wheat, denatured", "origin": "Alsace" },
+        { "component": "Batch", "detail": "No. 14, blended March 2026", "origin": "Grasse" }
+      ]
+    },
+    {
+      "id": "comparison",
+      "kind": "comparison",
+      "eyebrow": "THE DIFFERENCE",
+      "heading": "Extrait, not eau.",
+      "theirs": "A department-store eau de parfum sits near 15 percent oil, built to fill an elevator, gone by lunch. The bottle is glued, sprayed, and discarded.",
+      "ours": "Veilleuse is blended at 27 percent. It wears close and lasts past midnight. The flacon opens with a thread; the refill costs $86 and the glass never leaves your shelf."
+    },
+    {
+      "id": "proof",
+      "kind": "proof",
+      "eyebrow": "WORN BY",
+      "aggregate": { "score": "4.8", "count": "1,213" },
+      "reviews": [
+        {
+          "quote": "The dry-down is quiet. I wanted it louder at first. Then I didn't.",
+          "name": "Mara D.",
+          "city": "Vienna",
+          "detail": "Verified, second refill",
+          "rating": "5"
+        },
+        {
+          "quote": "It smells like a library where someone just blew out a candle. My coat still carries it two days later.",
+          "name": "Tomas E.",
+          "city": "Lyon",
+          "detail": "Verified, gift order",
+          "rating": "5"
+        },
+        {
+          "quote": "Wish the refill came in the same glass. The amber vessel is handsome but I would pay for a second flacon collar.",
+          "name": "June H.",
+          "city": "Kyoto",
+          "detail": "Verified, third reorder",
+          "rating": "4"
+        }
+      ]
+    },
+    {
+      "id": "refills",
+      "kind": "subscription_math",
+      "eyebrow": "THE REFILL",
+      "heading": "The flacon is the purchase. The refill is the habit.",
+      "one_time": { "label": "Refill, when you choose", "price": "$86", "detail": "50ml amber vessel, funnel included" },
+      "standing": { "label": "Standing order, every six months", "price": "$78", "detail": "Skip or cancel anytime, from your account, no email required" }
+    },
+    {
+      "id": "faq",
+      "kind": "faq",
+      "eyebrow": "PARTICULARS",
+      "items": [
+        {
+          "q": "How does the refill work?",
+          "a": "The brass collar unthreads by hand. Pour with the included funnel; the amber vessel's neck seats against the flacon's lip so nothing is lost. Two minutes, no tools."
+        },
+        {
+          "q": "Can extrait ship to my country?",
+          "a": "We ship alcohol-based perfume to the US, UK, EU, Japan, and Korea by ground-compliant carriers. Signed-for delivery in 2 days domestic, 4-6 international."
+        },
+        {
+          "q": "What about allergens?",
+          "a": "The full IFRA allergen declaration is printed inside the carton and on the refill card. Veilleuse contains no animal musks; the beeswax absolute is the only animal-derived material."
+        },
+        {
+          "q": "How do returns work?",
+          "a": "Sixty days, worn or not. Request the label from your account, seal the carton, hand it to the carrier. The refund issues when the parcel scans, not when it arrives."
+        },
+        {
+          "q": "How should I store it?",
+          "a": "Away from the window. Extrait dislikes light and heat more than air. The carton is lined for a reason; keep the bottle in it and the blend holds for years."
+        }
+      ]
+    },
+    {
+      "id": "cta_final",
+      "kind": "cta_final",
+      "eyebrow": "No. 1",
+      "heading": "One bottle. Kept, not collected.",
+      "confirmation": "Added. The flacon travels in two days."
+    }
+  ],
+  "footer": {
+    "links": [
+      { "label": "Composition", "href": "#composition" },
+      { "label": "Refills", "href": "#refills" },
+      { "label": "Particulars", "href": "#faq" },
+      { "label": "Shipping and returns", "href": "#faq" }
+    ],
+    "signoff": "Blended and bottled in Grasse. By appointment in Paris.",
+    "colophon": "Maison Veilleuse, 9 rue des Lampes, Paris 3e"
+  }
+}

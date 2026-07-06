@@ -1,0 +1,274 @@
+---
+/*
+PAGE: event-018 / intermission-ball
+PRODUCT: A New Year masquerade launching the restored 1927 Rialto Picture Palace in Hartford; tickets from $95.
+MEMORABLE: The hero's brass sunburst fans open ray by ray behind the title while the theatre-board countdown rolls its numerals.
+HERO ARCHETYPE: C (full-bleed immersion, framed inside a double brass line)
+MOTION: entrance=frame-draw+fan-open+T02+T01 scroll=T10-deco micro=steps-close buttons, center-out underlines, leader-dot brighten signature=fan open + bulb chase on final CTA
+*/
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource/limelight/400.css';
+import '@fontsource/cormorant-garamond/300.css';
+import '@fontsource/cormorant-garamond/300-italic.css';
+import '@fontsource/josefin-sans/300.css';
+import '@fontsource/josefin-sans/400.css';
+import '@fontsource/josefin-sans/600.css';
+
+const { meta, brand, event, hero, sections, footer } = content;
+const premise = sections.find((s) => s.id === 'premise');
+const lineup = sections.find((s) => s.id === 'lineup');
+const agenda = sections.find((s) => s.id === 'agenda');
+const venue = sections.find((s) => s.id === 'venue');
+const tickets = sections.find((s) => s.id === 'tickets');
+const faq = sections.find((s) => s.id === 'faq');
+const ctaFinal = sections.find((s) => s.id === 'cta_final');
+const ctaState = ctaFinal.states[ctaFinal.state];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Event',
+  name: event.name,
+  startDate: event.start_date,
+  endDate: event.end_date,
+  eventStatus: 'https://schema.org/EventScheduled',
+  eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+  location: {
+    '@type': 'Place',
+    name: venue.name,
+    address: { '@type': 'PostalAddress', streetAddress: '400 Marquee Row', addressLocality: 'Hartford', addressRegion: 'CT', postalCode: '06103', addressCountry: 'US' },
+  },
+  performer: [{ '@type': 'MusicGroup', name: lineup.headliner.name }, { '@type': 'Person', name: 'Mirelle Fontaine' }],
+  organizer: { '@type': 'Organization', name: 'The Rialto Preservation Society' },
+  offers: tickets.tiers.map((t) => ({
+    '@type': 'Offer',
+    name: t.name,
+    price: t.price,
+    priceCurrency: t.currency,
+    validThrough: t.valid_through,
+    availability: 'https://schema.org/InStock',
+    url: '#tickets',
+  })),
+  description: meta.meta_description,
+};
+
+const fanRays = Array.from({ length: 13 }, (_, i) => -45 + i * 7.5);
+const countdownUnits = [
+  { key: 'days', label: 'Days' },
+  { key: 'hours', label: 'Hours' },
+  { key: 'mins', label: 'Minutes' },
+  { key: 'secs', label: 'Seconds' },
+];
+---
+
+<Base title={meta.title_tag} description={meta.meta_description} jsonLd={jsonLd}>
+  <a class="ib-skip" href="#main">Skip to content</a>
+
+  <header class="ib-nav" data-nav>
+    <nav aria-label="Primary">
+      <ul class="ib-nav-links ib-nav-left">
+        <li><a href="#lineup">Programme</a></li>
+        <li><a href="#agenda">The Evening</a></li>
+      </ul>
+      <a class="ib-wordmark" href="#top">{brand.logo_text}</a>
+      <ul class="ib-nav-links ib-nav-right">
+        <li><a href="#venue">The House</a></li>
+        <li><a class="ib-nav-cta" href="#tickets">Tickets <span class="ib-nav-atom">{event.atom}</span></a></li>
+      </ul>
+    </nav>
+    <div class="ib-nav-rule" aria-hidden="true"><svg viewBox="0 0 12 12" class="ib-diamond"><path d="M6 0 L12 6 L6 12 L0 6 Z" /></svg></div>
+  </header>
+
+  <main id="main">
+    <!-- HERO: archetype C, full-bleed emerald immersion inside a double brass frame -->
+    <section class="ib-hero" id="top">
+      <div class="ib-hero-frame" data-frame>
+        <span class="ib-medallion ib-m-tl" aria-hidden="true"></span>
+        <span class="ib-medallion ib-m-tr" aria-hidden="true"></span>
+        <span class="ib-medallion ib-m-bl" aria-hidden="true"></span>
+        <span class="ib-medallion ib-m-br" aria-hidden="true"></span>
+
+        <svg class="ib-fan" viewBox="0 0 640 340" aria-hidden="true">
+          {fanRays.map((angle, i) => (
+            <line
+              x1="320" y1="340" x2="320" y2="20"
+              class="ib-ray"
+              style={`--ray-angle:${angle}deg; --ray-index:${i};`}
+            />
+          ))}
+        </svg>
+
+        <p class="ib-eyebrow ib-hero-eyebrow"><span class="ib-mask-line"><span>{hero.eyebrow}</span></span></p>
+        <div class="ib-divider" aria-hidden="true"><i></i><svg viewBox="0 0 12 12" class="ib-diamond"><path d="M6 0 L12 6 L6 12 L0 6 Z" /></svg><i></i></div>
+        <h1 class="ib-hero-title">
+          <span class="ib-mask-line"><span>The Intermission</span></span>
+          <span class="ib-mask-line"><span>Ball</span></span>
+        </h1>
+        <p class="ib-deck ib-rise">{hero.deck}</p>
+        <p class="ib-atom ib-rise"><time datetime="2026-12-31T20:00">{event.atom_long}</time></p>
+
+        <div class="ib-countdown ib-rise" data-countdown={event.start_date} role="timer" aria-label="Time until the house opens">
+          <p class="ib-count-label">{hero.countdown_label}</p>
+          <div class="ib-count-row">
+            {countdownUnits.map((u) => (
+              <div class="ib-count-cell">
+                <span class="ib-count-num" data-count-unit={u.key}>00</span>
+                <span class="ib-count-unit">{u.label}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <p class="ib-rise"><a class="ib-btn" href={hero.cta_primary.href} data-cta>{hero.cta_primary.label}</a></p>
+        <p class="ib-risk ib-rise">{hero.risk_reducer}</p>
+      </div>
+    </section>
+
+    <!-- ACT I: premise -->
+    <section class="ib-act" aria-labelledby="premise-h">
+      <p class="ib-eyebrow" data-reveal="eyebrow" id="premise-h">{premise.eyebrow}</p>
+      <div class="ib-divider" data-reveal="divider" aria-hidden="true"><i></i><svg viewBox="0 0 12 12" class="ib-diamond"><path d="M6 0 L12 6 L6 12 L0 6 Z" /></svg><i></i></div>
+      <div class="ib-premise">
+        {premise.body.map((p) => <p class="ib-body" data-reveal="body">{p}</p>)}
+      </div>
+    </section>
+
+    <!-- ACT II: lineup -->
+    <section class="ib-act ib-framed" id="lineup" aria-labelledby="lineup-h" data-frame-scroll>
+      <p class="ib-eyebrow" data-reveal="eyebrow" id="lineup-h">{lineup.eyebrow}</p>
+      <div class="ib-divider" data-reveal="divider" aria-hidden="true"><i></i><svg viewBox="0 0 12 12" class="ib-diamond"><path d="M6 0 L12 6 L6 12 L0 6 Z" /></svg><i></i></div>
+
+      <div class="ib-headliner" data-reveal="body">
+        <h2 class="ib-h2">{lineup.headliner.name}</h2>
+        <p class="ib-deck-sm">{lineup.headliner.credential}</p>
+        <p class="ib-smallcaps">{lineup.headliner.session}</p>
+      </div>
+
+      <dl class="ib-programme">
+        {lineup.roster.map((r) => (
+          <div class="ib-prog-row" data-reveal="row">
+            <dt><span class="ib-prog-name">{r.name}</span><span class="ib-prog-cred">{r.credential}</span></dt>
+            <dd class="ib-prog-when">{r.session}</dd>
+          </div>
+        ))}
+      </dl>
+      <p class="ib-center" data-reveal="body"><a class="ib-btn ib-btn-ghost" href="#tickets">Take a seat <span class="ib-btn-atom">{event.atom}</span></a></p>
+    </section>
+
+    <!-- ACT III: agenda -->
+    <section class="ib-act" id="agenda" aria-labelledby="agenda-h">
+      <p class="ib-eyebrow" data-reveal="eyebrow" id="agenda-h">{agenda.eyebrow}</p>
+      <div class="ib-divider" data-reveal="divider" aria-hidden="true"><i></i><svg viewBox="0 0 12 12" class="ib-diamond"><path d="M6 0 L12 6 L6 12 L0 6 Z" /></svg><i></i></div>
+      <h2 class="ib-h2" data-reveal="heading">{agenda.days[0].label}</h2>
+      <table class="ib-agenda">
+        <thead class="ib-visually-hidden"><tr><th scope="col">Time</th><th scope="col">What happens</th><th scope="col">Where</th></tr></thead>
+        <tbody>
+          {agenda.days[0].sessions.map((s) => (
+            <tr class:list={['ib-agenda-row', { 'is-highlight': s.highlight }]} data-reveal="row">
+              <td class="ib-agenda-time"><time datetime={`2026-12-31T${s.time}`}>{s.time}</time></td>
+              <td class="ib-agenda-title">{s.title}<span class="ib-leader" aria-hidden="true"></span></td>
+              <td class="ib-agenda-room">{s.room}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p class="ib-center" data-reveal="body"><a class="ib-btn ib-btn-ghost" href="#tickets">Register for the evening <span class="ib-btn-atom">{event.atom}</span></a></p>
+    </section>
+
+    <!-- ACT IV: venue -->
+    <section class="ib-act ib-framed" id="venue" aria-labelledby="venue-h" data-frame-scroll>
+      <p class="ib-eyebrow" data-reveal="eyebrow" id="venue-h">{venue.eyebrow}</p>
+      <div class="ib-divider" data-reveal="divider" aria-hidden="true"><i></i><svg viewBox="0 0 12 12" class="ib-diamond"><path d="M6 0 L12 6 L6 12 L0 6 Z" /></svg><i></i></div>
+      <h2 class="ib-h2" data-reveal="heading">{venue.name}</h2>
+      <p class="ib-deck-sm ib-center-col" data-reveal="body">{venue.character}</p>
+      <div class="ib-venue-cols">
+        <div data-reveal="body">
+          <h3 class="ib-smallcaps-h">Finding it</h3>
+          <p class="ib-body-sm">{venue.address}</p>
+          <p class="ib-body-sm">{venue.transit}</p>
+        </div>
+        <div data-reveal="body">
+          <h3 class="ib-smallcaps-h">Staying near</h3>
+          <p class="ib-body-sm">{venue.hotels}</p>
+        </div>
+        <div data-reveal="body">
+          <h3 class="ib-smallcaps-h">Access</h3>
+          <p class="ib-body-sm">{venue.accessibility}</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT V: tickets -->
+    <section class="ib-act" id="tickets" aria-labelledby="tickets-h">
+      <p class="ib-eyebrow" data-reveal="eyebrow" id="tickets-h">{tickets.eyebrow}</p>
+      <div class="ib-divider" data-reveal="divider" aria-hidden="true"><i></i><svg viewBox="0 0 12 12" class="ib-diamond"><path d="M6 0 L12 6 L6 12 L0 6 Z" /></svg><i></i></div>
+      <p class="ib-atom-sm" data-reveal="body">{tickets.atom}</p>
+
+      <div class="ib-tiers">
+        <!-- SYMMETRY BREAK (the page's one): the rotated ticket stub pinned over the dominant tier -->
+        <span class="ib-stub" aria-hidden="true">Admit One</span>
+        {tickets.tiers.map((t) => (
+          <article class:list={['ib-tier', { 'is-dominant': t.dominant }]} data-reveal="card">
+            <h3 class="ib-tier-name">{t.name}</h3>
+            <p class="ib-tier-price">${t.price}</p>
+            <p class="ib-tier-deadline">{t.deadline}</p>
+            <ul class="ib-tier-list">
+              {t.includes.map((line) => <li>{line}</li>)}
+            </ul>
+            <p class="ib-tier-avail">{t.availability}</p>
+            <a class="ib-btn" href="#" data-cta>Take this seat</a>
+          </article>
+        ))}
+      </div>
+      <p class="ib-risk ib-center" data-reveal="body">{hero.risk_reducer} Group of eight or more: write to the box office for the house rate.</p>
+    </section>
+
+    <!-- Particulars -->
+    <section class="ib-act" aria-labelledby="faq-h">
+      <p class="ib-eyebrow" data-reveal="eyebrow" id="faq-h">{faq.eyebrow}</p>
+      <div class="ib-divider" data-reveal="divider" aria-hidden="true"><i></i><svg viewBox="0 0 12 12" class="ib-diamond"><path d="M6 0 L12 6 L6 12 L0 6 Z" /></svg><i></i></div>
+      <div class="ib-faq">
+        {faq.items.map((item) => (
+          <details class="ib-faq-item" data-reveal="row">
+            <summary>{item.q}</summary>
+            <p class="ib-body-sm">{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <!-- Curtain: final CTA with the page's single marquee-bulb element -->
+    <section class="ib-act" aria-labelledby="final-h">
+      <div class="ib-final" data-reveal="card">
+        <div class="ib-bulbs" aria-hidden="true"></div>
+        <p class="ib-eyebrow" id="final-h">{ctaFinal.eyebrow}</p>
+        <h2 class="ib-h2">{ctaFinal.headline}</h2>
+        <p class="ib-atom-sm">{tickets.atom}</p>
+        <a class="ib-btn" href="#tickets" data-cta>{ctaState.label}</a>
+        <p class="ib-risk">{ctaState.note}</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ib-footer">
+    <svg class="ib-fan ib-fan-footer" viewBox="0 0 640 340" aria-hidden="true">
+      {fanRays.map((angle) => (
+        <line x1="320" y1="340" x2="320" y2="60" class="ib-ray-static" style={`transform: rotate(${angle}deg);`} />
+      ))}
+    </svg>
+    <p class="ib-wordmark ib-footer-mark">{brand.logo_text}</p>
+    <p class="ib-smallcaps">{footer.organizer}</p>
+    <p class="ib-body-sm ib-center-col">{footer.past}</p>
+    <ul class="ib-footer-links">
+      {footer.links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+    </ul>
+    <div class="ib-divider" aria-hidden="true"><i></i><svg viewBox="0 0 12 12" class="ib-diamond"><path d="M6 0 L12 6 L6 12 L0 6 Z" /></svg><i></i></div>
+    <p class="ib-colophon">{footer.colophon}</p>
+  </footer>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

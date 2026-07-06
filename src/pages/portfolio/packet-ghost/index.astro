@@ -1,0 +1,217 @@
+---
+// PAGE: portfolio-013 / packet-ghost
+// PRODUCT: Packet Ghost, a three-person Berlin security research consultancy selling firmware, protocol, and red team engagements with published disclosures.
+// MEMORABLE: the hero is a public vulnerability ledger dressed as a garment tag, barcode and all, and every button glitches through three frames before inverting to acid.
+// HERO ARCHETYPE: I (ledger sheet: the findings table IS the hero, type-dense and ruled)
+// MOTION: entrance=3-step T01 drops + tape wipe (T03) | scroll=T18 flyer wall for selected work, T05 stepped counter charge, T16 double marquees | micro=T39 glitch step on buttons and nav CTA, one-step link swaps, care-label border flips | signature=flyer wall
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource/archivo-black/400.css';
+import '@fontsource/dm-mono/400.css';
+import '@fontsource/dm-mono/500.css';
+
+const c = content;
+const [work, caps, ethos, clients, process, team, contact] = c.sections;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: 'Packet Ghost',
+  description: c.meta.meta_description,
+  areaServed: 'Europe',
+  address: { '@type': 'PostalAddress', addressLocality: 'Berlin', addressCountry: 'DE' },
+  founder: { '@type': 'Person', name: 'V.O.' },
+  makesOffer: caps.items.map((i) => ({
+    '@type': 'Offer',
+    itemOffered: { '@type': 'Service', name: i.label },
+  })),
+};
+---
+
+<Base title={c.meta.title_tag} description={c.meta.meta_description} jsonLd={jsonLd}>
+  <a class="skip" href="#main">SKIP TO CONTENT</a>
+
+  <header class="nav" data-nav>
+    <p class="nav-wordmark">{c.brand.logo_text}</p>
+    <nav class="nav-links" aria-label="Site">
+      <a href="#work">WORK</a>
+      <a href="#ethos">STUDIO</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+    <a class="btn btn-acid glitch" href="#contact">START 001</a>
+    <span class="nav-barcode" aria-hidden="true"></span>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-h">
+    <p class="label hero-eyebrow" data-slam style="--si:0">{c.hero.eyebrow}</p>
+    <h1 id="hero-h">
+      <span class="hero-line" data-slam style="--si:1">WE FIND IT</span>
+      <span class="hero-line" data-slam style="--si:2">BEFORE IT</span>
+      <span class="hero-line hero-line-acid" data-slam style="--si:3">FINDS YOU<i class="hero-breakout" aria-hidden="true"></i></span>
+    </h1>
+    <div class="hero-grid">
+      <div class="hero-copy" data-slam style="--si:4">
+        <p>{c.hero.subhead}</p>
+        <div class="hero-actions">
+          <a class="btn btn-acid glitch" href={c.hero.cta_primary.href}>{c.hero.cta_primary.label}</a>
+          <a class="btn btn-ghost" href={c.hero.cta_secondary.href}>{c.hero.cta_secondary.label}</a>
+        </div>
+      </div>
+      <div class="ledger-tag" data-slam style="--si:5">
+        <p class="label">{c.ledger.label}</p>
+        <table class="ledger">
+          <thead>
+            <tr><th>REF</th><th>TARGET</th><th>CLASS</th><th>SEV</th><th>STATUS</th></tr>
+          </thead>
+          <tbody>
+            {c.ledger.rows.map((r) => (
+              <tr>
+                <td class="ledger-ref">{r.id}</td>
+                <td>{r.target}</td>
+                <td>{r.class}</td>
+                <td class:list={['ledger-sev', { 'is-crit': r.sev === 'CRIT' }]}>{r.sev}</td>
+                <td>{r.status}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <span class="barcode" aria-hidden="true"></span>
+        <p class="barcode-num" aria-hidden="true">4 0 2 2 1 8 7 1 0 1 2 7</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="tape" data-tape aria-hidden="true"><span>{c.tape}&nbsp;{c.tape}</span></div>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track m-slow"><span>{c.marquee_a}&nbsp;</span><span>{c.marquee_a}&nbsp;</span></div></div>
+
+  <main id="main">
+    <section class="section" id="work" aria-labelledby="work-h">
+      <p class="label batch">{work.batch}</p>
+      <h2 id="work-h">SELECTED WORK</h2>
+      <div class="flyer-wall">
+        {work.projects.map((p, i) => (
+          <article class="flyer" data-flyer style={`--fi:${i}`} aria-labelledby={`p-${i}`}>
+            <p class="label flyer-code">{p.code}</p>
+            <h3 id={`p-${i}`} class="flyer-name">{p.name}</h3>
+            <dl class="flyer-meta">
+              <div><dt>CLIENT</dt><dd>{p.client}</dd></div>
+              <div><dt>ROLE</dt><dd>{p.role}</dd></div>
+            </dl>
+            <p class="flyer-outcome">{p.outcome}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="section stats-band" aria-label="Numbers">
+      {c.stats.map((s) => (
+        <div class="stat" data-reveal>
+          <span class="stat-num" data-count data-to={s.value}>0</span>
+          <span class="label">{s.label}</span>
+        </div>
+      ))}
+    </section>
+
+    <section class="section" id="capabilities" aria-labelledby="caps-h">
+      <p class="label batch">{caps.batch}</p>
+      <h2 id="caps-h">CAPABILITIES</h2>
+      <ul class="care-grid">
+        {caps.items.map((it, i) => (
+          <li class="care-label" data-reveal style={`--ri:${i}`}>
+            <p class="care-head">{it.label}</p>
+            <p class="care-clause">{it.clause}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="section ethos" id="ethos" aria-labelledby="ethos-h">
+      <p class="label batch">{ethos.batch}</p>
+      <h2 id="ethos-h" class="ethos-headline" data-reveal>{ethos.headline}</h2>
+      <div class="ethos-body">
+        {ethos.paragraphs.map((p) => (
+          <p data-reveal>{p}</p>
+        ))}
+      </div>
+    </section>
+
+    <section class="section" id="clients" aria-labelledby="cl-h">
+      <p class="label batch">{clients.batch}</p>
+      <h2 id="cl-h" class="sr-only">Clients</h2>
+      <table class="client-index">
+        <tbody>
+          {clients.names.map((n, i) => (
+            <tr data-reveal style={`--ri:${i}`}>
+              <td class="client-no">{String(i + 1).padStart(3, '0')}</td>
+              <td class="client-name">{n.name}</td>
+              <td class="client-scope">{n.scope}</td>
+              <td class="client-year">{n.year}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-track m-fast m-reverse"><span>{c.marquee_b}&nbsp;</span><span>{c.marquee_b}&nbsp;</span></div></div>
+
+    <section class="section" id="process" aria-labelledby="pr-h">
+      <p class="label batch">{process.batch}</p>
+      <h2 id="pr-h">HOW AN ENGAGEMENT RUNS</h2>
+      <ol class="process">
+        {process.steps.map((s, i) => (
+          <li data-reveal style={`--ri:${i}`}>
+            <p class="proc-no">{String(i + 1).padStart(2, '0')}</p>
+            <p class="proc-title">{s.title} <span class="proc-dur">/ {s.duration}</span></p>
+            <p class="proc-body">{s.body}</p>
+          </li>
+        ))}
+      </ol>
+      <div class="models care-label" data-reveal>
+        <p class="care-head">ENGAGEMENT MODELS</p>
+        {process.models.map((m) => (
+          <p class="model-row"><b>{m.kind}</b> / {m.terms}</p>
+        ))}
+        <p class="pricing-line">{process.pricing_line}</p>
+      </div>
+    </section>
+
+    <section class="section" id="team" aria-labelledby="team-h">
+      <p class="label batch">{team.batch}</p>
+      <h2 id="team-h" class="sr-only">Team</h2>
+      <ul class="ghosts">
+        {team.members.map((m) => (
+          <li class="ghost" data-reveal>
+            <p class="ghost-id">{m.identity}</p>
+            <p class="ghost-line">{m.line}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="ct-h">
+      <p class="label batch">{contact.batch}</p>
+      <h2 id="ct-h" data-reveal>{contact.headline}</h2>
+      <a class="mailto glitch" href={`mailto:${contact.email_display.toLowerCase()}`} data-reveal>{contact.email_display}</a>
+      <p class="label contact-risk" data-reveal>{contact.risk_reducer}</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="label">SITE FIBER CONTENT</p>
+    <ul class="fiber">
+      {c.footer.fiber.map((f) => (
+        <li><b>{f.pct}%</b> {f.label}</li>
+      ))}
+    </ul>
+    <span class="barcode" aria-hidden="true"></span>
+    <p class="label">{c.footer.coords}</p>
+    <p class="footer-legal">{c.footer.legal}</p>
+  </footer>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>

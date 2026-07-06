@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "product_name": "The Level",
+    "product_category": "media",
+    "page_type": "prelaunch",
+    "design_language": "02-editorial-broadsheet",
+    "title_tag": "The Level: news once a day, on one sheet",
+    "meta_description": "A slow-news morning paper. Five stories, one sheet, edited by humans, sent at six. First edition prints March 2027. Reserve yours."
+  },
+  "brand": {
+    "logo_text": "The Level",
+    "tagline": "One sheet of news a day."
+  },
+  "masthead": {
+    "dateline_left": "Preview edition, printed early",
+    "dateline_right": "Vol. 01 / No. 014",
+    "edition_number_start": 1,
+    "edition_number_final": 14
+  },
+  "hero": {
+    "eyebrow": "The case for slower news",
+    "headline": "News once a day, on one sheet.",
+    "subhead": "Five stories that held up overnight, a page of figures, and nothing that scrolls. The Level is edited at ten, printed at four, and finished by the time your coffee is.",
+    "byline": "From the editor's desk",
+    "cta_primary": { "label": "Reserve the first edition", "href": "#slip" },
+    "cta_secondary": null,
+    "media": { "kind": "none", "src": null, "alt": null }
+  },
+  "sections": [
+    {
+      "id": "slip",
+      "kind": "capture",
+      "slip_label": "Subscription slip",
+      "cut_line": "Cut along the dotted line",
+      "placeholder": "Your postal address, electronic",
+      "field_label": "Electronic address",
+      "cta_label": "Reserve the first edition",
+      "risk_reducer": "One email when the presses start. Nothing else, ever.",
+      "success": {
+        "headline": "Reserved.",
+        "body": "You are reader No. 2,915. The first edition prints Saturday 6 March 2027; yours will be in the post that morning.",
+        "position_feedback": "Reader No. 2,915",
+        "referral": { "enabled": false, "copy": null }
+      }
+    },
+    {
+      "id": "the-sheet",
+      "kind": "intrigue",
+      "kicker": "What one sheet holds",
+      "title": "The whole day, above the fold",
+      "byline": "By the numbers desk",
+      "body_1": "very morning holds five stories, chosen the night before and rewritten once the shouting has stopped. Each runs to exactly two hundred words; if a story cannot survive the cut, it was not ready to print.",
+      "body_2": "Beneath the fold sits the figures column: one chart, drawn in ink, of the number that actually moved. No ticker, no feed, no red badge. When you reach the bottom edge of the sheet, the news is over until tomorrow.",
+      "pull_quote": "When you reach the bottom edge of the sheet, the news is over until tomorrow.",
+      "withheld": "The sixth column stays quiet until March.",
+      "artifact_caption": "Fig. 1. The sheet, reduced. Actual size 420 x 594 mm."
+    },
+    {
+      "id": "proof",
+      "kind": "proof_atom",
+      "atom_kind": "maker",
+      "text": "Edited by Marta Keel, fourteen years on the news desk of a national daily, six of them running the Saturday edition."
+    }
+  ],
+  "launch_window": {
+    "statement": "First edition prints Saturday 6 March 2027.",
+    "dated": true,
+    "date": "2027-03-06"
+  },
+  "footer": {
+    "contact_label": "Letters to the editor",
+    "contact": "letters@thelevel.paper",
+    "colophon": "Set in Fraunces and Newsreader. Edition No. 014, composed 2026."
+  }
+}

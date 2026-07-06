@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "product_name": "Wildtype",
+    "product_category": "prelaunch",
+    "page_type": "prelaunch",
+    "design_language": "18-type-specimen",
+    "title_tag": "Wildtype: a serif with a feral axis",
+    "meta_description": "A variable serif family with a weight axis and a wild one. Waterfall specimen inside; the family ships spring 2027. One email when it does."
+  },
+  "brand": {
+    "logo_text": "Wildtype",
+    "tagline": "Set loose."
+  },
+  "hero": {
+    "eyebrow": "A variable serif family · Ships spring 2027",
+    "headline_lines": ["A serif with", "a feral axis."],
+    "headline_italic_word": "feral",
+    "subhead": "Two axes. Weight does what weight does. Wild bends the terminals until each letter remembers it was drawn by a hand.",
+    "glyph": "W",
+    "media": { "kind": "none", "src": null, "alt": null }
+  },
+  "sections": [
+    {
+      "id": "capture",
+      "kind": "capture",
+      "placeholder": "you@studio.example",
+      "cta_label": "Get the specimen first",
+      "risk_reducer": "One email when the family ships. Nothing else.",
+      "success": {
+        "headline": "Set.",
+        "body": "You are number 312 in line. The full specimen PDF arrives the week Wildtype ships.",
+        "position_feedback": true,
+        "referral": { "enabled": false, "copy": null }
+      }
+    },
+    {
+      "id": "intrigue",
+      "kind": "intrigue",
+      "title": "The specimen so far",
+      "body": "The proofs below are set in this page's own faces. Wildtype itself stays on the bench until spring; what ships is the sentence, the styles, and the second axis.",
+      "waterfall_sentence": "Feral at the terminals, upright at the waist.",
+      "waterfall_sizes": ["2.8rem", "2.2rem", "1.7rem", "1.3rem", "1.05rem", "0.85rem"],
+      "weight_play": {
+        "headline": "Pull the weight.",
+        "label": "wght 400 / 500 / 600 / 700",
+        "caption": "Static proofs for now. The variable file stays quiet until spring."
+      },
+      "styles_table": [
+        { "style": "Wildtype Roman", "axis": "wght 100 to 900", "note": "the workhorse" },
+        { "style": "Wildtype Italic", "axis": "wild 0 to 100", "note": "the animal" },
+        { "style": "Wildtype Display", "axis": "both axes", "note": "posters only" }
+      ],
+      "motion_note": "waterfall reveal largest-first; glyph slow-rotate; T17 stepped weight play"
+    },
+    {
+      "id": "proof",
+      "kind": "proof_atom",
+      "atom_kind": "maker",
+      "text": "Cut by E. Marsh: eleven years at a Sheffield foundry, the hand behind Gantry and Ledger Sans.",
+      "footnote": "Gantry holds up four national newspapers as of print, 2026."
+    },
+    {
+      "id": "launch",
+      "kind": "launch_window",
+      "statement": "Ships spring 2027.",
+      "dated": false,
+      "date": null
+    }
+  ],
+  "footer": {
+    "contact": "studio@wildtype.example",
+    "colophon": "This page is set in Instrument Serif and Schibsted Grotesk while Wildtype is still on the bench. 28px baseline. Printed nowhere."
+  }
+}

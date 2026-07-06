@@ -1,0 +1,310 @@
+---
+// PAGE: nonprofit-023 / net-positive
+// PRODUCT: Net Positive, a Cornish cooperative that pays fishers by the kilo to land worn nets and recycles them into pellets that fund the next collection.
+// MEMORABLE: one red route line travels the whole page, drawing a net's journey from quay bin to pellet as the pinned coast panels evolve chapter by chapter.
+// HERO ARCHETYPE: C (full-bleed immersion: edge-to-edge contour coastline, type overlaid, route line exiting the hero into chapter one)
+// MOTION: entrance=T01 hero apparatus + T11 route draw | scroll=T12 evolving pinned panels, T11 route/leader draws, T15 progress rail, T05 tonnage counters | micro=waypoint pulses, button route-arrow draw, dotted->solid links | signature=the traveled line
+import Base from '../../../layouts/Base.astro';
+import content from './_content.json';
+import './_tokens.css';
+import './_style.css';
+import '@fontsource-variable/source-serif-4';
+import '@fontsource/ibm-plex-sans/400.css';
+import '@fontsource/ibm-plex-sans/500.css';
+import '@fontsource/sometype-mono/400.css';
+
+const c = content;
+const [ch1, ch2, equiv, transp, voices, donate, ctaFinal] = c.sections;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'NGO',
+  name: 'Net Positive',
+  description: c.meta.meta_description,
+  foundingDate: '2019',
+  areaServed: 'Cornwall, United Kingdom',
+  identifier: 'Registered charity no. 1187364',
+  nonprofitStatus: 'Nonprofit',
+  potentialAction: {
+    '@type': 'DonateAction',
+    target: '/nonprofit/net-positive/#donate',
+    name: 'Fund the next haul',
+  },
+};
+
+const waypoints = [
+  { n: '01', href: '#ch-01' },
+  { n: '02', href: '#ch-02' },
+  { n: '03', href: '#equivalences' },
+  { n: '04', href: '#transparency' },
+  { n: '05', href: '#donate' },
+];
+---
+
+<Base title={c.meta.title_tag} description={c.meta.meta_description} jsonLd={jsonLd}>
+  <a class="skip" href="#main">Skip to the survey</a>
+
+  <aside class="rail" aria-hidden="true">
+    <span class="rail-line"><i class="rail-traveled"></i></span>
+    {waypoints.map((w) => (
+      <span class="rail-dot" data-rail={w.href.slice(1)}><b>{w.n}</b></span>
+    ))}
+  </aside>
+
+  <header class="nav">
+    <p class="nav-wordmark">{c.brand.logo_text}</p>
+    <nav class="nav-links" aria-label="Chapters">
+      {waypoints.slice(0, 4).map((w) => (
+        <a href={w.href} data-nav={w.href.slice(1)}>{w.n}</a>
+      ))}
+    </nav>
+    <a class="btn btn-primary nav-cta" href="#donate">Donate</a>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-h">
+    <svg class="hero-map" viewBox="0 0 1200 640" width="1200" height="640" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+      <g class="contours" fill="none" stroke="var(--color-line)" stroke-width="1" opacity="0.55">
+        <path d="M-40 470 C 160 430, 300 500, 470 455 S 780 400, 960 460 S 1180 430, 1260 470" />
+        <path d="M-40 520 C 170 480, 320 550, 490 505 S 800 450, 980 510 S 1190 480, 1260 520" />
+        <path d="M-40 575 C 180 535, 340 600, 510 555 S 820 505, 1000 560 S 1200 535, 1260 575" />
+        <path d="M120 90 C 200 60, 330 110, 420 80 M 700 60 C 800 30, 930 90, 1030 55" />
+        <path d="M80 160 C 190 120, 350 180, 470 140 M 660 130 C 790 95, 950 160, 1080 120" />
+      </g>
+      <path class="coast" d="M-40 400 C 120 370, 210 420, 330 395 C 420 375, 470 330, 560 345 C 650 360, 700 415, 810 395 C 900 378, 960 330, 1060 350 C 1130 364, 1200 350, 1260 360"
+        fill="none" stroke="var(--color-ink-soft)" stroke-width="1.5" />
+      <path class="hero-route" d="M90 430 C 220 400, 330 445, 470 410 S 740 430, 900 395 S 1120 420, 1200 620"
+        fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" pathLength="100" />
+      <g class="hero-harbours" font-family="var(--font-mono)" font-size="11" fill="var(--color-ink-soft)">
+        <circle cx="90" cy="430" r="6" fill="var(--color-accent)" stroke="var(--color-bg)" stroke-width="2" />
+        <text x="78" y="456">LOOE</text>
+        <circle cx="470" cy="410" r="6" fill="var(--color-accent)" stroke="var(--color-bg)" stroke-width="2" />
+        <text x="444" y="436">FALMOUTH</text>
+        <circle cx="900" cy="395" r="6" fill="var(--color-accent)" stroke="var(--color-bg)" stroke-width="2" />
+        <text x="874" y="376">NEWLYN</text>
+      </g>
+    </svg>
+    <div class="hero-inner">
+      <p class="waypoint-row" data-reveal style="--ri:0">{c.hero.eyebrow}</p>
+      <h1 id="hero-h" data-reveal style="--ri:1">{c.hero.headline}</h1>
+      <p class="hero-sub" data-reveal style="--ri:2">{c.hero.subhead}</p>
+      <div class="hero-actions" data-reveal style="--ri:3">
+        <a class="btn btn-primary" href={c.hero.cta_primary.href}>
+          {c.hero.cta_primary.label}
+          <svg class="route-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6 H 19 M14 1 l6 5 -6 5" fill="none" stroke="currentColor" stroke-width="1.6" pathLength="100" /></svg>
+        </a>
+        <a class="btn btn-secondary" href={c.hero.cta_secondary.href}>{c.hero.cta_secondary.label}</a>
+      </div>
+      <p class="hero-proof" data-reveal style="--ri:4">{c.hero.proof_atom}</p>
+    </div>
+  </section>
+
+  <main id="main">
+    <section class="chapter" id="ch-01" data-chapter aria-labelledby="ch1-h">
+      <div class="chapter-track">
+        <div class="prose">
+          <p class="waypoint-row"><b>{ch1.waypoint}</b> / {ch1.coords}</p>
+          <h2 id="ch1-h">{ch1.title}</h2>
+          <div class="step" data-step="1"><p>{ch1.steps[0]}</p></div>
+          <div class="step" data-step="2"><p>{ch1.steps[1]}</p></div>
+        </div>
+        <figure class="panel" data-panel data-state="0">
+          <figcaption class="panel-caption">FIG. 1 / WORN GEAR ON THE CORNISH COAST</figcaption>
+          <svg viewBox="0 0 480 360" width="480" height="360" aria-label="Map of the Cornish coast marking where worn fishing gear accumulates and where collection harbours sit">
+            <g fill="none" stroke="var(--color-line)" stroke-width="1" opacity="0.5">
+              <path d="M20 90 C 120 60, 240 110, 340 80 S 460 70, 470 85" />
+              <path d="M10 130 C 120 100, 250 150, 350 120 S 465 110, 475 125" />
+              <path d="M0 175 C 120 145, 260 195, 360 165 S 470 155, 480 170" />
+            </g>
+            <path d="M0 210 C 90 190, 150 225, 240 205 C 320 188, 380 215, 480 200" fill="none" stroke="var(--color-ink-soft)" stroke-width="1.5" />
+            <g class="p-layer" data-min="1">
+              <g stroke="var(--color-data)" stroke-width="2" stroke-linecap="round">
+                <path d="M84 262 l12 12 M96 262 l-12 12" />
+                <path d="M190 288 l12 12 M202 288 l-12 12" />
+                <path d="M292 258 l12 12 M304 258 l-12 12" />
+                <path d="M388 276 l12 12 M400 276 l-12 12" />
+              </g>
+              <text x="24" y="330" font-family="var(--font-mono)" font-size="11" fill="var(--color-data)">X = GEAR LOST OR DUMPED, 2019 SURVEY</text>
+            </g>
+            <g class="p-layer" data-min="2">
+              <g>
+                <rect x="52" y="196" width="12" height="12" fill="var(--color-accent)" />
+                <rect x="150" y="212" width="12" height="12" fill="var(--color-accent)" />
+                <rect x="234" y="192" width="12" height="12" fill="var(--color-accent)" />
+                <rect x="330" y="204" width="12" height="12" fill="var(--color-accent)" />
+                <rect x="424" y="188" width="12" height="12" fill="var(--color-accent)" />
+              </g>
+              <text x="24" y="348" font-family="var(--font-mono)" font-size="11" fill="var(--color-accent)">&#9632; = QUAY COLLECTION BIN, 14 SINCE 2019</text>
+            </g>
+          </svg>
+        </figure>
+      </div>
+      <dl class="pull-stats">
+        {ch1.numbers.map((n) => (
+          <div class="stat" data-reveal>
+            <dt>{n.label}</dt>
+            <dd>
+              <span class="stat-num" data-count data-to={n.value}>0</span><span class="stat-unit">{n.unit}</span>
+              <span class="stat-source">{n.source_line}</span>
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <section class="chapter" id="ch-02" data-chapter aria-labelledby="ch2-h">
+      <div class="chapter-track">
+        <div class="prose">
+          <p class="waypoint-row"><b>{ch2.waypoint}</b> / {ch2.coords}</p>
+          <h2 id="ch2-h">{ch2.title}</h2>
+          <p class="chapter-intro">{ch2.intro}</p>
+          {ch2.steps.map((s, i) => (
+            <div class="step" data-step={i + 1}>
+              <h3><span class="step-no">{String(i + 1).padStart(2, '0')}.</span> {s.title}</h3>
+              <p>{s.body}</p>
+            </div>
+          ))}
+        </div>
+        <figure class="panel panel-graph" data-panel data-state="0">
+          <figcaption class="panel-caption">FIG. 2 / THE LOOP, DECK TO PELLET</figcaption>
+          <svg viewBox="0 0 480 400" width="480" height="400" aria-label="Diagram of the recycling loop: quay bin, payment, sorting yard, bales, pellets, and back to the quay">
+            <g class="p-layer" data-min="1">
+              <rect x="30" y="40" width="120" height="54" fill="var(--color-surface)" stroke="var(--color-ink)" />
+              <text x="42" y="63" font-family="var(--font-mono)" font-size="11" fill="var(--color-ink)">QUAY BIN</text>
+              <text x="42" y="80" font-family="var(--font-mono)" font-size="11" fill="var(--color-ink-soft)">14 HARBOURS</text>
+            </g>
+            <g class="p-layer" data-min="2">
+              <path class="p-route" d="M150 67 C 230 67, 250 120, 260 150" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" pathLength="100" />
+              <rect x="210" y="150" width="130" height="54" fill="var(--color-surface)" stroke="var(--color-ink)" />
+              <text x="222" y="173" font-family="var(--font-mono)" font-size="11" fill="var(--color-ink)">WEIGHBRIDGE</text>
+              <text x="222" y="190" font-family="var(--font-mono)" font-size="11" fill="var(--color-data)">11P / KG PAID</text>
+            </g>
+            <g class="p-layer" data-min="3">
+              <path class="p-route" d="M340 177 C 400 177, 410 240, 400 262" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" pathLength="100" />
+              <rect x="300" y="262" width="150" height="66" fill="var(--color-surface)" stroke="var(--color-ink)" />
+              <text x="312" y="285" font-family="var(--font-mono)" font-size="11" fill="var(--color-ink)">NEWLYN YARD</text>
+              <text x="312" y="302" font-family="var(--font-mono)" font-size="11" fill="var(--color-ink-soft)">SORT + PRESS</text>
+              <text x="312" y="319" font-family="var(--font-mono)" font-size="11" fill="var(--color-data)">250 KG BALES</text>
+            </g>
+            <g class="p-layer" data-min="4">
+              <path class="p-route" d="M300 295 C 200 295, 120 300, 96 260" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round" pathLength="100" />
+              <rect x="30" y="210" width="120" height="54" fill="var(--color-surface)" stroke="var(--color-ink)" />
+              <text x="42" y="233" font-family="var(--font-mono)" font-size="11" fill="var(--color-ink)">PELLETS SOLD</text>
+              <text x="42" y="250" font-family="var(--font-mono)" font-size="11" fill="var(--color-ink-soft)">FUNDS 6 WKS</text>
+              <path class="p-route" d="M90 210 C 90 150, 90 120, 90 94" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" pathLength="100" marker-end="none" />
+              <text x="100" y="140" font-family="var(--font-mono)" font-size="11" fill="var(--color-accent)">LOOP CLOSES</text>
+            </g>
+            <g font-family="var(--font-mono)" font-size="12" fill="var(--color-ink)">
+              <text x="30" y="380">RETIRED SINCE 2019:</text>
+              <text x="210" y="380" class="p-counter" data-count data-to="386" font-size="14" fill="var(--color-accent)">0</text>
+              <text x="248" y="380" fill="var(--color-ink-soft)">.2 T WEIGHED</text>
+            </g>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="equivalences" aria-labelledby="eq-h">
+      <p class="waypoint-row" data-reveal><b>{equiv.waypoint}</b></p>
+      <h2 id="eq-h" data-reveal>{equiv.title}</h2>
+      <p class="section-intro" data-reveal>{equiv.intro}</p>
+      <ul class="equiv-list">
+        {equiv.items.map((it, i) => (
+          <li class="equiv-card" data-reveal style={`--ri:${i}`}>
+            <p class="equiv-amount"><span class="equiv-currency">&pound;</span>{it.amount}</p>
+            <p class="equiv-outcome">{it.outcome}</p>
+            <p class="equiv-basis">{it.basis}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="section" id="transparency" aria-labelledby="tr-h">
+      <p class="waypoint-row" data-reveal><b>{transp.waypoint}</b></p>
+      <h2 id="tr-h" data-reveal>{transp.title}</h2>
+      <p class="section-intro" data-reveal>{transp.intro}</p>
+      <div class="alloc" role="img" aria-label="Fund allocation: 71 percent harbour payments and collection, 14 percent yard wages and training, 9 percent transport and regranulation, 6 percent administration">
+        {transp.allocation.map((a) => (
+          <div class="alloc-row" data-reveal>
+            <span class="alloc-label">{a.label}</span>
+            <span class="alloc-bar"><i style={`--pct:${a.pct}`}></i></span>
+            <span class="alloc-pct"><span data-count data-to={a.pct}>0</span>%</span>
+          </div>
+        ))}
+      </div>
+      <ul class="artifacts" data-reveal>
+        {transp.artifacts.map((a) => (
+          <li><a href={a.href}>{a.label}</a></li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="section voices" aria-label="Voices">
+      {voices.quotes.map((q) => (
+        <blockquote class="voice" data-reveal>
+          <p>&ldquo;{q.quote}&rdquo;</p>
+          <footer><b>{q.name}</b> / {q.role}</footer>
+        </blockquote>
+      ))}
+    </section>
+
+    <section class="section donate" id="donate" aria-labelledby="don-h">
+      <p class="waypoint-row" data-reveal><b>{donate.waypoint}</b></p>
+      <h2 id="don-h" data-reveal>{donate.title}</h2>
+      <form class="donate-box" data-reveal>
+        <fieldset class="cadence">
+          <legend class="sr-only">Gift frequency</legend>
+          <label><input type="radio" name="cadence" value="once" checked /> <span>One time</span></label>
+          <label><input type="radio" name="cadence" value="monthly" /> <span>Monthly</span></label>
+        </fieldset>
+        <p class="cadence-line">{donate.cadence.monthly_line}</p>
+        <fieldset class="presets">
+          <legend class="sr-only">Amount</legend>
+          {donate.presets.map((p, i) => (
+            <label class:list={['preset', { 'is-anchor': i === donate.anchor_index }]}>
+              <input type="radio" name="amount" value={p} checked={i === donate.anchor_index} data-echo={equiv.items[i].outcome} />
+              <span>&pound;{p}</span>
+            </label>
+          ))}
+          <label class="preset preset-custom">
+            <span class="sr-only">Custom amount in pounds</span>
+            <input type="number" name="custom" min="1" placeholder="Other" data-echo="goes straight onto the weighbridge ledger" />
+          </label>
+        </fieldset>
+        <p class="echo" data-echo-target aria-live="polite">&pound;75 {equiv.items[2].outcome}</p>
+        <button class="btn btn-primary donate-submit" type="button">
+          Give now
+          <svg class="route-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6 H 19 M14 1 l6 5 -6 5" fill="none" stroke="currentColor" stroke-width="1.6" pathLength="100" /></svg>
+        </button>
+        <p class="risk">{donate.risk_reducer}</p>
+      </form>
+    </section>
+
+    <section class="section final" aria-label="Final call">
+      <p class="final-line" data-reveal>{ctaFinal.line}</p>
+      <a class="btn btn-primary" href={ctaFinal.cta.href} data-reveal>
+        {ctaFinal.cta.label}
+        <svg class="route-arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true"><path d="M1 6 H 19 M14 1 l6 5 -6 5" fill="none" stroke="currentColor" stroke-width="1.6" pathLength="100" /></svg>
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <svg class="footer-contour" viewBox="0 0 320 60" width="320" height="60" aria-hidden="true">
+      <g fill="none" stroke="var(--color-line)" stroke-width="1">
+        <path d="M10 40 C 80 20, 150 50, 220 30 S 300 25, 310 35" />
+        <path d="M20 52 C 90 32, 160 60, 230 42 S 300 38, 312 46" />
+      </g>
+    </svg>
+    <p class="footer-colophon">{c.footer.colophon}</p>
+    <ul class="footer-links">
+      {c.footer.links.map((l) => (
+        <li><a href={l.href}>{l.label}</a></li>
+      ))}
+    </ul>
+    <p class="footer-legal">{c.footer.legal}</p>
+  </footer>
+
+  <script>
+    import './_page.js';
+  </script>
+</Base>
