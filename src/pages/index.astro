@@ -642,6 +642,12 @@ const jsonLd = {
           </button>
         ))}
       </div>
+      <div class="filter-group" data-filter="status">
+        <span class="mono-label">STATUS</span>
+        <button class="chip is-active" data-value="all">all</button>
+        <button class="chip" data-value="built">built</button>
+        <button class="chip" data-value="specced">specced</button>
+      </div>
     </nav>
 
     <table class="ledger">
@@ -657,7 +663,7 @@ const jsonLd = {
       </thead>
       <tbody>
         {catalogue.map((e, i) => (
-          <tr data-type={e.type} data-language={e.design_language} style={`--reveal-index:${i}`}>
+          <tr data-type={e.type} data-language={e.design_language} data-status={e.status} style={`--reveal-index:${i}`}>
             <td class="cell-index">{e.id}</td>
             <td class="cell-title">
               {e.status !== 'specced' ? <a href={e.route}>{e.title}</a> : e.title}
@@ -1899,7 +1905,7 @@ const jsonLd = {
 
 <script>
   // Filter chips: single-select per group, rows must match every active group.
-  const active: Record<string, string> = { type: 'all', language: 'all' };
+  const active: Record<string, string> = { type: 'all', language: 'all', status: 'all' };
   const rows = Array.from(document.querySelectorAll<HTMLTableRowElement>('tbody tr'));
   const empty = document.querySelector<HTMLElement>('.empty');
 
@@ -1908,7 +1914,8 @@ const jsonLd = {
     for (const row of rows) {
       const show =
         (active.type === 'all' || row.dataset.type === active.type) &&
-        (active.language === 'all' || row.dataset.language === active.language);
+        (active.language === 'all' || row.dataset.language === active.language) &&
+        (active.status === 'all' || row.dataset.status === active.status);
       row.hidden = !show;
       if (show) visible++;
     }
